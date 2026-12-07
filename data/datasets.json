@@ -27,6 +27,14 @@
     {
       "id": "last-war",
       "label": "Last War"
+    },
+    {
+      "id": "kingshot",
+      "label": "Kingshot"
+    },
+    {
+      "id": "last-asylum",
+      "label": "Last Asylum"
     }
   ]
 }

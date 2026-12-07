@@ -1,0 +1,5108 @@
+{
+  "video": {
+    "path": "kingshot前一小时.mp4",
+    "duration_seconds": 3062.15551
+  },
+  "capture_exclusions": [
+    {
+      "start": 398.5,
+      "end": 400.5,
+      "reason": "external_capture_interruption",
+      "source": "iOS 控制中心"
+    },
+    {
+      "start": 3061.5,
+      "end": 3062.15551,
+      "reason": "external_capture_interruption",
+      "source": "iOS 控制中心"
+    }
+  ],
+  "slices": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 60.0,
+      "main_frame": {
+        "timestamp": 30.0,
+        "path": "screenshots/kingshot/frames/slice-000-main-000030000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 24.0,
+          "path": "screenshots/kingshot/frames/slice-000-ev1-000024000.jpg"
+        },
+        {
+          "timestamp": 24.5,
+          "path": "screenshots/kingshot/frames/slice-000-ev2-000024500.jpg"
+        },
+        {
+          "timestamp": 25.0,
+          "path": "screenshots/kingshot/frames/slice-000-ev3-000025000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 林中解围与安顿 (Refuge)\n以领民遇袭建立守城动机，得到第一处营地。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Intro: 修好破屋并挑选首名领民的战斗方式",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1/T3 营地修缮与守卫（修缮据点、选择战士或弓箭手）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "营地修缮、兵种选择",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "林中追逐路线 → 初始聚落与守卫区域",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "林中两人被叛军追上。威廉击退追兵，带他们到破屋避难。修好房屋后，警报再起。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 林中解围与安顿 (Refuge)",
+        "start": 0.0,
+        "end": 120.0
+      },
+      "confidence": 0.95,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "追逐、解围与第二次预警连在一起"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "跟随角色进入营地，点击修缮并选择兵种。破屋翻新，首位守卫就位。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-000-ev1-000024000.jpg",
+          "note": "00:24.0 威廉在破屋前说明需要修缮"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-000-ev2-000024500.jpg",
+          "note": "00:24.5 房屋出现锤子标记"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-000-ev3-000025000.jpg",
+          "note": "00:25.0 手势指向房屋维修点"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 1,
+      "start": 60.0,
+      "end": 120.0,
+      "main_frame": {
+        "timestamp": 90.0,
+        "path": "screenshots/kingshot/frames/slice-001-main-000090000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 79.0,
+          "path": "screenshots/kingshot/frames/slice-001-ev1-000079000.jpg"
+        },
+        {
+          "timestamp": 87.0,
+          "path": "screenshots/kingshot/frames/slice-001-ev2-000087000.jpg"
+        },
+        {
+          "timestamp": 104.0,
+          "path": "screenshots/kingshot/frames/slice-001-ev3-000104000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 林中解围与安顿 (Refuge)\n以领民遇袭建立守城动机，得到第一处营地。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 守住入口，给饥饿的领民供餐",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 生产派工（移动迎敌、建厨房、分配厨工）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "摇杆迎敌、厨房岗位、餐食选择",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "打退来敌后，同伴听见肚子叫。居民进入新建厨房吃饭，将首战后的喘息变成供餐教学。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 林中解围与安顿 (Refuge)",
+        "start": 0.0,
+        "end": 120.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "首战解围后揭示饥饿问题"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "战场内移动清敌，随后建厨房并点选食物。敌人数归零，房屋实体出现，居民就餐。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-001-ev1-000079000.jpg",
+          "note": "01:19.0 最后的来敌被清除"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-001-ev2-000087000.jpg",
+          "note": "01:27.0 艾丽丝询问同伴是否受伤"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-001-ev3-000104000.jpg",
+          "note": "01:44.0 界面让玩家选择面包或肉类餐食"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 2,
+      "start": 120.0,
+      "end": 180.0,
+      "main_frame": {
+        "timestamp": 150.0,
+        "path": "screenshots/kingshot/frames/slice-002-main-000150000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 124.0,
+          "path": "screenshots/kingshot/frames/slice-002-ev1-000124000.jpg"
+        },
+        {
+          "timestamp": 130.0,
+          "path": "screenshots/kingshot/frames/slice-002-ev2-000130000.jpg"
+        },
+        {
+          "timestamp": 165.0,
+          "path": "screenshots/kingshot/frames/slice-002-ev3-000165000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 夜袭与重建 (Night Raid)\n把难民的警报兑现为一场守卫战，再用宝箱转入重建。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 为新来者敲钟，分配守军抵御夜袭",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 领地守卫（选择防御建筑、敲钟、分配兵种）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "防御建筑二选一、派兵比例",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "难民提到袭击。威廉召集领民，镜头转入夜色，来敌从多个入口逼近。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 夜袭与重建 (Night Raid)",
+        "start": 120.0,
+        "end": 240.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "难民报告与夜袭形成预警和兑现"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先筹备兵力，再移动到红色来敌方向。守卫就位，敌人数量随命中下降。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-002-ev1-000124000.jpg",
+          "note": "02:04.0 难民描述袭击"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-002-ev2-000130000.jpg",
+          "note": "02:10.0 箭塔与弩塔二选一"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-002-ev3-000165000.jpg",
+          "note": "02:45.0 夜色中敌群从红色标记处入场"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 3,
+      "start": 180.0,
+      "end": 240.0,
+      "main_frame": {
+        "timestamp": 210.0,
+        "path": "screenshots/kingshot/frames/slice-003-main-000210000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 194.0,
+          "path": "screenshots/kingshot/frames/slice-003-ev1-000194000.jpg"
+        },
+        {
+          "timestamp": 201.0,
+          "path": "screenshots/kingshot/frames/slice-003-ev2-000201000.jpg"
+        },
+        {
+          "timestamp": 215.0,
+          "path": "screenshots/kingshot/frames/slice-003-ev3-000215000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 夜袭与重建 (Night Raid)\n把难民的警报兑现为一场守卫战，再用宝箱转入重建。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 击退夜袭，开启重建章节",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 领地守卫（移动清场、开宝箱、领取章节任务）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "章节任务清单、生产建筑工位",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "可建设的聚落地块",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "夜袭平息后，居民在宝箱旁谈论重建；第1章将长期目标落到城镇建筑上。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 夜袭与重建 (Night Raid)",
+        "start": 120.0,
+        "end": 240.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "战后宝箱和重建目标接续夜袭"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "在两侧敌人之间移位，清场后开启宝箱与任务清单。清敌、宝箱、章节开启、建筑落成接连发生。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-003-ev1-000194000.jpg",
+          "note": "03:14.0 英雄在两组敌人之间移动"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-003-ev2-000201000.jpg",
+          "note": "03:21.0 地上出现宝箱"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-003-ev3-000215000.jpg",
+          "note": "03:35.0 第1章重建城镇开启"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 4,
+      "start": 240.0,
+      "end": 300.0,
+      "main_frame": {
+        "timestamp": 270.0,
+        "path": "screenshots/kingshot/frames/slice-004-main-000270000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 253.0,
+          "path": "screenshots/kingshot/frames/slice-004-ev1-000253000.jpg"
+        },
+        {
+          "timestamp": 258.0,
+          "path": "screenshots/kingshot/frames/slice-004-ev2-000258000.jpg"
+        },
+        {
+          "timestamp": 291.0,
+          "path": "screenshots/kingshot/frames/slice-004-ev3-000291000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 扩充城镇 (Town Growth)\n用居民、岗位和城镇中心升级串起扩建。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成重建清单，接纳居民",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T3 城镇建设（升级家具、领章奖、扩充住房）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "居民抵达、住房家具",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "入侵预告出现后，第2章要求收容难民。新居民来到聚落，住房成为下一项建设目标。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 扩充城镇 (Town Growth)",
+        "start": 240.0,
+        "end": 420.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "敌人入侵预告与居民抵达并置"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在住宅和工位间切换，逐项补齐升级条件。家具解锁和居民抵达弹窗说明了扩建收益。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-004-ev1-000253000.jpg",
+          "note": "04:13.0 敌军入侵预告出现"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-004-ev2-000258000.jpg",
+          "note": "04:18.0 第2章卡片出现"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-004-ev3-000291000.jpg",
+          "note": "04:51.0 居民抵达面板展示新成员"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 5,
+      "start": 300.0,
+      "end": 360.0,
+      "main_frame": {
+        "timestamp": 330.0,
+        "path": "screenshots/kingshot/frames/slice-005-main-000330000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 309.0,
+          "path": "screenshots/kingshot/frames/slice-005-ev1-000309000.jpg"
+        },
+        {
+          "timestamp": 322.0,
+          "path": "screenshots/kingshot/frames/slice-005-ev2-000322000.jpg"
+        },
+        {
+          "timestamp": 339.0,
+          "path": "screenshots/kingshot/frames/slice-005-ev3-000339000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 扩充城镇 (Town Growth)\n用居民、岗位和城镇中心升级串起扩建。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 升级城镇中心，进入领地扩张章节",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T3 城镇建设（补齐建筑前置、加速、领取章节箱）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "雇佣队列提示、第3章领地扩张",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "河岸生产地块",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "城镇中心 Lv.2（05:09）",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 扩充城镇 (Town Growth)",
+        "start": 240.0,
+        "end": 420.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "城镇中心升级与章节奖励"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在生产设施、中心建筑和下一处工地间切换。第2章完成给宝石、木材和食物，随后开放河岸工地。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-005-ev1-000309000.jpg",
+          "note": "05:09.0 城镇中心面板显示Lv.2"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-005-ev2-000322000.jpg",
+          "note": "05:22.0 章节奖励列出宝石、木材与食物"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-005-ev3-000339000.jpg",
+          "note": "05:39.0 河岸建筑完工"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 6,
+      "start": 360.0,
+      "end": 420.0,
+      "main_frame": {
+        "timestamp": 390.0,
+        "path": "screenshots/kingshot/frames/slice-006-main-000390000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 364.0,
+          "path": "screenshots/kingshot/frames/slice-006-ev1-000364000.jpg"
+        },
+        {
+          "timestamp": 389.0,
+          "path": "screenshots/kingshot/frames/slice-006-ev2-000389000.jpg"
+        },
+        {
+          "timestamp": 405.0,
+          "path": "screenshots/kingshot/frames/slice-006-ev3-000405000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 扩充城镇 (Town Growth)\n用居民、岗位和城镇中心升级串起扩建。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 提高河岸生产与供餐能力",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 生产派工（升级采集设施、配人、再升厨房）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 扩充城镇 (Town Growth)",
+        "start": 240.0,
+        "end": 420.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "设施完工与工位投入使用"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "重复进入建筑分配页，安排工人并提升内部设备。工人上岗、施工计时结束与设施升级清楚可见。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-006-ev1-000364000.jpg",
+          "note": "06:04.0 生产建筑升级完成"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-006-ev2-000389000.jpg",
+          "note": "06:29.0 人员分配页显示已入岗头像"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-006-ev3-000405000.jpg",
+          "note": "06:45.0 厨房施工结束"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 7,
+      "start": 420.0,
+      "end": 480.0,
+      "main_frame": {
+        "timestamp": 450.0,
+        "path": "screenshots/kingshot/frames/slice-007-main-000450000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 443.0,
+          "path": "screenshots/kingshot/frames/slice-007-ev1-000443000.jpg"
+        },
+        {
+          "timestamp": 458.0,
+          "path": "screenshots/kingshot/frames/slice-007-ev2-000458000.jpg"
+        },
+        {
+          "timestamp": 473.0,
+          "path": "screenshots/kingshot/frames/slice-007-ev3-000473000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 马车救援 (Convoy Rescue)\n将车队救援、守城胜利与首名讨伐英雄连在一起。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 升级为小型城镇，接应逃来的马车",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 领地守卫（完成城镇升级、接回逃难车队）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "小型城镇阶段",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "艾丽丝被围后向奎恩求救；马车带人逃回领地，追兵随即逼近。此前的扩建目标转成守住这批人。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 马车救援 (Convoy Rescue)",
+        "start": 420.0,
+        "end": 540.0
+      },
+      "confidence": 0.95,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "从林中求救到追兵抵城"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "完成升级后观看马车逃亡，末段重新走位守城。小型城镇标志、马车抵达和刷怪先后出现。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-007-ev1-000443000.jpg",
+          "note": "07:23.0 奎恩遭持械追兵威胁"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-007-ev2-000458000.jpg",
+          "note": "07:38.0 马车冲入领地呼救"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-007-ev3-000473000.jpg",
+          "note": "07:53.0 敌人追至防御塔附近"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 8,
+      "start": 480.0,
+      "end": 540.0,
+      "main_frame": {
+        "timestamp": 510.0,
+        "path": "screenshots/kingshot/frames/slice-008-main-000510000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 486.0,
+          "path": "screenshots/kingshot/frames/slice-008-ev1-000486000.jpg"
+        },
+        {
+          "timestamp": 515.0,
+          "path": "screenshots/kingshot/frames/slice-008-ev2-000515000.jpg"
+        },
+        {
+          "timestamp": 523.0,
+          "path": "screenshots/kingshot/frames/slice-008-ev3-000523000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 马车救援 (Convoy Rescue)\n将车队救援、守城胜利与首名讨伐英雄连在一起。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 击退追兵，带奎恩参加讨伐",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 领地守卫（控制领主守城、获得英雄、编入小队）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "SR奎恩、讨伐、小队布阵",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "讨伐战场与小队阵地",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "威廉一行守住聚落。胜利后奎恩加入，刚在故事中接应马车的人随即成为可上阵英雄。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 马车救援 (Convoy Rescue)",
+        "start": 420.0,
+        "end": 540.0
+      },
+      "confidence": 0.95,
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "守城解围、英雄加入，随即由防守转为出击"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "在大敌和红圈之间移动，守城后将奎恩编进小队。击中、清敌、胜利、英雄卡和首次出战集中出现。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-008-ev1-000486000.jpg",
+          "note": "08:06.0 红圈攻击覆盖英雄附近"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-008-ev2-000515000.jpg",
+          "note": "08:35.0 守城胜利结算"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-008-ev3-000523000.jpg",
+          "note": "08:43.0 SR奎恩获得演出"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 9,
+      "start": 540.0,
+      "end": 600.0,
+      "main_frame": {
+        "timestamp": 570.0,
+        "path": "screenshots/kingshot/frames/slice-009-main-000570000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 546.0,
+          "path": "screenshots/kingshot/frames/slice-009-ev1-000546000.jpg"
+        },
+        {
+          "timestamp": 551.0,
+          "path": "screenshots/kingshot/frames/slice-009-ev2-000551000.jpg"
+        },
+        {
+          "timestamp": 574.0,
+          "path": "screenshots/kingshot/frames/slice-009-ev3-000574000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 讨伐受阻与补强 (Squad Progression)\n先用单英雄试战，再通过招募和双人阵容越过瓶颈。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 连续推进讨伐关卡并学会放技能",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T4 英雄讨伐（编队、等能量、点技能、继续下一关）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "英雄主动技能",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 讨伐受阻与补强 (Squad Progression)",
+        "start": 540.0,
+        "end": 780.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "技能击中后很快出现胜利或下一次布阵"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从首场单英雄战斗进入数轮短关。技能变亮、击中、胜利和下一关形成稳定节拍。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-009-ev1-000546000.jpg",
+          "note": "09:06.0 教学遮罩指向英雄技能"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-009-ev2-000551000.jpg",
+          "note": "09:11.0 首场讨伐胜利"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-009-ev3-000574000.jpg",
+          "note": "09:34.0 队伍进入又一场讨伐"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 10,
+      "start": 600.0,
+      "end": 660.0,
+      "main_frame": {
+        "timestamp": 630.0,
+        "path": "screenshots/kingshot/frames/slice-010-main-000630000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 625.0,
+          "path": "screenshots/kingshot/frames/slice-010-ev1-000625000.jpg"
+        },
+        {
+          "timestamp": 645.0,
+          "path": "screenshots/kingshot/frames/slice-010-ev2-000645000.jpg"
+        },
+        {
+          "timestamp": 655.0,
+          "path": "screenshots/kingshot/frames/slice-010-ev3-000655000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 讨伐受阻与补强 (Squad Progression)\n先用单英雄试战，再通过招募和双人阵容越过瓶颈。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 在讨伐受阻后寻找第二名英雄",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T4 英雄讨伐（单人挑战、失败、转入招募）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "战败提升建议、英雄招募入口",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 讨伐受阻与补强 (Squad Progression)",
+        "start": 540.0,
+        "end": 780.0
+      },
+      "confidence": 0.95,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "单人战败后出现补强指引"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "再次尝试单人讨伐，失败后按提升建议返回城内。失败页把问题指向英雄与阵容，招募入口随即出现。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-010-ev1-000625000.jpg",
+          "note": "10:25.0 单英雄再次挑战"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-010-ev2-000645000.jpg",
+          "note": "10:45.0 战败与提升建议"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-010-ev3-000655000.jpg",
+          "note": "10:55.0 高级招募与史诗招募界面"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 11,
+      "start": 660.0,
+      "end": 720.0,
+      "main_frame": {
+        "timestamp": 690.0,
+        "path": "screenshots/kingshot/frames/slice-011-main-000690000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 660.0,
+          "path": "screenshots/kingshot/frames/slice-011-ev1-000660000.jpg"
+        },
+        {
+          "timestamp": 685.0,
+          "path": "screenshots/kingshot/frames/slice-011-ev2-000685000.jpg"
+        },
+        {
+          "timestamp": 710.0,
+          "path": "screenshots/kingshot/frames/slice-011-ev3-000710000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 讨伐受阻与补强 (Squad Progression)\n先用单英雄试战，再通过招募和双人阵容越过瓶颈。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 招募霍华德，验证双人阵容",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T5 英雄养成（招募、双人上阵、再战）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "霍华德、双人阵容",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 讨伐受阻与补强 (Squad Progression)",
+        "start": 540.0,
+        "end": 780.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "新英雄上阵后再次打到胜利"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "从招募页回到关卡，将盾兵英雄和奎恩同时上阵。双头像与两条技能条，让补强效果在下一战可见。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-011-ev1-000660000.jpg",
+          "note": "11:00.0 获得持盾英雄霍华德"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-011-ev2-000685000.jpg",
+          "note": "11:25.0 小队设置出现两名英雄"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-011-ev3-000710000.jpg",
+          "note": "11:50.0 双人阵容推进战斗"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 12,
+      "start": 720.0,
+      "end": 780.0,
+      "main_frame": {
+        "timestamp": 750.0,
+        "path": "screenshots/kingshot/frames/slice-012-main-000750000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 725.0,
+          "path": "screenshots/kingshot/frames/slice-012-ev1-000725000.jpg"
+        },
+        {
+          "timestamp": 745.0,
+          "path": "screenshots/kingshot/frames/slice-012-ev2-000745000.jpg"
+        },
+        {
+          "timestamp": 770.0,
+          "path": "screenshots/kingshot/frames/slice-012-ev3-000770000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 讨伐受阻与补强 (Squad Progression)\n先用单英雄试战，再通过招募和双人阵容越过瓶颈。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 接续讨伐，领取奖励后回城",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T4 英雄讨伐（释放双人技能、结算、返回生产建筑）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 讨伐受阻与补强 (Squad Progression)",
+        "start": 540.0,
+        "end": 780.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "连续放技与胜利奖励"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "交替用技能，结束挑战后回到马车和工坊。胜利物品、宝箱以及下一建设进度依次出现。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-012-ev1-000725000.jpg",
+          "note": "12:05.0 胜利奖励"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-012-ev2-000745000.jpg",
+          "note": "12:25.0 两名英雄的技能图标与交战画面"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-012-ev3-000770000.jpg",
+          "note": "12:50.0 返回工坊设施面板"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 13,
+      "start": 780.0,
+      "end": 840.0,
+      "main_frame": {
+        "timestamp": 810.0,
+        "path": "screenshots/kingshot/frames/slice-013-main-000810000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 790.0,
+          "path": "screenshots/kingshot/frames/slice-013-ev1-000790000.jpg"
+        },
+        {
+          "timestamp": 815.0,
+          "path": "screenshots/kingshot/frames/slice-013-ev2-000815000.jpg"
+        },
+        {
+          "timestamp": 835.0,
+          "path": "screenshots/kingshot/frames/slice-013-ev3-000835000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 生产与养成 (Production)\n利用城内队列扩充生产，同时准备下一轮英雄战。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 协调两条施工队列，推进城建",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T3 城镇建设（查看建造队列、切换工地、分派工程）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "实力 44,134（13:30）",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 生产与养成 (Production)",
+        "start": 780.0,
+        "end": 1020.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "石料厂和伐木场同时施工"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在河岸设施、队列表与多个工地间切换。队列表同时列出两处工程和各自的剩余时间。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-013-ev1-000790000.jpg",
+          "note": "13:10.0 河岸建筑施工"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-013-ev2-000815000.jpg",
+          "note": "13:35.0 建造队列显示石料厂及伐木场两条工程"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-013-ev3-000835000.jpg",
+          "note": "13:55.0 数栋设施同时出现在城镇视野"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 14,
+      "start": 840.0,
+      "end": 900.0,
+      "main_frame": {
+        "timestamp": 870.0,
+        "path": "screenshots/kingshot/frames/slice-014-main-000870000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 865.0,
+          "path": "screenshots/kingshot/frames/slice-014-ev1-000865000.jpg"
+        },
+        {
+          "timestamp": 875.0,
+          "path": "screenshots/kingshot/frames/slice-014-ev2-000875000.jpg"
+        },
+        {
+          "timestamp": 890.0,
+          "path": "screenshots/kingshot/frames/slice-014-ev3-000890000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 生产与养成 (Production)\n利用城内队列扩充生产，同时准备下一轮英雄战。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 补齐章节建筑条件，领取活动入口",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T3 城镇建设（升级住房设施、交章节任务）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "七日签到",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "实力 44,722（14:30）",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 生产与养成 (Production)",
+        "start": 780.0,
+        "end": 1020.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "任务完成后增加签到及活动入口"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在民居内升级并按章节清单领奖。房屋外观与七日签到解锁提示先后出现。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-014-ev1-000865000.jpg",
+          "note": "14:25.0 房屋内部设施与升级条件"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-014-ev2-000875000.jpg",
+          "note": "14:35.0 章节任务可领取"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-014-ev3-000890000.jpg",
+          "note": "14:50.0 七日签到入口开启"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 15,
+      "start": 900.0,
+      "end": 960.0,
+      "main_frame": {
+        "timestamp": 930.0,
+        "path": "screenshots/kingshot/frames/slice-015-main-000930000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 905.0,
+          "path": "screenshots/kingshot/frames/slice-015-ev1-000905000.jpg"
+        },
+        {
+          "timestamp": 935.0,
+          "path": "screenshots/kingshot/frames/slice-015-ev2-000935000.jpg"
+        },
+        {
+          "timestamp": 945.0,
+          "path": "screenshots/kingshot/frames/slice-015-ev3-000945000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 生产与养成 (Production)\n利用城内队列扩充生产，同时准备下一轮英雄战。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 提高铁矿厂等级，查看成长活动",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T3 城镇建设（启动铁矿厂工程、查看活动奖励）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "铁矿厂、成长与签到奖励界面",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "实力 50,333（15:30）",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 生产与养成 (Production)",
+        "start": 780.0,
+        "end": 1020.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "铁矿厂施工与奖励预览"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "连续处理矿厂升级，之后浏览成长活动、签到及VIP界面。工地升起、铁炉外观改变，活动面板列出后续奖励。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-015-ev1-000905000.jpg",
+          "note": "15:05.0 铁矿厂进入施工"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-015-ev2-000935000.jpg",
+          "note": "15:35.0 成长任务活动页"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-015-ev3-000945000.jpg",
+          "note": "15:45.0 VIP等级权益面板"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 16,
+      "start": 960.0,
+      "end": 1020.0,
+      "main_frame": {
+        "timestamp": 990.0,
+        "path": "screenshots/kingshot/frames/slice-016-main-000990000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 965.0,
+          "path": "screenshots/kingshot/frames/slice-016-ev1-000965000.jpg"
+        },
+        {
+          "timestamp": 990.0,
+          "path": "screenshots/kingshot/frames/slice-016-ev2-000990000.jpg"
+        },
+        {
+          "timestamp": 1015.0,
+          "path": "screenshots/kingshot/frames/slice-016-ev3-001015000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 生产与养成 (Production)\n利用城内队列扩充生产，同时准备下一轮英雄战。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 给矿厂配工并养成讨伐小队",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T5 英雄养成（分配工人、安排加速、提升英雄）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "英雄升级与升星界面",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "铁矿厂 Lv.5（16:30）",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 生产与养成 (Production)",
+        "start": 780.0,
+        "end": 1020.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "铁矿岗位与英雄成长打开下一轮讨伐"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在岗位、加速与英雄养成之间切换。铁矿厂标出等级，英雄属性与星级可查。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-016-ev1-000965000.jpg",
+          "note": "16:05.0 铁矿厂设施详情"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-016-ev2-000990000.jpg",
+          "note": "16:30.0 铁矿厂Lv.5及空置岗位"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-016-ev3-001015000.jpg",
+          "note": "16:55.0 奎恩英雄升级页"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 17,
+      "start": 1020.0,
+      "end": 1080.0,
+      "main_frame": {
+        "timestamp": 1050.0,
+        "path": "screenshots/kingshot/frames/slice-017-main-001050000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1025.0,
+          "path": "screenshots/kingshot/frames/slice-017-ev1-001025000.jpg"
+        },
+        {
+          "timestamp": 1050.0,
+          "path": "screenshots/kingshot/frames/slice-017-ev2-001050000.jpg"
+        },
+        {
+          "timestamp": 1070.0,
+          "path": "screenshots/kingshot/frames/slice-017-ev3-001070000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 守城与讨伐轮换 (Alternating Battles)\n在领地入侵和英雄关卡间切换，逐步推进城镇中心。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 用强化后的小队再次讨伐",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T4 英雄讨伐（编队、释放双英雄技能、连续战斗）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 守城与讨伐轮换 (Alternating Battles)",
+        "start": 1020.0,
+        "end": 1260.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "强化后的队伍取得胜利并继续下一关"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "两名英雄同场持续交战，等待技能回转。命中、技能特效与结算的间隔短。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-017-ev1-001025000.jpg",
+          "note": "17:05.0 两人上阵交战"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-017-ev2-001050000.jpg",
+          "note": "17:30.0 胜利奖励"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-017-ev3-001070000.jpg",
+          "note": "17:50.0 技能击中敌人"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 18,
+      "start": 1080.0,
+      "end": 1140.0,
+      "main_frame": {
+        "timestamp": 1110.0,
+        "path": "screenshots/kingshot/frames/slice-018-main-001110000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1100.0,
+          "path": "screenshots/kingshot/frames/slice-018-ev1-001100000.jpg"
+        },
+        {
+          "timestamp": 1115.0,
+          "path": "screenshots/kingshot/frames/slice-018-ev2-001115000.jpg"
+        },
+        {
+          "timestamp": 1135.0,
+          "path": "screenshots/kingshot/frames/slice-018-ev3-001135000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 守城与讨伐轮换 (Alternating Battles)\n在领地入侵和英雄关卡间切换，逐步推进城镇中心。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 回城补给，迎击新一轮叛军入侵",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 领地守卫（设置兵种、开箱、启动领地防守）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 守城与讨伐轮换 (Alternating Battles)",
+        "start": 1020.0,
+        "end": 1260.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "入侵倒计时转为大敌压境"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从宝箱与派兵配置切回领地，在多处刷怪点间走位。守军与大敌交战，红圈显示即将落下的攻击。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-018-ev1-001100000.jpg",
+          "note": "18:20.0 宝箱开启"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-018-ev2-001115000.jpg",
+          "note": "18:35.0 敌军入侵挑战入口"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-018-ev3-001135000.jpg",
+          "note": "18:55.0 领地内出现大型敌人与攻击范围"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 19,
+      "start": 1140.0,
+      "end": 1200.0,
+      "main_frame": {
+        "timestamp": 1170.0,
+        "path": "screenshots/kingshot/frames/slice-019-main-001170000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1150.0,
+          "path": "screenshots/kingshot/frames/slice-019-ev1-001150000.jpg"
+        },
+        {
+          "timestamp": 1160.0,
+          "path": "screenshots/kingshot/frames/slice-019-ev2-001160000.jpg"
+        },
+        {
+          "timestamp": 1170.0,
+          "path": "screenshots/kingshot/frames/slice-019-ev3-001170000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 守城与讨伐轮换 (Alternating Battles)\n在领地入侵和英雄关卡间切换，逐步推进城镇中心。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 清完入侵敌人，回到英雄讨伐",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 领地守卫（收尾守城、领奖、回到小队阵地）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 守城与讨伐轮换 (Alternating Battles)",
+        "start": 1020.0,
+        "end": 1260.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "守城胜利后再战第9关"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先处理守城末波，再进双英雄关卡。胜利奖励、小队对阵与技能反馈紧邻。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-019-ev1-001150000.jpg",
+          "note": "19:10.0 守城敌人数接近清空"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-019-ev2-001160000.jpg",
+          "note": "19:20.0 胜利奖励"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-019-ev3-001170000.jpg",
+          "note": "19:30.0 返回小队设置"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 20,
+      "start": 1200.0,
+      "end": 1260.0,
+      "main_frame": {
+        "timestamp": 1230.0,
+        "path": "screenshots/kingshot/frames/slice-020-main-001230000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1210.0,
+          "path": "screenshots/kingshot/frames/slice-020-ev1-001210000.jpg"
+        },
+        {
+          "timestamp": 1230.0,
+          "path": "screenshots/kingshot/frames/slice-020-ev2-001230000.jpg"
+        },
+        {
+          "timestamp": 1250.0,
+          "path": "screenshots/kingshot/frames/slice-020-ev3-001250000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 守城与讨伐轮换 (Alternating Battles)\n在领地入侵和英雄关卡间切换，逐步推进城镇中心。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 查看英雄能力并推进第10关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T4 英雄讨伐（强化奎恩、续打讨伐、领取任务奖励）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 守城与讨伐轮换 (Alternating Battles)",
+        "start": 1020.0,
+        "end": 1260.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "技能和任务领奖提供连续成长反馈"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "关卡中途查看英雄，回到双人战斗并领奖。属性、击中与阶段奖励都有可见结果。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-020-ev1-001210000.jpg",
+          "note": "20:10.0 奎恩英雄详情"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-020-ev2-001230000.jpg",
+          "note": "20:30.0 讨伐第10关技能命中"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-020-ev3-001250000.jpg",
+          "note": "20:50.0 章节奖励"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 21,
+      "start": 1260.0,
+      "end": 1320.0,
+      "main_frame": {
+        "timestamp": 1290.0,
+        "path": "screenshots/kingshot/frames/slice-021-main-001290000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1318.0,
+          "path": "screenshots/kingshot/frames/slice-021-ev1-001318000.jpg"
+        },
+        {
+          "timestamp": 1318.5,
+          "path": "screenshots/kingshot/frames/slice-021-ev2-001318500.jpg"
+        },
+        {
+          "timestamp": 1319.0,
+          "path": "screenshots/kingshot/frames/slice-021-ev3-001319000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P8. 探查城外 (World Discovery)\n用瞭望塔把城内建设连到世界情报目标。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 提升城镇中心，建瞭望塔寻找情报",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T6 世界探索（推进城镇工程、放鹰、切入世界）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "瞭望塔、世界地图与野外事件",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "王国 #2629 世界地图（X:1151，Y:112）",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "城镇中心 Lv.5（21:30）→ 世界城镇标记 Lv.6、实力 77,328（21:59）",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "威廉提出训练鹰隼探查情报；鹰从新建筑飞起，镜头跟随它离开领地，地图上首次出现城外目标。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p8",
+        "name": "P8. 探查城外 (World Discovery)",
+        "start": 1260.0,
+        "end": 1380.0
+      },
+      "confidence": 0.95,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "建瞭望塔后视野从领地跃迁到世界"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先处理升级与资源，再建成瞭望塔，跟随鹰飞出。地图给出带罩城镇、帐篷、野怪和王国坐标。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-021-ev1-001318000.jpg",
+          "note": "21:58.0 云层过渡与底部世界界面"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-021-ev2-001318500.jpg",
+          "note": "21:58.5 薄雾下同时可辨城镇、帐篷与世界坐标"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-021-ev3-001319000.jpg",
+          "note": "21:59.0 世界地图清晰显示王国2629与坐标"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 22,
+      "start": 1320.0,
+      "end": 1380.0,
+      "main_frame": {
+        "timestamp": 1350.0,
+        "path": "screenshots/kingshot/frames/slice-022-main-001350000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1324.0,
+          "path": "screenshots/kingshot/frames/slice-022-ev1-001324000.jpg"
+        },
+        {
+          "timestamp": 1327.0,
+          "path": "screenshots/kingshot/frames/slice-022-ev2-001327000.jpg"
+        },
+        {
+          "timestamp": 1360.0,
+          "path": "screenshots/kingshot/frames/slice-022-ev3-001360000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P8. 探查城外 (World Discovery)\n用瞭望塔把城内建设连到世界情报目标。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 调查野外帐篷，领取情报奖励",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T6 世界探索（点选世界目标、处理情报、取回奖励）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "情报地图、野外目标交互",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "世界事件地图",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "在营地找到布斯特。他请求加入队伍，随后情报界面给出奖励。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p8",
+        "name": "P8. 探查城外 (World Discovery)",
+        "start": 1260.0,
+        "end": 1380.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "野外遇人，界面兑现事件奖励"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在野外节点与情报地图之间往返。奖励、目标标记与距城距离可见。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-022-ev1-001324000.jpg",
+          "note": "22:04.0 布斯特以对话回应"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-022-ev2-001327000.jpg",
+          "note": "22:07.0 事件地图出现任务标记"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-022-ev3-001360000.jpg",
+          "note": "22:40.0 野怪节点旁显示距城19km"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 23,
+      "start": 1380.0,
+      "end": 1440.0,
+      "main_frame": {
+        "timestamp": 1410.0,
+        "path": "screenshots/kingshot/frames/slice-023-main-001410000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1390.0,
+          "path": "screenshots/kingshot/frames/slice-023-ev1-001390000.jpg"
+        },
+        {
+          "timestamp": 1410.0,
+          "path": "screenshots/kingshot/frames/slice-023-ev2-001410000.jpg"
+        },
+        {
+          "timestamp": 1430.0,
+          "path": "screenshots/kingshot/frames/slice-023-ev3-001430000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P9. 世界行军与返城 (World March)\n在世界目标、领主法令、城建和讨伐间建立往返。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 回城调整城建与驻防",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T3 城镇建设（查看城内清单、分兵和住房条件）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p9",
+        "name": "P9. 世界行军与返城 (World March)",
+        "start": 1380.0,
+        "end": 1620.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "任务奖励和可分配兵员提示"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从主线清单转去派兵及住房设施。任务箱进度与岗位、兵种数值可查。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-023-ev1-001390000.jpg",
+          "note": "23:10.0 城镇任务进度箱"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-023-ev2-001410000.jpg",
+          "note": "23:30.0 战士与弓箭手人数分配"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-023-ev3-001430000.jpg",
+          "note": "23:50.0 住房设施面板"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 24,
+      "start": 1440.0,
+      "end": 1500.0,
+      "main_frame": {
+        "timestamp": 1470.0,
+        "path": "screenshots/kingshot/frames/slice-024-main-001470000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1450.0,
+          "path": "screenshots/kingshot/frames/slice-024-ev1-001450000.jpg"
+        },
+        {
+          "timestamp": 1460.0,
+          "path": "screenshots/kingshot/frames/slice-024-ev2-001460000.jpg"
+        },
+        {
+          "timestamp": 1490.0,
+          "path": "screenshots/kingshot/frames/slice-024-ev3-001490000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P9. 世界行军与返城 (World March)\n在世界目标、领主法令、城建和讨伐间建立往返。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 查看队列与礼包后在世界行军",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T6 世界探索（查看雇佣队列、回到野外目标）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "世界行军路径",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p9",
+        "name": "P9. 世界行军与返城 (World March)",
+        "start": 1380.0,
+        "end": 1620.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "城外出现连接目标与队伍的行军线"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从礼包和雇佣队列切回地图，查看部队前往野外节点。绿色路径与队列位置提供行军反馈。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-024-ev1-001450000.jpg",
+          "note": "24:10.0 礼包界面"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-024-ev2-001460000.jpg",
+          "note": "24:20.0 雇佣队列入口"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-024-ev3-001490000.jpg",
+          "note": "24:50.0 绿色行军线连接目标与队伍"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 25,
+      "start": 1500.0,
+      "end": 1560.0,
+      "main_frame": {
+        "timestamp": 1530.0,
+        "path": "screenshots/kingshot/frames/slice-025-main-001530000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1500.0,
+          "path": "screenshots/kingshot/frames/slice-025-ev1-001500000.jpg"
+        },
+        {
+          "timestamp": 1530.0,
+          "path": "screenshots/kingshot/frames/slice-025-ev2-001530000.jpg"
+        },
+        {
+          "timestamp": 1550.0,
+          "path": "screenshots/kingshot/frames/slice-025-ev3-001550000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P9. 世界行军与返城 (World March)\n在世界目标、领主法令、城建和讨伐间建立往返。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 处理野外目标，查看领主法令并接续讨伐",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T4 英雄讨伐（野外行军、查看法令、进入桥面关卡）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "领主法令面板、桥面战场",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "桥面讨伐战场",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p9",
+        "name": "P9. 世界行军与返城 (World March)",
+        "start": 1380.0,
+        "end": 1620.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "野外行动与讨伐目标轮换"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先观察野外队列，再转入法令和关卡界面。目标位置、法令选项和新战场都有直接显示。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-025-ev1-001500000.jpg",
+          "note": "25:00.0 部队在野外目标旁行动"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-025-ev2-001530000.jpg",
+          "note": "25:30.0 领主法令选项"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-025-ev3-001550000.jpg",
+          "note": "25:50.0 讨伐场景切换到桥上"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 26,
+      "start": 1560.0,
+      "end": 1620.0,
+      "main_frame": {
+        "timestamp": 1590.0,
+        "path": "screenshots/kingshot/frames/slice-026-main-001590000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1570.0,
+          "path": "screenshots/kingshot/frames/slice-026-ev1-001570000.jpg"
+        },
+        {
+          "timestamp": 1590.0,
+          "path": "screenshots/kingshot/frames/slice-026-ev2-001590000.jpg"
+        },
+        {
+          "timestamp": 1600.0,
+          "path": "screenshots/kingshot/frames/slice-026-ev3-001600000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P9. 世界行军与返城 (World March)\n在世界目标、领主法令、城建和讨伐间建立往返。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 结算讨伐，回城领取招募收益",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T5 英雄养成（战后回车队、开招募箱、查看限时活动）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p9",
+        "name": "P9. 世界行军与返城 (World March)",
+        "start": 1380.0,
+        "end": 1620.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "招募宝箱与活动预告"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "桥面战斗结束后开箱并查看活动。碎片和物品图标直接给出收益。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-026-ev1-001570000.jpg",
+          "note": "26:10.0 讨伐马车显示关卡进度"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-026-ev2-001590000.jpg",
+          "note": "26:30.0 招募开箱并获得碎片等物品"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-026-ev3-001600000.jpg",
+          "note": "26:40.0 活动信息与倒计时"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 27,
+      "start": 1620.0,
+      "end": 1680.0,
+      "main_frame": {
+        "timestamp": 1650.0,
+        "path": "screenshots/kingshot/frames/slice-027-main-001650000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1640.0,
+          "path": "screenshots/kingshot/frames/slice-027-ev1-001640000.jpg"
+        },
+        {
+          "timestamp": 1660.0,
+          "path": "screenshots/kingshot/frames/slice-027-ev2-001660000.jpg"
+        },
+        {
+          "timestamp": 1670.0,
+          "path": "screenshots/kingshot/frames/slice-027-ev3-001670000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P10. 桥面连续讨伐 (Bridge Campaign)\n在相同桥面上连续检验小队战力。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 在桥头布阵，连续打通讨伐关卡",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T4 英雄讨伐（布阵后使用双人技能推进桥面）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p10",
+        "name": "P10. 桥面连续讨伐 (Bridge Campaign)",
+        "start": 1620.0,
+        "end": 1800.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "连续迎敌并快速转入下一关"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在桥面持续对阵，使用先前学会的技能。技能闪光、敌群消失、下一批入场。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-027-ev1-001640000.jpg",
+          "note": "27:20.0 桥头设置小队"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-027-ev2-001660000.jpg",
+          "note": "27:40.0 双人小队与敌人交战"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-027-ev3-001670000.jpg",
+          "note": "27:50.0 下一轮敌人接战"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 28,
+      "start": 1680.0,
+      "end": 1740.0,
+      "main_frame": {
+        "timestamp": 1710.0,
+        "path": "screenshots/kingshot/frames/slice-028-main-001710000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1690.0,
+          "path": "screenshots/kingshot/frames/slice-028-ev1-001690000.jpg"
+        },
+        {
+          "timestamp": 1710.0,
+          "path": "screenshots/kingshot/frames/slice-028-ev2-001710000.jpg"
+        },
+        {
+          "timestamp": 1730.0,
+          "path": "screenshots/kingshot/frames/slice-028-ev3-001730000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P10. 桥面连续讨伐 (Bridge Campaign)\n在相同桥面上连续检验小队战力。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 连续推进桥面讨伐",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T4 英雄讨伐（重复放技、过关、继续战斗）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p10",
+        "name": "P10. 桥面连续讨伐 (Bridge Campaign)",
+        "start": 1620.0,
+        "end": 1800.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "技能充能与敌群刷新"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "相同双英雄在同一座桥上连续交手。有技能和击倒反馈，作战场景稳定。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-028-ev1-001690000.jpg",
+          "note": "28:10.0 技能释放"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-028-ev2-001710000.jpg",
+          "note": "28:30.0 第15关双方交战"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-028-ev3-001730000.jpg",
+          "note": "28:50.0 下一组敌人推进"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 29,
+      "start": 1740.0,
+      "end": 1800.0,
+      "main_frame": {
+        "timestamp": 1770.0,
+        "path": "screenshots/kingshot/frames/slice-029-main-001770000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1750.0,
+          "path": "screenshots/kingshot/frames/slice-029-ev1-001750000.jpg"
+        },
+        {
+          "timestamp": 1770.0,
+          "path": "screenshots/kingshot/frames/slice-029-ev2-001770000.jpg"
+        },
+        {
+          "timestamp": 1790.0,
+          "path": "screenshots/kingshot/frames/slice-029-ev3-001790000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P10. 桥面连续讨伐 (Bridge Campaign)\n在相同桥面上连续检验小队战力。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 打到第18关并结算",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T4 英雄讨伐（重新确认小队、快速推进后续关卡）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p10",
+        "name": "P10. 桥面连续讨伐 (Bridge Campaign)",
+        "start": 1620.0,
+        "end": 1800.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "关卡号上升，胜利给出继续按钮"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "小队设置与桥上交战交替，仍是双人阵容。胜利奖励衔接到下一次挑战。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-029-ev1-001750000.jpg",
+          "note": "29:10.0 新关卡对阵演出"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-029-ev2-001770000.jpg",
+          "note": "29:30.0 第18关小队设置"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-029-ev3-001790000.jpg",
+          "note": "29:50.0 胜利后可继续讨伐"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 30,
+      "start": 1800.0,
+      "end": 2100.0,
+      "main_frame": {
+        "timestamp": 1950.0,
+        "path": "screenshots/kingshot/frames/slice-030-main-001950000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1850.0,
+          "path": "screenshots/kingshot/frames/slice-030-ev1-001850000.jpg"
+        },
+        {
+          "timestamp": 1960.0,
+          "path": "screenshots/kingshot/frames/slice-030-ev2-001960000.jpg"
+        },
+        {
+          "timestamp": 2010.0,
+          "path": "screenshots/kingshot/frames/slice-030-ev3-002010000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P11. 城镇建设与战后救治 (Town and Clinic)\n在既有成长系统中穿插一次有剧情后果的守城。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成第20关，回城处理发展科技与升级",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T3 城镇建设（连续讨伐、结算、科技及建筑升级）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "联盟科技·发展",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p11",
+        "name": "P11. 城镇建设与战后救治 (Town and Clinic)",
+        "start": 1800.0,
+        "end": 2400.0
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "第20关结算之后出现一轮城内成长反馈"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "开头是桥上作战，随后在工位、科技树和城镇中心间切换。招募箱、建筑等级变化及工程读秒密集。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-030-ev1-001850000.jpg",
+          "note": "30:50.0 第20关后胜利结算"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-030-ev2-001960000.jpg",
+          "note": "32:40.0 联盟科技的发展页"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-030-ev3-002010000.jpg",
+          "note": "33:30.0 派兵人数分配"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 31,
+      "start": 2100.0,
+      "end": 2400.0,
+      "main_frame": {
+        "timestamp": 2250.0,
+        "path": "screenshots/kingshot/frames/slice-031-main-002250000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2213.0,
+          "path": "screenshots/kingshot/frames/slice-031-ev1-002213000.jpg"
+        },
+        {
+          "timestamp": 2219.0,
+          "path": "screenshots/kingshot/frames/slice-031-ev2-002219000.jpg"
+        },
+        {
+          "timestamp": 2231.0,
+          "path": "screenshots/kingshot/frames/slice-031-ev3-002231000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P11. 城镇建设与战后救治 (Town and Clinic)\n在既有成长系统中穿插一次有剧情后果的守城。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 应对叛军入侵，处理战后伤员",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 领地守卫（守住城门、引出诊所、恢复城内事务）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "诊所治疗引导",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "守城胜利后有居民倒地，同伴上前查看，辨认出伤势。威廉要求建诊所救治，随后出现诊所和治疗倒计时。",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p11",
+        "name": "P11. 城镇建设与战后救治 (Town and Clinic)",
+        "start": 1800.0,
+        "end": 2400.0
+      },
+      "confidence": 0.95,
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "上一秒还在庆祝守住城门，随即发现有人受伤"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "入侵时在城门两侧走位，战后转向诊所，稍后重返讨伐。守城胜利、伤员倒下、诊所标识和治疗计时连续可见。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-031-ev1-002213000.jpg",
+          "note": "36:53.0 战后有居民倒地，同伴上前查看"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-031-ev2-002219000.jpg",
+          "note": "36:59.0 威廉要求建造诊所救治病患"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-031-ev3-002231000.jpg",
+          "note": "37:11.0 绿色十字诊所上出现治疗相关对白和计时"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 32,
+      "start": 2400.0,
+      "end": 2700.0,
+      "main_frame": {
+        "timestamp": 2550.0,
+        "path": "screenshots/kingshot/frames/slice-032-main-002550000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2440.0,
+          "path": "screenshots/kingshot/frames/slice-032-ev1-002440000.jpg"
+        },
+        {
+          "timestamp": 2560.0,
+          "path": "screenshots/kingshot/frames/slice-032-ev2-002560000.jpg"
+        },
+        {
+          "timestamp": 2660.0,
+          "path": "screenshots/kingshot/frames/slice-032-ev3-002660000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P12. 连续战斗与防御改装 (Defense Upgrades)\n交替推进英雄讨伐与领地防御，将守城收益投回城防。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 整理英雄，防住下一波，再挑战讨伐",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 领地守卫（养成、出击、胜利后继续推关）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "英雄档案与故事页",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p12",
+        "name": "P12. 连续战斗与防御改装 (Defense Upgrades)",
+        "start": 2400.0,
+        "end": 3062.15551
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "守城胜利与英雄讨伐交替给出奖励"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前段查看英雄及联盟资料，随后走位守城并打多轮讨伐。守城胜利页与英雄关卡的两套反馈清晰可分。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-032-ev1-002440000.jpg",
+          "note": "40:40.0 英雄故事与人物资料"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-032-ev2-002560000.jpg",
+          "note": "42:40.0 守城胜利结算"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-032-ev3-002660000.jpg",
+          "note": "44:20.0 讨伐胜利结算"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 33,
+      "start": 2700.0,
+      "end": 3000.0,
+      "main_frame": {
+        "timestamp": 2850.0,
+        "path": "screenshots/kingshot/frames/slice-033-main-002850000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2810.0,
+          "path": "screenshots/kingshot/frames/slice-033-ev1-002810000.jpg"
+        },
+        {
+          "timestamp": 2910.0,
+          "path": "screenshots/kingshot/frames/slice-033-ev2-002910000.jpg"
+        },
+        {
+          "timestamp": 2990.0,
+          "path": "screenshots/kingshot/frames/slice-033-ev3-002990000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P12. 连续战斗与防御改装 (Defense Upgrades)\n交替推进英雄讨伐与领地防御，将守城收益投回城防。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 从英雄连胜切回城门，连续防守",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 领地守卫（重复讨伐与入侵、在敌群间移动）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p12",
+        "name": "P12. 连续战斗与防御改装 (Defense Upgrades)",
+        "start": 2400.0,
+        "end": 3062.15551
+      },
+      "confidence": 0.9,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "城外连战中出现虚弱恢复倒数"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先在英雄关卡连续战斗，再回领地应对不同方向来敌。英雄战和守城均有结算，49:45起出现虚弱恢复倒数。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-033-ev1-002810000.jpg",
+          "note": "46:50.0 英雄讨伐结算"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-033-ev2-002910000.jpg",
+          "note": "48:30.0 城门遭遇战后的胜利结算"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-033-ev3-002990000.jpg",
+          "note": "49:50.0 城墙外显示虚弱恢复中，倒数至4"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 34,
+      "start": 3000.0,
+      "end": 3062.15551,
+      "main_frame": {
+        "timestamp": 3031.0777550000003,
+        "path": "screenshots/kingshot/frames/slice-034-main-003031078.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 3008.0,
+          "path": "screenshots/kingshot/frames/slice-034-ev1-003008000.jpg"
+        },
+        {
+          "timestamp": 3024.0,
+          "path": "screenshots/kingshot/frames/slice-034-ev2-003024000.jpg"
+        },
+        {
+          "timestamp": 3031.0,
+          "path": "screenshots/kingshot/frames/slice-034-ev3-003031000.jpg"
+        }
+      ],
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P12. 连续战斗与防御改装 (Defense Upgrades)\n交替推进英雄讨伐与领地防御，将守城收益投回城防。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 击退剩余叛军，改装防御塔",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T3 城镇建设（收尾守城、接纳居民、将箭塔改装为炮塔）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "防御塔改装",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "实力 156,308（50:31）",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "stage_range": {
+        "stage_id": "p12",
+        "name": "P12. 连续战斗与防御改装 (Defense Upgrades)",
+        "start": 2400.0,
+        "end": 3062.15551
+      },
+      "confidence": 0.95,
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "50:08守城胜利，随后迎来居民并改装炮塔"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "清完残敌后调整派兵，在防御塔里选择炮塔。胜利、居民抵达、塔顶更换火炮，都有直接画面反馈。"
+      },
+      "evidence": [
+        {
+          "frame": "screenshots/kingshot/frames/slice-034-ev1-003008000.jpg",
+          "note": "50:08.0 守城胜利"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-034-ev2-003024000.jpg",
+          "note": "50:24.0 防御塔1改装为炮塔"
+        },
+        {
+          "frame": "screenshots/kingshot/frames/slice-034-ev3-003031000.jpg",
+          "note": "50:31.0 防御塔2面板显示Lv.3与升级条件"
+        }
+      ],
+      "open_questions": []
+    }
+  ],
+  "timeline_milestones": [
+    {
+      "id": "first-repair",
+      "type": "cg_end",
+      "label": "开场结束 · 修缮破屋",
+      "timestamp": 24.5,
+      "slice_index": 0,
+      "note": "威廉说明修缮办法后，破屋首次出现可点击的锤子标记。"
+    },
+    {
+      "id": "world-map",
+      "type": "slg_entry",
+      "label": "首次进入 SLG 世界地图",
+      "timestamp": 1318.5,
+      "slice_index": 21,
+      "note": "21:58仍在云层中；21:58.5可辨领地、营地、野怪及王国坐标；21:59画面清晰，#2629 X:1151 Y:112。"
+    }
+  ],
+  "global_curves": {
+    "scale": {
+      "min": 0,
+      "max": 5
+    },
+    "points": [
+      {
+        "start": 0.0,
+        "end": 60.0,
+        "emotion": {
+          "narrative_score": 3.5,
+          "supporting_score": 3.0,
+          "intensity": 3.5,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency"
+          ],
+          "event": "追逐、解围与第二次预警连在一起",
+          "reason": "林中两人被叛军追上。威廉击退追兵，带他们到破屋避难。修好房屋后，警报再起。"
+        },
+        "experience": {
+          "score": 2.7,
+          "basis": {
+            "gameplay_concentration": "跟随角色进入营地，点击修缮并选择兵种",
+            "feedback_density": "破屋翻新，首位守卫就位",
+            "goal_challenge": "在陌生领地先安顿下来，再准备守住入口",
+            "interruption": "开场大半由对白和镜头驱动"
+          },
+          "summary": "在陌生领地先安顿下来，再准备守住入口。开场大半由对白和镜头驱动。",
+          "progression_pull": {
+            "score": 5.0,
+            "reason": "营地修缮、兵种选择"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "full_break",
+            "reason": "修缮据点、选择战士或弓箭手。跟随角色进入营地，点击修缮并选择兵种。"
+          },
+          "effective_score": 3.3,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 60.0,
+        "end": 120.0,
+        "emotion": {
+          "narrative_score": 2.0,
+          "supporting_score": 3.0,
+          "intensity": 2.3,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "relief"
+          ],
+          "event": "首战解围后揭示饥饿问题",
+          "reason": "打退来敌后，同伴听见肚子叫。居民进入新建厨房吃饭，将首战后的喘息变成供餐教学。"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "战场内移动清敌，随后建厨房并点选食物",
+            "feedback_density": "敌人数归零，房屋实体出现，居民就餐",
+            "goal_challenge": "把眼前的生存问题落实为岗位和产出",
+            "interruption": "战斗与经营由短对白衔接"
+          },
+          "summary": "把眼前的生存问题落实为岗位和产出。战斗与经营由短对白衔接。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "摇杆迎敌、厨房岗位、餐食选择"
+          },
+          "repetition_context": {
+            "loop_family_id": "food",
+            "variation": "partial_break",
+            "reason": "移动迎敌、建厨房、分配厨工。战场内移动清敌，随后建厨房并点选食物。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 120.0,
+        "end": 180.0,
+        "emotion": {
+          "narrative_score": 2.8,
+          "supporting_score": 4.0,
+          "intensity": 3.2,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency"
+          ],
+          "event": "难民报告与夜袭形成预警和兑现",
+          "reason": "难民提到袭击。威廉召集领民，镜头转入夜色，来敌从多个入口逼近。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "先筹备兵力，再移动到红色来敌方向",
+            "feedback_density": "守卫就位，敌人数量随命中下降",
+            "goal_challenge": "如何在两个方向之间移动成为当场问题",
+            "interruption": "前半段对白与分兵面板占用操作时间"
+          },
+          "summary": "如何在两个方向之间移动成为当场问题。前半段对白与分兵面板占用操作时间。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "防御建筑二选一、派兵比例"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "partial_break",
+            "reason": "选择防御建筑、敲钟、分配兵种。先筹备兵力，再移动到红色来敌方向。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 180.0,
+        "end": 240.0,
+        "emotion": {
+          "narrative_score": 2.0,
+          "supporting_score": 4.0,
+          "intensity": 2.6,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "combat",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "战后宝箱和重建目标接续夜袭",
+          "reason": "夜袭平息后，居民在宝箱旁谈论重建；第1章将长期目标落到城镇建筑上。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "在两侧敌人之间移位，清场后开启宝箱与任务清单",
+            "feedback_density": "清敌、宝箱、章节开启、建筑落成接连发生",
+            "goal_challenge": "将刚获得的奖励投入重建",
+            "interruption": "切入章节画面后转为按清单操作"
+          },
+          "summary": "将刚获得的奖励投入重建。切入章节画面后转为按清单操作。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "章节任务清单、生产建筑工位"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "reinforcement",
+            "reason": "移动清场、开宝箱、领取章节任务。在两侧敌人之间移位，清场后开启宝箱与任务清单。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 240.0,
+        "end": 300.0,
+        "emotion": {
+          "narrative_score": 1.8,
+          "supporting_score": 3.0,
+          "intensity": 2.2,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "urgency",
+            "progression_reward"
+          ],
+          "event": "敌人入侵预告与居民抵达并置",
+          "reason": "入侵预告出现后，第2章要求收容难民。新居民来到聚落，住房成为下一项建设目标。"
+        },
+        "experience": {
+          "score": 3.2,
+          "basis": {
+            "gameplay_concentration": "在住宅和工位间切换，逐项补齐升级条件",
+            "feedback_density": "家具解锁和居民抵达弹窗说明了扩建收益",
+            "goal_challenge": "要在城内继续容纳新来者",
+            "interruption": "反复进入家具页及领取章节奖励"
+          },
+          "summary": "要在城内继续容纳新来者。反复进入家具页及领取章节奖励。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "居民抵达、住房家具"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "reinforcement",
+            "reason": "升级家具、领章奖、扩充住房。在住宅和工位间切换，逐项补齐升级条件。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 300.0,
+        "end": 360.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "城镇中心升级与章节奖励",
+          "reason": "第2章完成给宝石、木材和食物，随后开放河岸工地。"
+        },
+        "experience": {
+          "score": 3.0,
+          "basis": {
+            "gameplay_concentration": "在生产设施、中心建筑和下一处工地间切换",
+            "feedback_density": "第2章完成给宝石、木材和食物，随后开放河岸工地",
+            "goal_challenge": "建筑前置把多个工地串成同一目标",
+            "interruption": "队列说明与奖励停留切断连续施工"
+          },
+          "summary": "建筑前置把多个工地串成同一目标。队列说明与奖励停留切断连续施工。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "雇佣队列提示、第3章领地扩张"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "reinforcement",
+            "reason": "补齐建筑前置、加速、领取章节箱。在生产设施、中心建筑和下一处工地间切换。"
+          },
+          "effective_score": 3.4,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 360.0,
+        "end": 420.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.0,
+          "intensity": 0.6,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "设施完工与工位投入使用",
+          "reason": "工人上岗、施工计时结束与设施升级清楚可见。"
+        },
+        "experience": {
+          "score": 2.6,
+          "basis": {
+            "gameplay_concentration": "重复进入建筑分配页，安排工人并提升内部设备",
+            "feedback_density": "工人上岗、施工计时结束与设施升级清楚可见",
+            "goal_challenge": "在有限岗位间分派劳动力",
+            "interruption": "施工读秒与多层建筑详情降低操作密度"
+          },
+          "summary": "在有限岗位间分派劳动力。施工读秒与多层建筑详情降低操作密度。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "在有限岗位间分派劳动力"
+          },
+          "repetition_context": {
+            "loop_family_id": "food",
+            "variation": "reinforcement",
+            "reason": "升级采集设施、配人、再升厨房。重复进入建筑分配页，安排工人并提升内部设备。"
+          },
+          "effective_score": 2.8,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 420.0,
+        "end": 480.0,
+        "emotion": {
+          "narrative_score": 4.0,
+          "supporting_score": 4.5,
+          "intensity": 4.1,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency"
+          ],
+          "event": "从林中求救到追兵抵城",
+          "reason": "艾丽丝被围后向奎恩求救；马车带人逃回领地，追兵随即逼近。此前的扩建目标转成守住这批人。"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "完成升级后观看马车逃亡，末段重新走位守城",
+            "feedback_density": "小型城镇标志、马车抵达和刷怪先后出现",
+            "goal_challenge": "先由对白交代救谁，再让玩家处理追兵",
+            "interruption": "马车逃亡主要通过演出交代"
+          },
+          "summary": "先由对白交代救谁，再让玩家处理追兵。马车逃亡主要通过演出交代。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "小型城镇阶段"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "partial_break",
+            "reason": "完成城镇升级、接回逃难车队。完成升级后观看马车逃亡，末段重新走位守城。"
+          },
+          "effective_score": 4.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 480.0,
+        "end": 540.0,
+        "emotion": {
+          "narrative_score": 4.3,
+          "supporting_score": 5.0,
+          "intensity": 4.5,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "combat",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "守城解围、英雄加入，随即由防守转为出击",
+          "reason": "威廉一行守住聚落。胜利后奎恩加入，刚在故事中接应马车的人随即成为可上阵英雄。"
+        },
+        "experience": {
+          "score": 4.6,
+          "basis": {
+            "gameplay_concentration": "在大敌和红圈之间移动，守城后将奎恩编进小队",
+            "feedback_density": "击中、清敌、胜利、英雄卡和首次出战集中出现",
+            "goal_challenge": "守住领地的操作有即时结果，招募对象又与前一段相连",
+            "interruption": "英雄获取与模式说明带来短暂换场"
+          },
+          "summary": "守住领地的操作有即时结果，招募对象又与前一段相连。英雄获取与模式说明带来短暂换场。",
+          "progression_pull": {
+            "score": 5.0,
+            "reason": "SR奎恩、讨伐、小队布阵"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "full_break",
+            "reason": "控制领主守城、获得英雄、编入小队。在大敌和红圈之间移动，守城后将奎恩编进小队。"
+          },
+          "effective_score": 5.0,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 540.0,
+        "end": 600.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "技能击中后很快出现胜利或下一次布阵",
+          "reason": "技能变亮、击中、胜利和下一关形成稳定节拍。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "从首场单英雄战斗进入数轮短关",
+            "feedback_density": "技能变亮、击中、胜利和下一关形成稳定节拍",
+            "goal_challenge": "掌握出手时机，沿关卡向前走",
+            "interruption": "每关经过阵型或结算页"
+          },
+          "summary": "掌握出手时机，沿关卡向前走。每关经过阵型或结算页。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "英雄主动技能"
+          },
+          "repetition_context": {
+            "loop_family_id": "campaign",
+            "variation": "partial_break",
+            "reason": "编队、等能量、点技能、继续下一关。从首场单英雄战斗进入数轮短关。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 600.0,
+        "end": 660.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "negative",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "单人战败后出现补强指引",
+          "reason": "失败页把问题指向英雄与阵容，招募入口随即出现。"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "再次尝试单人讨伐，失败后按提升建议返回城内",
+            "feedback_density": "失败页把问题指向英雄与阵容，招募入口随即出现",
+            "goal_challenge": "前几关的打法遇到可见瓶颈",
+            "interruption": "章节提示、评价弹窗及回城分散注意"
+          },
+          "summary": "前几关的打法遇到可见瓶颈。章节提示、评价弹窗及回城分散注意。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "战败提升建议、英雄招募入口"
+          },
+          "repetition_context": {
+            "loop_family_id": "campaign",
+            "variation": "reinforcement",
+            "reason": "单人挑战、失败、转入招募。再次尝试单人讨伐，失败后按提升建议返回城内。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 660.0,
+        "end": 720.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "新英雄上阵后再次打到胜利",
+          "reason": "双头像与两条技能条，让补强效果在下一战可见。"
+        },
+        "experience": {
+          "score": 4.2,
+          "basis": {
+            "gameplay_concentration": "从招募页回到关卡，将盾兵英雄和奎恩同时上阵",
+            "feedback_density": "双头像与两条技能条，让补强效果在下一战可见",
+            "goal_challenge": "观察增加一名英雄后能否越过关卡",
+            "interruption": "招募开箱和任务面板短暂隔开两场战斗"
+          },
+          "summary": "观察增加一名英雄后能否越过关卡。招募开箱和任务面板短暂隔开两场战斗。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "霍华德、双人阵容"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "招募、双人上阵、再战。从招募页回到关卡，将盾兵英雄和奎恩同时上阵。"
+          },
+          "effective_score": 4.7,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 720.0,
+        "end": 780.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "连续放技与胜利奖励",
+          "reason": "胜利物品、宝箱以及下一建设进度依次出现。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "交替用技能，结束挑战后回到马车和工坊",
+            "feedback_density": "胜利物品、宝箱以及下一建设进度依次出现",
+            "goal_challenge": "既有双人组合继续对付下一批敌人",
+            "interruption": "开箱和回城中断战斗节拍"
+          },
+          "summary": "既有双人组合继续对付下一批敌人。开箱和回城中断战斗节拍。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "既有双人组合继续对付下一批敌人"
+          },
+          "repetition_context": {
+            "loop_family_id": "campaign",
+            "variation": "reinforcement",
+            "reason": "释放双人技能、结算、返回生产建筑。交替用技能，结束挑战后回到马车和工坊。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 780.0,
+        "end": 840.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.0,
+          "intensity": 0.6,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "石料厂和伐木场同时施工",
+          "reason": "队列表同时列出两处工程和各自的剩余时间。"
+        },
+        "experience": {
+          "score": 2.7,
+          "basis": {
+            "gameplay_concentration": "在河岸设施、队列表与多个工地间切换",
+            "feedback_density": "队列表同时列出两处工程和各自的剩余时间",
+            "goal_challenge": "利用两条队列推进建筑前置",
+            "interruption": "查邮件、切工地会拉开两次完工反馈"
+          },
+          "summary": "利用两条队列推进建筑前置。查邮件、切工地会拉开两次完工反馈。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "利用两条队列推进建筑前置"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "reinforcement",
+            "reason": "查看建造队列、切换工地、分派工程。在河岸设施、队列表与多个工地间切换。"
+          },
+          "effective_score": 2.9,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 840.0,
+        "end": 900.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.0,
+          "intensity": 0.6,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "任务完成后增加签到及活动入口",
+          "reason": "房屋外观与七日签到解锁提示先后出现。"
+        },
+        "experience": {
+          "score": 2.5,
+          "basis": {
+            "gameplay_concentration": "在民居内升级并按章节清单领奖",
+            "feedback_density": "房屋外观与七日签到解锁提示先后出现",
+            "goal_challenge": "下一阶段由清单引导",
+            "interruption": "多次从建筑页面返回清单"
+          },
+          "summary": "下一阶段由清单引导。多次从建筑页面返回清单。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "七日签到"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "reinforcement",
+            "reason": "升级住房设施、交章节任务。在民居内升级并按章节清单领奖。"
+          },
+          "effective_score": 2.7,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 900.0,
+        "end": 960.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.0,
+          "intensity": 0.6,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "铁矿厂施工与奖励预览",
+          "reason": "工地升起、铁炉外观改变，活动面板列出后续奖励。"
+        },
+        "experience": {
+          "score": 2.2,
+          "basis": {
+            "gameplay_concentration": "连续处理矿厂升级，之后浏览成长活动、签到及VIP界面",
+            "feedback_density": "工地升起、铁炉外观改变，活动面板列出后续奖励",
+            "goal_challenge": "眼前目标集中在铁矿厂的成长",
+            "interruption": "多张活动和权益面板占据本片后半段"
+          },
+          "summary": "眼前目标集中在铁矿厂的成长。多张活动和权益面板占据本片后半段。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "铁矿厂、成长与签到奖励界面"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "reinforcement",
+            "reason": "启动铁矿厂工程、查看活动奖励。连续处理矿厂升级，之后浏览成长活动、签到及VIP界面。"
+          },
+          "effective_score": 2.4,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 3
+          }
+        }
+      },
+      {
+        "start": 960.0,
+        "end": 1020.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "铁矿岗位与英雄成长打开下一轮讨伐",
+          "reason": "铁矿厂标出等级，英雄属性与星级可查。"
+        },
+        "experience": {
+          "score": 3.1,
+          "basis": {
+            "gameplay_concentration": "在岗位、加速与英雄养成之间切换",
+            "feedback_density": "铁矿厂标出等级，英雄属性与星级可查",
+            "goal_challenge": "对照讨伐队伍的强度做准备",
+            "interruption": "岗位列表和加速窗口增加往返"
+          },
+          "summary": "对照讨伐队伍的强度做准备。岗位列表和加速窗口增加往返。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "英雄升级与升星界面"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "分配工人、安排加速、提升英雄。在岗位、加速与英雄养成之间切换。"
+          },
+          "effective_score": 3.5,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1020.0,
+        "end": 1080.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "强化后的队伍取得胜利并继续下一关",
+          "reason": "命中、技能特效与结算的间隔短。"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "两名英雄同场持续交战，等待技能回转",
+            "feedback_density": "命中、技能特效与结算的间隔短",
+            "goal_challenge": "尝试把刚投入的成长转化为关卡进度",
+            "interruption": "战斗中主动选择集中在技能亮起时"
+          },
+          "summary": "尝试把刚投入的成长转化为关卡进度。战斗中主动选择集中在技能亮起时。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "尝试把刚投入的成长转化为关卡进度"
+          },
+          "repetition_context": {
+            "loop_family_id": "campaign",
+            "variation": "reinforcement",
+            "reason": "编队、释放双英雄技能、连续战斗。两名英雄同场持续交战，等待技能回转。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1080.0,
+        "end": 1140.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "入侵倒计时转为大敌压境",
+          "reason": "守军与大敌交战，红圈显示即将落下的攻击。"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "从宝箱与派兵配置切回领地，在多处刷怪点间走位",
+            "feedback_density": "守军与大敌交战，红圈显示即将落下的攻击",
+            "goal_challenge": "在领地内躲开范围攻击并清敌",
+            "interruption": "前半多次开箱，后半才进入持续操作"
+          },
+          "summary": "在领地内躲开范围攻击并清敌。前半多次开箱，后半才进入持续操作。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "在领地内躲开范围攻击并清敌"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "reinforcement",
+            "reason": "设置兵种、开箱、启动领地防守。从宝箱与派兵配置切回领地，在多处刷怪点间走位。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1140.0,
+        "end": 1200.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "守城胜利后再战第9关",
+          "reason": "胜利奖励、小队对阵与技能反馈紧邻。"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "先处理守城末波，再进双英雄关卡",
+            "feedback_density": "胜利奖励、小队对阵与技能反馈紧邻",
+            "goal_challenge": "两种战斗视角需要切换角色控制方式",
+            "interruption": "胜利面板与阵型编辑隔开两段操作"
+          },
+          "summary": "两种战斗视角需要切换角色控制方式。胜利面板与阵型编辑隔开两段操作。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "两种战斗视角需要切换角色控制方式"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "reinforcement",
+            "reason": "收尾守城、领奖、回到小队阵地。先处理守城末波，再进双英雄关卡。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1200.0,
+        "end": 1260.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "技能和任务领奖提供连续成长反馈",
+          "reason": "属性、击中与阶段奖励都有可见结果。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "关卡中途查看英雄，回到双人战斗并领奖",
+            "feedback_density": "属性、击中与阶段奖励都有可见结果",
+            "goal_challenge": "以现有阵容继续推进",
+            "interruption": "英雄页及城内领取流程打断战场"
+          },
+          "summary": "以现有阵容继续推进。英雄页及城内领取流程打断战场。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "以现有阵容继续推进"
+          },
+          "repetition_context": {
+            "loop_family_id": "campaign",
+            "variation": "reinforcement",
+            "reason": "强化奎恩、续打讨伐、领取任务奖励。关卡中途查看英雄，回到双人战斗并领奖。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1260.0,
+        "end": 1320.0,
+        "emotion": {
+          "narrative_score": 2.5,
+          "supporting_score": 4.0,
+          "intensity": 3.0,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "建瞭望塔后视野从领地跃迁到世界",
+          "reason": "威廉提出训练鹰隼探查情报；鹰从新建筑飞起，镜头跟随它离开领地，地图上首次出现城外目标。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "先处理升级与资源，再建成瞭望塔，跟随鹰飞出",
+            "feedback_density": "地图给出带罩城镇、帐篷、野怪和王国坐标",
+            "goal_challenge": "目标尺度由城内工地扩大到可选的城外节点",
+            "interruption": "建造确认、飞行和云层过渡占用操作时间"
+          },
+          "summary": "目标尺度由城内工地扩大到可选的城外节点。建造确认、飞行和云层过渡占用操作时间。",
+          "progression_pull": {
+            "score": 5.0,
+            "reason": "瞭望塔、世界地图与野外事件"
+          },
+          "repetition_context": {
+            "loop_family_id": "",
+            "variation": "full_break",
+            "reason": "推进城镇工程、放鹰、切入世界。先处理升级与资源，再建成瞭望塔，跟随鹰飞出。"
+          },
+          "effective_score": 4.7,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 0
+          }
+        }
+      },
+      {
+        "start": 1320.0,
+        "end": 1380.0,
+        "emotion": {
+          "narrative_score": 1.8,
+          "supporting_score": 3.0,
+          "intensity": 2.2,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "野外遇人，界面兑现事件奖励",
+          "reason": "在营地找到布斯特。他请求加入队伍，随后情报界面给出奖励。"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "在野外节点与情报地图之间往返",
+            "feedback_density": "奖励、目标标记与距城距离可见",
+            "goal_challenge": "理解世界目标与情报列表的对应关系",
+            "interruption": "领奖弹窗穿插在两张地图间"
+          },
+          "summary": "理解世界目标与情报列表的对应关系。领奖弹窗穿插在两张地图间。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "情报地图、野外目标交互"
+          },
+          "repetition_context": {
+            "loop_family_id": "",
+            "variation": "partial_break",
+            "reason": "点选世界目标、处理情报、取回奖励。在野外节点与情报地图之间往返。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 0
+          }
+        }
+      },
+      {
+        "start": 1380.0,
+        "end": 1440.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.0,
+          "intensity": 0.6,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "任务奖励和可分配兵员提示",
+          "reason": "任务箱进度与岗位、兵种数值可查。"
+        },
+        "experience": {
+          "score": 2.4,
+          "basis": {
+            "gameplay_concentration": "从主线清单转去派兵及住房设施",
+            "feedback_density": "任务箱进度与岗位、兵种数值可查",
+            "goal_challenge": "按已有城建条件补足发展",
+            "interruption": "查阅页面多于实际交战"
+          },
+          "summary": "按已有城建条件补足发展。查阅页面多于实际交战。",
+          "progression_pull": {
+            "score": 1.0,
+            "reason": "按已有城建条件补足发展"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "reinforcement",
+            "reason": "查看城内清单、分兵和住房条件。从主线清单转去派兵及住房设施。"
+          },
+          "effective_score": 2.5,
+          "adjustments": {
+            "progression_bonus": 0.1,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1440.0,
+        "end": 1500.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.5,
+          "intensity": 0.8,
+          "valence": "mixed",
+          "drivers": [
+            "urgency",
+            "progression_reward"
+          ],
+          "event": "城外出现连接目标与队伍的行军线",
+          "reason": "绿色路径与队列位置提供行军反馈。"
+        },
+        "experience": {
+          "score": 2.8,
+          "basis": {
+            "gameplay_concentration": "从礼包和雇佣队列切回地图，查看部队前往野外节点",
+            "feedback_density": "绿色路径与队列位置提供行军反馈",
+            "goal_challenge": "在计时与行程之间安排下一项行动",
+            "interruption": "礼包与队列面板遮挡城镇"
+          },
+          "summary": "在计时与行程之间安排下一项行动。礼包与队列面板遮挡城镇。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "世界行军路径"
+          },
+          "repetition_context": {
+            "loop_family_id": "",
+            "variation": "partial_break",
+            "reason": "查看雇佣队列、回到野外目标。从礼包和雇佣队列切回地图，查看部队前往野外节点。"
+          },
+          "effective_score": 3.2,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 0
+          }
+        }
+      },
+      {
+        "start": 1500.0,
+        "end": 1560.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "野外行动与讨伐目标轮换",
+          "reason": "目标位置、法令选项和新战场都有直接显示。"
+        },
+        "experience": {
+          "score": 3.1,
+          "basis": {
+            "gameplay_concentration": "先观察野外队列，再转入法令和关卡界面",
+            "feedback_density": "目标位置、法令选项和新战场都有直接显示",
+            "goal_challenge": "需要在多个已开放系统间选择下一件事",
+            "interruption": "多次换页使两场行动分离"
+          },
+          "summary": "需要在多个已开放系统间选择下一件事。多次换页使两场行动分离。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "领主法令面板、桥面战场"
+          },
+          "repetition_context": {
+            "loop_family_id": "campaign",
+            "variation": "reinforcement",
+            "reason": "野外行军、查看法令、进入桥面关卡。先观察野外队列，再转入法令和关卡界面。"
+          },
+          "effective_score": 3.5,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1560.0,
+        "end": 1620.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.5,
+          "intensity": 0.8,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "招募宝箱与活动预告",
+          "reason": "碎片和物品图标直接给出收益。"
+        },
+        "experience": {
+          "score": 2.6,
+          "basis": {
+            "gameplay_concentration": "桥面战斗结束后开箱并查看活动",
+            "feedback_density": "碎片和物品图标直接给出收益",
+            "goal_challenge": "下次培养的材料需求成为短线目标",
+            "interruption": "开箱演出和长倒计时面板延长回战间隔"
+          },
+          "summary": "下次培养的材料需求成为短线目标。开箱演出和长倒计时面板延长回战间隔。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "下次培养的材料需求成为短线目标"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "reinforcement",
+            "reason": "战后回车队、开招募箱、查看限时活动。桥面战斗结束后开箱并查看活动。"
+          },
+          "effective_score": 2.8,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1620.0,
+        "end": 1680.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat"
+          ],
+          "event": "连续迎敌并快速转入下一关",
+          "reason": "技能闪光、敌群消失、下一批入场。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "在桥面持续对阵，使用先前学会的技能",
+            "feedback_density": "技能闪光、敌群消失、下一批入场",
+            "goal_challenge": "变化集中于敌人数值及阵形",
+            "interruption": "回阵型页短暂停顿后即可再战"
+          },
+          "summary": "变化集中于敌人数值及阵形。回阵型页短暂停顿后即可再战。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "变化集中于敌人数值及阵形"
+          },
+          "repetition_context": {
+            "loop_family_id": "campaign",
+            "variation": "reinforcement",
+            "reason": "布阵后使用双人技能推进桥面。在桥面持续对阵，使用先前学会的技能。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1680.0,
+        "end": 1740.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat"
+          ],
+          "event": "技能充能与敌群刷新",
+          "reason": "有技能和击倒反馈，作战场景稳定。"
+        },
+        "experience": {
+          "score": 3.1,
+          "basis": {
+            "gameplay_concentration": "相同双英雄在同一座桥上连续交手",
+            "feedback_density": "有技能和击倒反馈，作战场景稳定",
+            "goal_challenge": "沿用已有打法对付更高关卡",
+            "interruption": "主动输入间隔集中在技能冷却"
+          },
+          "summary": "沿用已有打法对付更高关卡。主动输入间隔集中在技能冷却。",
+          "progression_pull": {
+            "score": 1.0,
+            "reason": "沿用已有打法对付更高关卡"
+          },
+          "repetition_context": {
+            "loop_family_id": "campaign",
+            "variation": "reinforcement",
+            "reason": "重复放技、过关、继续战斗。相同双英雄在同一座桥上连续交手。"
+          },
+          "effective_score": 3.2,
+          "adjustments": {
+            "progression_bonus": 0.1,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 3
+          }
+        }
+      },
+      {
+        "start": 1740.0,
+        "end": 1800.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "关卡号上升，胜利给出继续按钮",
+          "reason": "胜利奖励衔接到下一次挑战。"
+        },
+        "experience": {
+          "score": 3.2,
+          "basis": {
+            "gameplay_concentration": "小队设置与桥上交战交替，仍是双人阵容",
+            "feedback_density": "胜利奖励衔接到下一次挑战",
+            "goal_challenge": "关注数值能否支撑继续连胜",
+            "interruption": "阵容界面和结算重复出现"
+          },
+          "summary": "关注数值能否支撑继续连胜。阵容界面和结算重复出现。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "关注数值能否支撑继续连胜"
+          },
+          "repetition_context": {
+            "loop_family_id": "campaign",
+            "variation": "reinforcement",
+            "reason": "重新确认小队、快速推进后续关卡。小队设置与桥上交战交替，仍是双人阵容。"
+          },
+          "effective_score": 3.4,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 4
+          }
+        }
+      },
+      {
+        "start": 1800.0,
+        "end": 2100.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "第20关结算之后出现一轮城内成长反馈",
+          "reason": "招募箱、建筑等级变化及工程读秒密集。"
+        },
+        "experience": {
+          "score": 3.0,
+          "basis": {
+            "gameplay_concentration": "开头是桥上作战，随后在工位、科技树和城镇中心间切换",
+            "feedback_density": "招募箱、建筑等级变化及工程读秒密集",
+            "goal_challenge": "继续发展需补前置建筑、材料和岗位",
+            "interruption": "资源兑换、分兵及奖励页把操作拆成短段"
+          },
+          "summary": "继续发展需补前置建筑、材料和岗位。资源兑换、分兵及奖励页把操作拆成短段。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "联盟科技·发展"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "partial_break",
+            "reason": "连续讨伐、结算、科技及建筑升级。开头是桥上作战，随后在工位、科技树和城镇中心间切换。"
+          },
+          "effective_score": 3.4,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2100.0,
+        "end": 2400.0,
+        "emotion": {
+          "narrative_score": 4.0,
+          "supporting_score": 4.5,
+          "intensity": 4.1,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency",
+            "relief"
+          ],
+          "event": "上一秒还在庆祝守住城门，随即发现有人受伤",
+          "reason": "守城胜利后有居民倒地，同伴上前查看，辨认出伤势。威廉要求建诊所救治，随后出现诊所和治疗倒计时。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "入侵时在城门两侧走位，战后转向诊所，稍后重返讨伐",
+            "feedback_density": "守城胜利、伤员倒下、诊所标识和治疗计时连续可见",
+            "goal_challenge": "守住城门后还有一个明确要解决的后果",
+            "interruption": "剧情之后穿插任务、付费页、聊天和城图"
+          },
+          "summary": "守住城门后还有一个明确要解决的后果。剧情之后穿插任务、付费页、聊天和城图。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "诊所治疗引导"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "partial_break",
+            "reason": "守住城门、引出诊所、恢复城内事务。入侵时在城门两侧走位，战后转向诊所，稍后重返讨伐。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2400.0,
+        "end": 2700.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "守城胜利与英雄讨伐交替给出奖励",
+          "reason": "守城胜利页与英雄关卡的两套反馈清晰可分。"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "前段查看英雄及联盟资料，随后走位守城并打多轮讨伐",
+            "feedback_density": "守城胜利页与英雄关卡的两套反馈清晰可分",
+            "goal_challenge": "已知玩法间切换，需要重新分配注意",
+            "interruption": "英雄资料、任务与加速界面挤占前段"
+          },
+          "summary": "已知玩法间切换，需要重新分配注意。英雄资料、任务与加速界面挤占前段。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "英雄档案与故事页"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "reinforcement",
+            "reason": "养成、出击、胜利后继续推关。前段查看英雄及联盟资料，随后走位守城并打多轮讨伐。"
+          },
+          "effective_score": 3.7,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 2700.0,
+        "end": 3000.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "城外连战中出现虚弱恢复倒数",
+          "reason": "英雄战和守城均有结算，49:45起出现虚弱恢复倒数。"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "先在英雄关卡连续战斗，再回领地应对不同方向来敌",
+            "feedback_density": "英雄战和守城均有结算，49:45起出现虚弱恢复倒数",
+            "goal_challenge": "移动角色照顾多个刷新方向，虚弱时短暂失去主动权",
+            "interruption": "结算、返城和再次启动战斗均有换场"
+          },
+          "summary": "移动角色照顾多个刷新方向，虚弱时短暂失去主动权。结算、返城和再次启动战斗均有换场。",
+          "progression_pull": {
+            "score": 2.0,
+            "reason": "移动角色照顾多个刷新方向，虚弱时短暂失去主动权"
+          },
+          "repetition_context": {
+            "loop_family_id": "guard",
+            "variation": "reinforcement",
+            "reason": "重复讨伐与入侵、在敌群间移动。先在英雄关卡连续战斗，再回领地应对不同方向来敌。"
+          },
+          "effective_score": 3.8,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 3
+          }
+        }
+      },
+      {
+        "start": 3000.0,
+        "end": 3062.15551,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "50:08守城胜利，随后迎来居民并改装炮塔",
+          "reason": "胜利、居民抵达、塔顶更换火炮，都有直接画面反馈。"
+        },
+        "experience": {
+          "score": 3.0,
+          "basis": {
+            "gameplay_concentration": "清完残敌后调整派兵，在防御塔里选择炮塔",
+            "feedback_density": "胜利、居民抵达、塔顶更换火炮，都有直接画面反馈",
+            "goal_challenge": "比较塔型并继续安排另一座塔升级",
+            "interruption": "尾段转入奖励列表与城内聊天"
+          },
+          "summary": "比较塔型并继续安排另一座塔升级。尾段转入奖励列表与城内聊天。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "防御塔改装"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "partial_break",
+            "reason": "收尾守城、接纳居民、将箭塔改装为炮塔。清完残敌后调整派兵，在防御塔里选择炮塔。"
+          },
+          "effective_score": 3.4,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      }
+    ],
+    "experience_model": {
+      "version": "progression-repetition-v1",
+      "parameters": {
+        "progression_weight": 0.6,
+        "penalty_step": 0.2,
+        "penalty_cap": 1.2,
+        "partial_recovery": 2
+      }
+    }
+  },
+  "global_loops": {
+    "scope": {
+      "start": 0,
+      "end": 1318.5,
+      "end_label": "21:58.5 首次进入王国地图",
+      "outside_exit_label": "世界事件与行军"
+    },
+    "macro_loops": [
+      {
+        "id": "settlement",
+        "title": "城镇经营",
+        "summary": "住房、生产与城镇中心互为前置。",
+        "accent": "settlement"
+      },
+      {
+        "id": "expedition",
+        "title": "领地守卫与讨伐",
+        "summary": "守城需要实时移动，讨伐依靠布阵与英雄技能。",
+        "accent": "expedition"
+      },
+      {
+        "id": "hero_growth",
+        "title": "英雄养成",
+        "summary": "招募和培养给讨伐补充新的战力。",
+        "accent": "hero_growth"
+      }
+    ],
+    "loop_families": [
+      {
+        "id": "guard",
+        "title": "领地守卫",
+        "summary": "走位守住多方向敌人，清场后回城。",
+        "accent": "heating_boost"
+      },
+      {
+        "id": "food",
+        "title": "生产与派工",
+        "summary": "建设生产设施并分配领民，改变供给。",
+        "accent": "building_production"
+      },
+      {
+        "id": "build",
+        "title": "城镇建设",
+        "summary": "补足建筑前置，再投入下一项工程。",
+        "accent": "building_growth"
+      },
+      {
+        "id": "campaign",
+        "title": "英雄讨伐",
+        "summary": "布阵、施放技能、结算并继续下一关。",
+        "accent": "expedition_progression"
+      },
+      {
+        "id": "hero",
+        "title": "英雄成长",
+        "summary": "通过招募或培养改变上阵小队。",
+        "accent": "hero_growth"
+      }
+    ],
+    "nodes": [
+      {
+        "type": "transition",
+        "id": "k1",
+        "title": "威廉解围，修好破屋",
+        "summary": "首次修缮提示将追逐演出接到可操作的据点。",
+        "macro_loop_id": "",
+        "slice_indices": [
+          0
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-000-ev1-000024000.jpg",
+          "screenshots/kingshot/frames/slice-000-ev2-000024500.jpg",
+          "screenshots/kingshot/frames/slice-000-ev3-000025000.jpg"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "micro_loop",
+        "id": "k2",
+        "title": "第一次守住营地",
+        "summary": "最后一个敌人清除，居民转去清理战场",
+        "macro_loop_id": "expedition",
+        "slice_indices": [
+          0,
+          1
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-000-ev1-000024000.jpg",
+          "screenshots/kingshot/frames/slice-000-ev2-000024500.jpg",
+          "screenshots/kingshot/frames/slice-000-ev3-000025000.jpg",
+          "screenshots/kingshot/frames/slice-001-ev1-000079000.jpg",
+          "screenshots/kingshot/frames/slice-001-ev2-000087000.jpg",
+          "screenshots/kingshot/frames/slice-001-ev3-000104000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "破屋修好时叛军又逼近",
+        "behaviors": [
+          "为领民选择兵种，移动角色进入射程，让守卫攻击"
+        ],
+        "reward": "最后一个敌人清除，居民转去清理战场",
+        "next_motivation": "转而解决领民的饥饿",
+        "loop_family_id": "guard",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k3",
+        "title": "厨房供应第一餐",
+        "summary": "居民入内围桌进食",
+        "macro_loop_id": "settlement",
+        "slice_indices": [
+          1
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-001-ev1-000079000.jpg",
+          "screenshots/kingshot/frames/slice-001-ev2-000087000.jpg",
+          "screenshots/kingshot/frames/slice-001-ev3-000104000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "战后领民肚子叫，需要食物",
+        "behaviors": [
+          "建厨房、安排厨工、选择餐食"
+        ],
+        "reward": "居民入内围桌进食",
+        "next_motivation": "有了可供餐的据点，继续收留居民",
+        "loop_family_id": "food",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k4",
+        "title": "夜袭前分兵守塔",
+        "summary": "敌人数归零并留下宝箱",
+        "macro_loop_id": "expedition",
+        "slice_indices": [
+          2,
+          3
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-002-ev1-000124000.jpg",
+          "screenshots/kingshot/frames/slice-002-ev2-000130000.jpg",
+          "screenshots/kingshot/frames/slice-002-ev3-000165000.jpg",
+          "screenshots/kingshot/frames/slice-003-ev1-000194000.jpg",
+          "screenshots/kingshot/frames/slice-003-ev2-000201000.jpg",
+          "screenshots/kingshot/frames/slice-003-ev3-000215000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "难民带来敌情，需要守住新据点",
+        "behaviors": [
+          "选防御塔、敲钟、分配战士与弓箭手、移动迎敌"
+        ],
+        "reward": "敌人数归零并留下宝箱",
+        "next_motivation": "开启宝箱，转入重建城镇章节",
+        "loop_family_id": "guard",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k5",
+        "title": "把战后奖励变成住房与工位",
+        "summary": "多项任务完成，第2章开放并有居民抵达",
+        "macro_loop_id": "settlement",
+        "slice_indices": [
+          3,
+          4
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-003-ev1-000194000.jpg",
+          "screenshots/kingshot/frames/slice-003-ev2-000201000.jpg",
+          "screenshots/kingshot/frames/slice-003-ev3-000215000.jpg",
+          "screenshots/kingshot/frames/slice-004-ev1-000253000.jpg",
+          "screenshots/kingshot/frames/slice-004-ev2-000258000.jpg",
+          "screenshots/kingshot/frames/slice-004-ev3-000291000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "第1章任务清单列出重建目标",
+        "behaviors": [
+          "按清单建设工地、提升工作台和房屋设施"
+        ],
+        "reward": "多项任务完成，第2章开放并有居民抵达",
+        "next_motivation": "提高住房与生产能力以接纳他们",
+        "loop_family_id": "build",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k6",
+        "title": "补前置后升级城镇中心",
+        "summary": "领到章节箱，切入第3章领地扩张",
+        "macro_loop_id": "settlement",
+        "slice_indices": [
+          4,
+          5
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-004-ev1-000253000.jpg",
+          "screenshots/kingshot/frames/slice-004-ev2-000258000.jpg",
+          "screenshots/kingshot/frames/slice-004-ev3-000291000.jpg",
+          "screenshots/kingshot/frames/slice-005-ev1-000309000.jpg",
+          "screenshots/kingshot/frames/slice-005-ev2-000322000.jpg",
+          "screenshots/kingshot/frames/slice-005-ev3-000339000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "第2章将住房和中心建筑串在一起",
+        "behaviors": [
+          "提升家具、安排建筑队列并完成中心升级"
+        ],
+        "reward": "领到章节箱，切入第3章领地扩张",
+        "next_motivation": "去河岸开出新的生产设施",
+        "loop_family_id": "build",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k7",
+        "title": "配置石料厂产能",
+        "summary": "石料厂界面显示已入岗工人和生产状态",
+        "macro_loop_id": "settlement",
+        "slice_indices": [
+          5,
+          6
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-005-ev1-000309000.jpg",
+          "screenshots/kingshot/frames/slice-005-ev2-000322000.jpg",
+          "screenshots/kingshot/frames/slice-005-ev3-000339000.jpg",
+          "screenshots/kingshot/frames/slice-006-ev1-000364000.jpg",
+          "screenshots/kingshot/frames/slice-006-ev2-000389000.jpg",
+          "screenshots/kingshot/frames/slice-006-ev3-000405000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "扩张章节把下一处工地引向河岸",
+        "behaviors": [
+          "建设石料厂、提升分拣台并指派工人"
+        ],
+        "reward": "石料厂界面显示已入岗工人和生产状态",
+        "next_motivation": "继续对厨房和城镇中心投资",
+        "loop_family_id": "food",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k8",
+        "title": "击退追赶马车的叛军",
+        "summary": "08:35胜利，随后获得SR奎恩",
+        "macro_loop_id": "expedition",
+        "slice_indices": [
+          7,
+          8
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-007-ev1-000443000.jpg",
+          "screenshots/kingshot/frames/slice-007-ev2-000458000.jpg",
+          "screenshots/kingshot/frames/slice-007-ev3-000473000.jpg",
+          "screenshots/kingshot/frames/slice-008-ev1-000486000.jpg",
+          "screenshots/kingshot/frames/slice-008-ev2-000515000.jpg",
+          "screenshots/kingshot/frames/slice-008-ev3-000523000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "车队把追兵带到聚落",
+        "behaviors": [
+          "守住来敌方向，避开红色攻击范围并集火大敌"
+        ],
+        "reward": "08:35胜利，随后获得SR奎恩",
+        "next_motivation": "让奎恩进入讨伐小队",
+        "loop_family_id": "guard",
+        "confidence": 0.95
+      },
+      {
+        "type": "micro_loop",
+        "id": "k9",
+        "title": "第一次让奎恩出战",
+        "summary": "09:11出现胜利页，车队推进",
+        "macro_loop_id": "expedition",
+        "slice_indices": [
+          8,
+          9
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-008-ev1-000486000.jpg",
+          "screenshots/kingshot/frames/slice-008-ev2-000515000.jpg",
+          "screenshots/kingshot/frames/slice-008-ev3-000523000.jpg",
+          "screenshots/kingshot/frames/slice-009-ev1-000546000.jpg",
+          "screenshots/kingshot/frames/slice-009-ev2-000551000.jpg",
+          "screenshots/kingshot/frames/slice-009-ev3-000574000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "新英雄解锁后出现讨伐入口",
+        "behaviors": [
+          "将奎恩放入小队，进战后按提示释放技能"
+        ],
+        "reward": "09:11出现胜利页，车队推进",
+        "next_motivation": "再次布阵进入下一关",
+        "loop_family_id": "campaign",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k10",
+        "title": "单人连续讨伐",
+        "summary": "09:30再次胜利并展示物品",
+        "macro_loop_id": "expedition",
+        "slice_indices": [
+          9
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-009-ev1-000546000.jpg",
+          "screenshots/kingshot/frames/slice-009-ev2-000551000.jpg",
+          "screenshots/kingshot/frames/slice-009-ev3-000574000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "上一场胜利提供继续挑战按钮",
+        "behaviors": [
+          "复用阵型，等技能就绪后释放"
+        ],
+        "reward": "09:30再次胜利并展示物品",
+        "next_motivation": "继续推进直至单人阵容受阻",
+        "loop_family_id": "campaign",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k11",
+        "title": "战败后招募霍华德",
+        "summary": "阵容从一个头像扩到两个，下一战两人同时交手",
+        "macro_loop_id": "hero_growth",
+        "slice_indices": [
+          10,
+          11
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-010-ev1-000625000.jpg",
+          "screenshots/kingshot/frames/slice-010-ev2-000645000.jpg",
+          "screenshots/kingshot/frames/slice-010-ev3-000655000.jpg",
+          "screenshots/kingshot/frames/slice-011-ev1-000660000.jpg",
+          "screenshots/kingshot/frames/slice-011-ev2-000685000.jpg",
+          "screenshots/kingshot/frames/slice-011-ev3-000710000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "10:45失败页给出提升建议",
+        "behaviors": [
+          "进入招募，领取持盾的霍华德，把他与奎恩一同上阵"
+        ],
+        "reward": "阵容从一个头像扩到两个，下一战两人同时交手",
+        "next_motivation": "在后续关卡验证双人组合",
+        "loop_family_id": "hero",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k12",
+        "title": "用双人组越过单人瓶颈",
+        "summary": "胜利后继续到新的场景和敌群",
+        "macro_loop_id": "expedition",
+        "slice_indices": [
+          11,
+          12
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-011-ev1-000660000.jpg",
+          "screenshots/kingshot/frames/slice-011-ev2-000685000.jpg",
+          "screenshots/kingshot/frames/slice-011-ev3-000710000.jpg",
+          "screenshots/kingshot/frames/slice-012-ev1-000725000.jpg",
+          "screenshots/kingshot/frames/slice-012-ev2-000745000.jpg",
+          "screenshots/kingshot/frames/slice-012-ev3-000770000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "刚招募的队友已可出战",
+        "behaviors": [
+          "以双人阵容进入同一路段，等待并使用英雄技能"
+        ],
+        "reward": "胜利后继续到新的场景和敌群",
+        "next_motivation": "回城补设施，再回来推进关卡",
+        "loop_family_id": "campaign",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k13",
+        "title": "用两条施工队列补章节条件",
+        "summary": "进度清单完成项目，随后开放七日签到",
+        "macro_loop_id": "settlement",
+        "slice_indices": [
+          13,
+          14
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-013-ev1-000790000.jpg",
+          "screenshots/kingshot/frames/slice-013-ev2-000815000.jpg",
+          "screenshots/kingshot/frames/slice-013-ev3-000835000.jpg",
+          "screenshots/kingshot/frames/slice-014-ev1-000865000.jpg",
+          "screenshots/kingshot/frames/slice-014-ev2-000875000.jpg",
+          "screenshots/kingshot/frames/slice-014-ev3-000890000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "城内多栋建筑等待升级",
+        "behaviors": [
+          "查看两条队列，安排工地，补住房条件后领章节任务"
+        ],
+        "reward": "进度清单完成项目，随后开放七日签到",
+        "next_motivation": "转向铁矿厂和下一阶段生产目标",
+        "loop_family_id": "build",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k14",
+        "title": "连续建设铁矿厂",
+        "summary": "矿厂界面明确显示Lv.5和待分配的岗位",
+        "macro_loop_id": "settlement",
+        "slice_indices": [
+          15,
+          16
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-015-ev1-000905000.jpg",
+          "screenshots/kingshot/frames/slice-015-ev2-000935000.jpg",
+          "screenshots/kingshot/frames/slice-015-ev3-000945000.jpg",
+          "screenshots/kingshot/frames/slice-016-ev1-000965000.jpg",
+          "screenshots/kingshot/frames/slice-016-ev2-000990000.jpg",
+          "screenshots/kingshot/frames/slice-016-ev3-001015000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "章节进度指向新的生产设施",
+        "behaviors": [
+          "多次施工并进入矿厂内配置设施"
+        ],
+        "reward": "矿厂界面明确显示Lv.5和待分配的岗位",
+        "next_motivation": "把城内成长切回英雄和讨伐",
+        "loop_family_id": "build",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k15",
+        "title": "投入英雄成长后再上阵",
+        "summary": "两名英雄再次作战并在17:30拿到胜利",
+        "macro_loop_id": "hero_growth",
+        "slice_indices": [
+          16,
+          17
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-016-ev1-000965000.jpg",
+          "screenshots/kingshot/frames/slice-016-ev2-000990000.jpg",
+          "screenshots/kingshot/frames/slice-016-ev3-001015000.jpg",
+          "screenshots/kingshot/frames/slice-017-ev1-001025000.jpg",
+          "screenshots/kingshot/frames/slice-017-ev2-001050000.jpg",
+          "screenshots/kingshot/frames/slice-017-ev3-001070000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "新一轮讨伐需要更强的小队",
+        "behaviors": [
+          "进入奎恩升级面板，查看另一名英雄的星级，回到阵中"
+        ],
+        "reward": "两名英雄再次作战并在17:30拿到胜利",
+        "next_motivation": "继续挑战下一关",
+        "loop_family_id": "hero",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k16",
+        "title": "响应新一轮入侵",
+        "summary": "19:20守城胜利，发放物资",
+        "macro_loop_id": "expedition",
+        "slice_indices": [
+          18,
+          19
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-018-ev1-001100000.jpg",
+          "screenshots/kingshot/frames/slice-018-ev2-001115000.jpg",
+          "screenshots/kingshot/frames/slice-018-ev3-001135000.jpg",
+          "screenshots/kingshot/frames/slice-019-ev1-001150000.jpg",
+          "screenshots/kingshot/frames/slice-019-ev2-001160000.jpg",
+          "screenshots/kingshot/frames/slice-019-ev3-001170000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "入侵入口显示剩余时间与奖励",
+        "behaviors": [
+          "从城内开战，在多个红色刷怪点间移位"
+        ],
+        "reward": "19:20守城胜利，发放物资",
+        "next_motivation": "回到英雄小队继续挑战",
+        "loop_family_id": "guard",
+        "confidence": 0.9
+      },
+      {
+        "type": "micro_loop",
+        "id": "k17",
+        "title": "防守间隙推进讨伐",
+        "summary": "第10关出现战斗反馈，随后领取章节奖励",
+        "macro_loop_id": "expedition",
+        "slice_indices": [
+          19,
+          20
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-019-ev1-001150000.jpg",
+          "screenshots/kingshot/frames/slice-019-ev2-001160000.jpg",
+          "screenshots/kingshot/frames/slice-019-ev3-001170000.jpg",
+          "screenshots/kingshot/frames/slice-020-ev1-001210000.jpg",
+          "screenshots/kingshot/frames/slice-020-ev2-001230000.jpg",
+          "screenshots/kingshot/frames/slice-020-ev3-001250000.jpg"
+        ],
+        "status": "confirmed",
+        "motivation": "守城结算后讨伐仍有下一关",
+        "behaviors": [
+          "重新编队并使用技能，推进到第10关"
+        ],
+        "reward": "第10关出现战斗反馈，随后领取章节奖励",
+        "next_motivation": "回城升级中心，开启城外探索",
+        "loop_family_id": "campaign",
+        "confidence": 0.9
+      },
+      {
+        "type": "end",
+        "id": "k18",
+        "title": "瞭望塔将视野引向世界",
+        "summary": "鹰离开领地后，世界目标和王国坐标同时可见。",
+        "macro_loop_id": "",
+        "slice_indices": [
+          21
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-021-ev1-001318000.jpg",
+          "screenshots/kingshot/frames/slice-021-ev2-001318500.jpg",
+          "screenshots/kingshot/frames/slice-021-ev3-001319000.jpg"
+        ],
+        "status": "confirmed"
+      },
+      {
+        "type": "outside_exit",
+        "id": "k19",
+        "title": "调查野外帐篷",
+        "summary": "在帐篷找到布斯特，领取事件奖励。",
+        "macro_loop_id": "",
+        "slice_indices": [
+          22
+        ],
+        "evidence_frames": [
+          "screenshots/kingshot/frames/slice-022-ev1-001324000.jpg",
+          "screenshots/kingshot/frames/slice-022-ev2-001327000.jpg",
+          "screenshots/kingshot/frames/slice-022-ev3-001360000.jpg"
+        ],
+        "status": "confirmed"
+      }
+    ],
+    "edges": [
+      {
+        "from": "k1",
+        "to": "k2",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k2",
+        "to": "k3",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k3",
+        "to": "k4",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k4",
+        "to": "k5",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k5",
+        "to": "k6",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k6",
+        "to": "k7",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k7",
+        "to": "k8",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k8",
+        "to": "k9",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k9",
+        "to": "k10",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k10",
+        "to": "k11",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k11",
+        "to": "k12",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k12",
+        "to": "k13",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k13",
+        "to": "k14",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k14",
+        "to": "k15",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k15",
+        "to": "k16",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k16",
+        "to": "k17",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k17",
+        "to": "k18",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "k18",
+        "to": "k19",
+        "kind": "conditional",
+        "label": "继续城外情报"
+      },
+      {
+        "from": "k2",
+        "to": "k4",
+        "kind": "macro_return",
+        "label": "回到领地守卫与讨伐"
+      },
+      {
+        "from": "k3",
+        "to": "k5",
+        "kind": "macro_return",
+        "label": "回到城镇经营"
+      },
+      {
+        "from": "k4",
+        "to": "k8",
+        "kind": "macro_return",
+        "label": "回到领地守卫与讨伐"
+      },
+      {
+        "from": "k10",
+        "to": "k12",
+        "kind": "macro_return",
+        "label": "回到领地守卫与讨伐"
+      },
+      {
+        "from": "k7",
+        "to": "k13",
+        "kind": "macro_return",
+        "label": "回到城镇经营"
+      },
+      {
+        "from": "k11",
+        "to": "k15",
+        "kind": "macro_return",
+        "label": "回到英雄养成"
+      },
+      {
+        "from": "k12",
+        "to": "k16",
+        "kind": "macro_return",
+        "label": "回到领地守卫与讨伐"
+      },
+      {
+        "from": "k11",
+        "to": "k12",
+        "kind": "cross_macro",
+        "label": "霍华德加入双人阵容"
+      }
+    ]
+  }
+}

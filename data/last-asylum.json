@@ -1,0 +1,5434 @@
+{
+  "video": {
+    "path": "LastAsylum前一小时.mp4",
+    "duration_seconds": 3046.125828
+  },
+  "capture_exclusions": [
+    {
+      "start": 306.5,
+      "end": 312.5,
+      "reason": "external_capture_interruption",
+      "source": "iOS 控制中心覆盖录屏"
+    },
+    {
+      "start": 1089.5,
+      "end": 1099.5,
+      "reason": "external_capture_interruption",
+      "source": "系统应用切换及重新进入游戏"
+    },
+    {
+      "start": 3045.0,
+      "end": 3046.125828,
+      "reason": "external_capture_interruption",
+      "source": "结束录制前打开 iOS 控制中心"
+    }
+  ],
+  "timeline_milestones": [
+    {
+      "type": "cg_end",
+      "id": "cg_end0",
+      "label": "开场首次可操作 · 点燃火盆",
+      "timestamp": 49.5,
+      "slice_index": 0,
+      "note": "对白后首次出现点按火盆的手势；随后火盆亮起。"
+    },
+    {
+      "type": "map_entry",
+      "id": "map_entry1",
+      "label": "领地地图开放",
+      "timestamp": 388.0,
+      "slice_index": 6,
+      "note": "诊所内点 Territory 后经加载首次看见可经营的领地。"
+    },
+    {
+      "type": "map_entry",
+      "id": "map_entry2",
+      "label": "森林探索地块出现",
+      "timestamp": 1364.0,
+      "slice_index": 22,
+      "note": "医生从庇护所走入迷雾，出现首个探索地块标记。"
+    },
+    {
+      "type": "slg_entry",
+      "id": "slg_entry3",
+      "label": "首次进入 SLG 世界地图",
+      "timestamp": 2937.0,
+      "slice_index": 33,
+      "note": "从猎鹰塔接到救援，经加载进入有命名城镇与行军线的世界地图。"
+    }
+  ],
+  "slices": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 60.0,
+      "main_frame": {
+        "timestamp": 30.0,
+        "path": "screenshots/last-asylum/frames/slice-000-main-000030000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 48.5,
+          "path": "screenshots/last-asylum/frames/slice-000-ev1-000048500.jpg"
+        },
+        {
+          "timestamp": 49.5,
+          "path": "screenshots/last-asylum/frames/slice-000-ev2-000049500.jpg"
+        },
+        {
+          "timestamp": 52.5,
+          "path": "screenshots/last-asylum/frames/slice-000-ev3-000052500.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 让第一间病房运转 (Open the Clinic)",
+        "start": 0.0,
+        "end": 300.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 让第一间病房运转 (Open the Clinic)\n用草药和病床证明治疗有效，再雇护士补足人手。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Intro: 跟随 Celia 进庇护所，点燃火盆",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T0 情节推进（按手势点燃火盆）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "首个点按操作",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "瘟疫医生在林中遇见 Celia，鼠患把两人逼到避难处。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "威胁先于操作出现，火光回应求生目标"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前段主要观看，结尾才点按。火盆由暗转亮。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-000-ev1-000048500.jpg",
+          "note": "00:48.5 医生对白交代草药与火盆"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-000-ev2-000049500.jpg",
+          "note": "00:49.5 火盆上首次出现操作手势"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-000-ev3-000052500.jpg",
+          "note": "00:52.5 点燃后火光亮起"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 1,
+      "start": 60.0,
+      "end": 120.0,
+      "main_frame": {
+        "timestamp": 90.0,
+        "path": "screenshots/last-asylum/frames/slice-001-main-000090000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 72.0,
+          "path": "screenshots/last-asylum/frames/slice-001-ev1-000072000.jpg"
+        },
+        {
+          "timestamp": 88.0,
+          "path": "screenshots/last-asylum/frames/slice-001-ev2-000088000.jpg"
+        },
+        {
+          "timestamp": 113.0,
+          "path": "screenshots/last-asylum/frames/slice-001-ev3-000113000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 让第一间病房运转 (Open the Clinic)",
+        "start": 0.0,
+        "end": 300.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 让第一间病房运转 (Open the Clinic)\n用草药和病床证明治疗有效，再雇护士补足人手。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 清理房间，收治镇长与首批患者",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 接诊与治疗（从接待处走到病床治疗）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "首次自由移动、建病房和床旁治疗",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "可在诊所内从接待处走到病床。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "镇长接受试药并表示疼痛消失。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "镇长的回应证明这间诊所能救人"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在同一房间连续移动和治疗。病床亮起绿色反馈，接诊计数完成。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-001-ev1-000072000.jpg",
+          "note": "01:12.0 病房内出现滑动引导"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-001-ev2-000088000.jpg",
+          "note": "01:28.0 为镇长治疗的床边场景"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-001-ev3-000113000.jpg",
+          "note": "01:53.0 床边治疗与绿色反馈"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 2,
+      "start": 120.0,
+      "end": 180.0,
+      "main_frame": {
+        "timestamp": 150.0,
+        "path": "screenshots/last-asylum/frames/slice-002-main-000150000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 122.0,
+          "path": "screenshots/last-asylum/frames/slice-002-ev1-000122000.jpg"
+        },
+        {
+          "timestamp": 136.0,
+          "path": "screenshots/last-asylum/frames/slice-002-ev2-000136000.jpg"
+        },
+        {
+          "timestamp": 152.0,
+          "path": "screenshots/last-asylum/frames/slice-002-ev3-000152000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 让第一间病房运转 (Open the Clinic)",
+        "start": 0.0,
+        "end": 300.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 让第一间病房运转 (Open the Clinic)\n用草药和病床证明治疗有效，再雇护士补足人手。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 开第二、第三病房，积攒雇佣费",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 接诊与治疗（接诊、治疗、收铜币）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "用诊疗收入扩床",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "床位增加，雇护士成为下一笔支出"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "多个床位之间往返。铜币到账，新增床位可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-002-ev1-000122000.jpg",
+          "note": "02:02.0 第二病房与接诊目标"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-002-ev2-000136000.jpg",
+          "note": "02:16.0 诊所内完成收取铜币的任务"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-002-ev3-000152000.jpg",
+          "note": "02:32.0 第三病房扩容"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 3,
+      "start": 180.0,
+      "end": 240.0,
+      "main_frame": {
+        "timestamp": 210.0,
+        "path": "screenshots/last-asylum/frames/slice-003-main-000210000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 202.0,
+          "path": "screenshots/last-asylum/frames/slice-003-ev1-000202000.jpg"
+        },
+        {
+          "timestamp": 218.0,
+          "path": "screenshots/last-asylum/frames/slice-003-ev2-000218000.jpg"
+        },
+        {
+          "timestamp": 222.0,
+          "path": "screenshots/last-asylum/frames/slice-003-ev3-000222000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 让第一间病房运转 (Open the Clinic)",
+        "start": 0.0,
+        "end": 300.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 让第一间病房运转 (Open the Clinic)\n用草药和病床证明治疗有效，再雇护士补足人手。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 雇第一位护士",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 招工与派驻（重复接诊至护士到岗）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "床旁工作首次能够交给 NPC",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "医生提出有了护士便可筹建药房。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "重复劳动换来第一个能接手治疗的员工"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前半继续从柜台到病床。护士到岗后出现药房目标。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-003-ev1-000202000.jpg",
+          "note": "03:22.0 诊所仍显示雇护士目标"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-003-ev2-000218000.jpg",
+          "note": "03:38.0 招募第一位护士"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-003-ev3-000222000.jpg",
+          "note": "03:42.0 医生说明护士将分担治疗工作"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 4,
+      "start": 240.0,
+      "end": 300.0,
+      "main_frame": {
+        "timestamp": 270.0,
+        "path": "screenshots/last-asylum/frames/slice-004-main-000270000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 246.0,
+          "path": "screenshots/last-asylum/frames/slice-004-ev1-000246000.jpg"
+        },
+        {
+          "timestamp": 277.0,
+          "path": "screenshots/last-asylum/frames/slice-004-ev2-000277000.jpg"
+        },
+        {
+          "timestamp": 289.0,
+          "path": "screenshots/last-asylum/frames/slice-004-ev3-000289000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 让第一间病房运转 (Open the Clinic)",
+        "start": 0.0,
+        "end": 300.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 让第一间病房运转 (Open the Clinic)\n用草药和病床证明治疗有效，再雇护士补足人手。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 补足诊所设施，建造药房",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 建设与扩容（接诊补收入并开药房）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "院内增加独立的药品供应点",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "护士与医生分工，诊所新增供药环节"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "熟悉的接诊动作引向新设施。药房在诊所内落成。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-004-ev1-000246000.jpg",
+          "note": "04:06.0 前台与病房间往返"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-004-ev2-000277000.jpg",
+          "note": "04:37.0 病房中治疗反馈"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-004-ev3-000289000.jpg",
+          "note": "04:49.0 药房建造完成"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 5,
+      "start": 300.0,
+      "end": 360.0,
+      "main_frame": {
+        "timestamp": 330.0,
+        "path": "screenshots/last-asylum/frames/slice-005-main-000330000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 325.0,
+          "path": "screenshots/last-asylum/frames/slice-005-ev1-000325000.jpg"
+        },
+        {
+          "timestamp": 344.0,
+          "path": "screenshots/last-asylum/frames/slice-005-ev2-000344000.jpg"
+        },
+        {
+          "timestamp": 357.0,
+          "path": "screenshots/last-asylum/frames/slice-005-ev3-000357000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 从诊所走向领地 (Restore the Territory)",
+        "start": 300.0,
+        "end": 600.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 从诊所走向领地 (Restore the Territory)\n鼠群毁坏病房，招工、出战和采木都服务于修复。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 给药房补货，应对鼠群入侵",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 接诊与治疗（搬药后查看受损病房）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "医生开始成批搬药",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "鼠群冲入诊所，医生发现病房受损，Celia 提出取木材修复。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "刚建好的诊所遭破坏，经营目标转向院外"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "搬运中途被鼠群打断。补给进度之后出现受损病房。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-005-ev1-000325000.jpg",
+          "note": "05:25.0 搬运药物补给"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-005-ev2-000344000.jpg",
+          "note": "05:44.0 鼠群闯入诊所"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-005-ev3-000357000.jpg",
+          "note": "05:57.0 医生查看遭毁病房"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 6,
+      "start": 360.0,
+      "end": 420.0,
+      "main_frame": {
+        "timestamp": 390.0,
+        "path": "screenshots/last-asylum/frames/slice-006-main-000390000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 386.0,
+          "path": "screenshots/last-asylum/frames/slice-006-ev1-000386000.jpg"
+        },
+        {
+          "timestamp": 388.0,
+          "path": "screenshots/last-asylum/frames/slice-006-ev2-000388000.jpg"
+        },
+        {
+          "timestamp": 411.0,
+          "path": "screenshots/last-asylum/frames/slice-006-ev3-000411000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 从诊所走向领地 (Restore the Territory)",
+        "start": 300.0,
+        "end": 600.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 从诊所走向领地 (Restore the Territory)\n鼠群毁坏病房，招工、出战和采木都服务于修复。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 招伐木工，清出伐木场",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 探索与战斗（进入领地，为 Celia 编队并击退鼠群）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "首次领地地块与英雄战斗",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "06:28 首次呈现可建造和派驻的领地，伐木场地块遭鼠群占据。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "修病房所需木材被鼠群挡住。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "为同一个伤损目标切换到领地与清剿"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从招工切到领地并立即实战。胜利结算后伐木场可建。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-006-ev1-000386000.jpg",
+          "note": "06:26.0 进入领地前的操作提示"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-006-ev2-000388000.jpg",
+          "note": "06:28.0 加载消退，首次显示领地"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-006-ev3-000411000.jpg",
+          "note": "06:51.0 Celia 清剿鼠群胜利"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 7,
+      "start": 420.0,
+      "end": 480.0,
+      "main_frame": {
+        "timestamp": 450.0,
+        "path": "screenshots/last-asylum/frames/slice-007-main-000450000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 429.0,
+          "path": "screenshots/last-asylum/frames/slice-007-ev1-000429000.jpg"
+        },
+        {
+          "timestamp": 443.0,
+          "path": "screenshots/last-asylum/frames/slice-007-ev2-000443000.jpg"
+        },
+        {
+          "timestamp": 454.0,
+          "path": "screenshots/last-asylum/frames/slice-007-ev3-000454000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 从诊所走向领地 (Restore the Territory)",
+        "start": 300.0,
+        "end": 600.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 从诊所走向领地 (Restore the Territory)\n鼠群毁坏病房，招工、出战和采木都服务于修复。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 派驻 Wood，采木并修复病房",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 建设与扩容（把领地产出送回病房）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "星数里程碑能提高医生移速",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "07:09 伐木场 Lv.1。07:23 病房 Lv.1 → Lv.2。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "先前被鼠群毁坏的病房重新投入使用。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "战斗和采木的价值在原来的病房兑现"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "派驻、采集、修复与领奖连在一起。病房复原并显示移速加成。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-007-ev1-000429000.jpg",
+          "note": "07:09.0 伐木场岗位"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-007-ev2-000443000.jpg",
+          "note": "07:23.0 修复受损病房"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-007-ev3-000454000.jpg",
+          "note": "07:34.0 星级里程碑提高医生移速"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 8,
+      "start": 480.0,
+      "end": 540.0,
+      "main_frame": {
+        "timestamp": 510.0,
+        "path": "screenshots/last-asylum/frames/slice-008-main-000510000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 501.0,
+          "path": "screenshots/last-asylum/frames/slice-008-ev1-000501000.jpg"
+        },
+        {
+          "timestamp": 513.0,
+          "path": "screenshots/last-asylum/frames/slice-008-ev2-000513000.jpg"
+        },
+        {
+          "timestamp": 529.0,
+          "path": "screenshots/last-asylum/frames/slice-008-ev3-000529000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 从诊所走向领地 (Restore the Territory)",
+        "start": 300.0,
+        "end": 600.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 从诊所走向领地 (Restore the Territory)\n鼠群毁坏病房，招工、出战和采木都服务于修复。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 招接待员，转而抢救 William",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 急救与用药（接管急诊并找专用药）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "接待自动化，出现具名急诊",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "William 踉跄入院、掉剑倒地，常规药物无效。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "入院病人的身份与病情改变了经营节奏"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前台刚交接便要亲自抢救。倒地与急救提示给出明确响应。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-008-ev1-000501000.jpg",
+          "note": "08:21.0 接待员招募"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-008-ev2-000513000.jpg",
+          "note": "08:33.0 William 在院内倒下"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-008-ev3-000529000.jpg",
+          "note": "08:49.0 常规治疗无效"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 9,
+      "start": 540.0,
+      "end": 600.0,
+      "main_frame": {
+        "timestamp": 570.0,
+        "path": "screenshots/last-asylum/frames/slice-009-main-000570000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 547.0,
+          "path": "screenshots/last-asylum/frames/slice-009-ev1-000547000.jpg"
+        },
+        {
+          "timestamp": 570.0,
+          "path": "screenshots/last-asylum/frames/slice-009-ev2-000570000.jpg"
+        },
+        {
+          "timestamp": 588.0,
+          "path": "screenshots/last-asylum/frames/slice-009-ev3-000588000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 从诊所走向领地 (Restore the Territory)",
+        "start": 300.0,
+        "end": 600.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 从诊所走向领地 (Restore the Territory)\n鼠群毁坏病房，招工、出战和采木都服务于修复。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 救醒 William，以双英雄夺回农场",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 英雄培养（送药、培养新英雄并派上场）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "获救病人能成为可上阵英雄",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "农场地块要先通过战斗。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "09:30 William Lv.5，个人战力 23,581。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "William 醒来后加入队伍，与 Celia 一同战斗。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "一位病人接通了急诊、英雄成长和领地战斗"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "连续完成递药、升级和出战。苏醒对白、英雄等级和战斗胜利接连出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-009-ev1-000547000.jpg",
+          "note": "09:07.0 William 醒来"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-009-ev2-000570000.jpg",
+          "note": "09:30.0 William 的英雄升级界面"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-009-ev3-000588000.jpg",
+          "note": "09:48.0 双英雄清剿结果"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 10,
+      "start": 600.0,
+      "end": 660.0,
+      "main_frame": {
+        "timestamp": 630.0,
+        "path": "screenshots/last-asylum/frames/slice-010-main-000630000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 610.0,
+          "path": "screenshots/last-asylum/frames/slice-010-ev1-000610000.jpg"
+        },
+        {
+          "timestamp": 630.0,
+          "path": "screenshots/last-asylum/frames/slice-010-ev2-000630000.jpg"
+        },
+        {
+          "timestamp": 640.0,
+          "path": "screenshots/last-asylum/frames/slice-010-ev3-000640000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 扩大收治能力 (Expand Care)",
+        "start": 600.0,
+        "end": 840.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 扩大收治能力 (Expand Care)\n把招工与扩建用在更多急诊病人身上。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 恢复接诊，派农民到农场",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 招工与派驻（招募并分配农民）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "生产地与指定职业配套",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "10:40 农场 Lv.1。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "医生提醒药房补给消耗很快。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "资源生产恢复后，药品搬运成为下一个岗位需求"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "接诊与招工交替。农场可派驻农民。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-010-ev1-000610000.jpg",
+          "note": "10:10.0 回到病房接诊"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-010-ev2-000630000.jpg",
+          "note": "10:30.0 幸存者招募流程"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-010-ev3-000640000.jpg",
+          "note": "10:40.0 农场派驻"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 11,
+      "start": 660.0,
+      "end": 720.0,
+      "main_frame": {
+        "timestamp": 690.0,
+        "path": "screenshots/last-asylum/frames/slice-011-main-000690000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 665.0,
+          "path": "screenshots/last-asylum/frames/slice-011-ev1-000665000.jpg"
+        },
+        {
+          "timestamp": 690.0,
+          "path": "screenshots/last-asylum/frames/slice-011-ev2-000690000.jpg"
+        },
+        {
+          "timestamp": 712.0,
+          "path": "screenshots/last-asylum/frames/slice-011-ev3-000712000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 扩大收治能力 (Expand Care)",
+        "start": 600.0,
+        "end": 840.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 扩大收治能力 (Expand Care)\n把招工与扩建用在更多急诊病人身上。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 补搬运岗位，接应镇外伤患",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 急救与用药（雇人后赶去处理成批急诊）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "批量伤员取代逐床接待",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "院外有人求救，多名病人被担架送进诊所。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "日常补给被一批伤员打断"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "补充药品并运往集中救治点。担架与药品投放能直观看到。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-011-ev1-000665000.jpg",
+          "note": "11:05.0 搬运岗位的招募流程"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-011-ev2-000690000.jpg",
+          "note": "11:30.0 院外出现求救"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-011-ev3-000712000.jpg",
+          "note": "11:52.0 为急诊病人运送药物"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 12,
+      "start": 720.0,
+      "end": 780.0,
+      "main_frame": {
+        "timestamp": 750.0,
+        "path": "screenshots/last-asylum/frames/slice-012-main-000750000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 720.0,
+          "path": "screenshots/last-asylum/frames/slice-012-ev1-000720000.jpg"
+        },
+        {
+          "timestamp": 765.0,
+          "path": "screenshots/last-asylum/frames/slice-012-ev2-000765000.jpg"
+        },
+        {
+          "timestamp": 775.0,
+          "path": "screenshots/last-asylum/frames/slice-012-ev3-000775000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 扩大收治能力 (Expand Care)",
+        "start": 600.0,
+        "end": 840.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 扩大收治能力 (Expand Care)\n把招工与扩建用在更多急诊病人身上。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成急救，把诊所扩到第二区",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 建设与扩容（提高庇护所等级并扩床）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "领地建筑等级解锁院内面积",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "庇护所升级后开放诊所第二区域。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "伤者获救后，医生提出空间不足。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "刚处理完的一批伤员解释了扩院需求"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从急诊结算接着升级与开区。新区域清理后可放新病房。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-012-ev1-000720000.jpg",
+          "note": "12:00.0 急诊治疗收尾"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-012-ev2-000765000.jpg",
+          "note": "12:45.0 庇护所升级与扩区"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-012-ev3-000775000.jpg",
+          "note": "12:55.0 新区域的病房建设"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 13,
+      "start": 780.0,
+      "end": 840.0,
+      "main_frame": {
+        "timestamp": 810.0,
+        "path": "screenshots/last-asylum/frames/slice-013-main-000810000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 805.0,
+          "path": "screenshots/last-asylum/frames/slice-013-ev1-000805000.jpg"
+        },
+        {
+          "timestamp": 825.0,
+          "path": "screenshots/last-asylum/frames/slice-013-ev2-000825000.jpg"
+        },
+        {
+          "timestamp": 830.0,
+          "path": "screenshots/last-asylum/frames/slice-013-ev3-000830000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 扩大收治能力 (Expand Care)",
+        "start": 600.0,
+        "end": 840.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 扩大收治能力 (Expand Care)\n把招工与扩建用在更多急诊病人身上。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 增设病房与第二位护士，派车接人",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 招工与派驻（扩床并补医护岗位）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "扩容后的第二名护士",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "镇长提议用车接回重病者，车队随后遇险。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "诊所从等人上门转为主动外出接人"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "治疗、升级和招人沿用既有动作。新病房和护士到位。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-013-ev1-000805000.jpg",
+          "note": "13:25.0 病房扩建与星数"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-013-ev2-000825000.jpg",
+          "note": "13:45.0 第二位护士到岗"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-013-ev3-000830000.jpg",
+          "note": "13:50.0 镇长提出派车接病人"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 14,
+      "start": 840.0,
+      "end": 900.0,
+      "main_frame": {
+        "timestamp": 870.0,
+        "path": "screenshots/last-asylum/frames/slice-014-main-000870000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 858.0,
+          "path": "screenshots/last-asylum/frames/slice-014-ev1-000858000.jpg"
+        },
+        {
+          "timestamp": 868.0,
+          "path": "screenshots/last-asylum/frames/slice-014-ev2-000868000.jpg"
+        },
+        {
+          "timestamp": 890.0,
+          "path": "screenshots/last-asylum/frames/slice-014-ev3-000890000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 接手小镇 (Protect the Town)",
+        "start": 840.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 接手小镇 (Protect the Town)\n镇长牺牲后承担救治与备战，升级庇护所抵御鼠潮。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 见证镇长遇袭与托付",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T0 情节推进（跟随角色对白走完告别）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "诊所的责任转交给医生",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "镇长重伤并开始变异，求医生终止痛苦，交出印戒；葬礼确认他为保护小镇牺牲。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "本段最强情绪转折是医生无力挽救曾亲手治好的镇长"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "主要阅读对白与观看葬礼。印戒特写与葬礼交代结果。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-014-ev1-000858000.jpg",
+          "note": "14:18.0 Celia 请求医生救父亲"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-014-ev2-000868000.jpg",
+          "note": "14:28.0 镇长托付印戒"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-014-ev3-000890000.jpg",
+          "note": "14:50.0 葬礼字幕交代镇长牺牲"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 15,
+      "start": 900.0,
+      "end": 960.0,
+      "main_frame": {
+        "timestamp": 930.0,
+        "path": "screenshots/last-asylum/frames/slice-015-main-000930000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 914.0,
+          "path": "screenshots/last-asylum/frames/slice-015-ev1-000914000.jpg"
+        },
+        {
+          "timestamp": 917.0,
+          "path": "screenshots/last-asylum/frames/slice-015-ev2-000917000.jpg"
+        },
+        {
+          "timestamp": 924.0,
+          "path": "screenshots/last-asylum/frames/slice-015-ev3-000924000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 接手小镇 (Protect the Town)",
+        "start": 840.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 接手小镇 (Protect the Town)\n镇长牺牲后承担救治与备战，升级庇护所抵御鼠潮。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 给其他伤员用药，接手限时任务",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 急救与用药（急救后收编幸存者）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "限时目标将清鼠、星数和资源并列",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "镇长牺牲后，新的伤员仍等待医生救治。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "告别后立即恢复照护职责"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "处理急诊，随后查看新任务。出现幸存者卡及倒计时。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-015-ev1-000914000.jpg",
+          "note": "15:14.0 救治伤患后的院内反馈"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-015-ev2-000917000.jpg",
+          "note": "15:17.0 草药师 Eva 出现"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-015-ev3-000924000.jpg",
+          "note": "15:24.0 点亮生命之光限时目标"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 16,
+      "start": 960.0,
+      "end": 1020.0,
+      "main_frame": {
+        "timestamp": 990.0,
+        "path": "screenshots/last-asylum/frames/slice-016-main-000990000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 970.0,
+          "path": "screenshots/last-asylum/frames/slice-016-ev1-000970000.jpg"
+        },
+        {
+          "timestamp": 980.0,
+          "path": "screenshots/last-asylum/frames/slice-016-ev2-000980000.jpg"
+        },
+        {
+          "timestamp": 1005.0,
+          "path": "screenshots/last-asylum/frames/slice-016-ev3-001005000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 接手小镇 (Protect the Town)",
+        "start": 840.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 接手小镇 (Protect the Town)\n镇长牺牲后承担救治与备战，升级庇护所抵御鼠潮。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 派驻草药师，继续升级病房",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 招工与派驻（让 Eva 到草药园工作，再收星数）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "草药生产接入领地",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "16:10 草药园 Lv.1。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "领地分工扩大，星数给出下一间病房的方向"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在岗位分配和病房升级间切换。获得粮食并推进星数目标。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-016-ev1-000970000.jpg",
+          "note": "16:10.0 草药园派驻"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-016-ev2-000980000.jpg",
+          "note": "16:20.0 病房星数奖励进度"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-016-ev3-001005000.jpg",
+          "note": "16:45.0 领取后跟进病房目标"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 17,
+      "start": 1020.0,
+      "end": 1080.0,
+      "main_frame": {
+        "timestamp": 1050.0,
+        "path": "screenshots/last-asylum/frames/slice-017-main-001050000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1030.0,
+          "path": "screenshots/last-asylum/frames/slice-017-ev1-001030000.jpg"
+        },
+        {
+          "timestamp": 1060.0,
+          "path": "screenshots/last-asylum/frames/slice-017-ev2-001060000.jpg"
+        },
+        {
+          "timestamp": 1075.0,
+          "path": "screenshots/last-asylum/frames/slice-017-ev3-001075000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 接手小镇 (Protect the Town)",
+        "start": 840.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 接手小镇 (Protect the Town)\n镇长牺牲后承担救治与备战，升级庇护所抵御鼠潮。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 扩床并招募下一批生产人员",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 招工与派驻（治疗、收星、再招工）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "新农民可补领地岗位",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "建造链碰到庇护所等级前置"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "重复院内经营与招募。出现 Elizabeth 招募卡。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-017-ev1-001030000.jpg",
+          "note": "17:10.0 诊所内接续扩容目标"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-017-ev2-001060000.jpg",
+          "note": "17:40.0 农民 Elizabeth 出现"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-017-ev3-001075000.jpg",
+          "note": "17:55.0 检查建筑升级条件"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 18,
+      "start": 1080.0,
+      "end": 1140.0,
+      "main_frame": {
+        "timestamp": 1110.0,
+        "path": "screenshots/last-asylum/frames/slice-018-main-001110000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1086.0,
+          "path": "screenshots/last-asylum/frames/slice-018-ev1-001086000.jpg"
+        },
+        {
+          "timestamp": 1110.0,
+          "path": "screenshots/last-asylum/frames/slice-018-ev2-001110000.jpg"
+        },
+        {
+          "timestamp": 1125.0,
+          "path": "screenshots/last-asylum/frames/slice-018-ev3-001125000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 接手小镇 (Protect the Town)",
+        "start": 840.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 接手小镇 (Protect the Town)\n镇长牺牲后承担救治与备战，升级庇护所抵御鼠潮。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 补前置并提升庇护所",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 建设与扩容（调整岗位再回主建筑升级）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "城内发展转向鼠潮预警",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "鼠群开始逼近庇护所。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "建筑条件的反复尝试后，鼠群进入视野"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前段反复查看同一升级条件。后段庇护所成长与鼠群镜头提供反馈。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-018-ev1-001086000.jpg",
+          "note": "18:06.0 主建筑前置条件提示"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-018-ev2-001110000.jpg",
+          "note": "18:30.0 调整生产岗位"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-018-ev3-001125000.jpg",
+          "note": "18:45.0 鼠潮逼近庇护所"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 19,
+      "start": 1140.0,
+      "end": 1200.0,
+      "main_frame": {
+        "timestamp": 1170.0,
+        "path": "screenshots/last-asylum/frames/slice-019-main-001170000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1142.0,
+          "path": "screenshots/last-asylum/frames/slice-019-ev1-001142000.jpg"
+        },
+        {
+          "timestamp": 1160.0,
+          "path": "screenshots/last-asylum/frames/slice-019-ev2-001160000.jpg"
+        },
+        {
+          "timestamp": 1170.0,
+          "path": "screenshots/last-asylum/frames/slice-019-ev3-001170000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 接手小镇 (Protect the Town)",
+        "start": 840.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 接手小镇 (Protect the Town)\n镇长牺牲后承担救治与备战，升级庇护所抵御鼠潮。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 应对鼠潮预警，建造工人设施",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 建设与扩容（跟随蓝图建设并快速派驻）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "鼠潮危机倒计时进入建设界面",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "19:30 建造者小屋 Lv.1。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "Marlena 预警，医生要求扩大安全区，William 留下抵挡。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "城建被赋予守住庇护所的期限"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "沿防守目标连续建设。设施与人员派驻有即时反馈。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-019-ev1-001142000.jpg",
+          "note": "19:02.0 角色警告鼠潮将至"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-019-ev2-001160000.jpg",
+          "note": "19:20.0 防守前的建设目标"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-019-ev3-001170000.jpg",
+          "note": "19:30.0 建造者小屋的派驻操作"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 20,
+      "start": 1200.0,
+      "end": 1260.0,
+      "main_frame": {
+        "timestamp": 1230.0,
+        "path": "screenshots/last-asylum/frames/slice-020-main-001230000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1210.0,
+          "path": "screenshots/last-asylum/frames/slice-020-ev1-001210000.jpg"
+        },
+        {
+          "timestamp": 1240.0,
+          "path": "screenshots/last-asylum/frames/slice-020-ev2-001240000.jpg"
+        },
+        {
+          "timestamp": 1250.0,
+          "path": "screenshots/last-asylum/frames/slice-020-ev3-001250000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 接手小镇 (Protect the Town)",
+        "start": 840.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 接手小镇 (Protect the Town)\n镇长牺牲后承担救治与备战，升级庇护所抵御鼠潮。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 处理木材仓库与病房升级",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 建设与扩容（完成资源建筑目标并返回病房）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "防守前置与院内星数并行",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "20:50 病房 Lv.1 → Lv.2。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "备战中间回到已经熟悉的经营步骤"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "木材设施、病房、星数循环。病房升级出现结算。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-020-ev1-001210000.jpg",
+          "note": "20:10.0 木材仓库建设目标"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-020-ev2-001240000.jpg",
+          "note": "20:40.0 返回诊所提升病房"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-020-ev3-001250000.jpg",
+          "note": "20:50.0 病房升级反馈"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 21,
+      "start": 1260.0,
+      "end": 1320.0,
+      "main_frame": {
+        "timestamp": 1290.0,
+        "path": "screenshots/last-asylum/frames/slice-021-main-001290000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1270.0,
+          "path": "screenshots/last-asylum/frames/slice-021-ev1-001270000.jpg"
+        },
+        {
+          "timestamp": 1288.0,
+          "path": "screenshots/last-asylum/frames/slice-021-ev2-001288000.jpg"
+        },
+        {
+          "timestamp": 1318.0,
+          "path": "screenshots/last-asylum/frames/slice-021-ev3-001318000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 击退巨鼠，寻找解药 (Find the Antidote)",
+        "start": 1260.0,
+        "end": 1620.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 击退巨鼠，寻找解药 (Find the Antidote)\n防守成功后救治 Celia，追入森林取得第一瓶解药。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 升四级，编队迎战巨鼠",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 探索与战斗（加速庇护所并用英雄迎敌）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "巨鼠首领战中加入第三名援手",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "21:10 庇护所达到 Lv.4。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "黑衣人称巨鼠为自己的造物；战中 Celia 咳嗽，Marlena 加入。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "建设倒计时兑现为首领战，战斗中已出现染病伏笔"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "建设收束后集中在首领战与技能。加速完成、敌人现身、援军加入。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-021-ev1-001270000.jpg",
+          "note": "21:10.0 庇护所升至四级"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-021-ev2-001288000.jpg",
+          "note": "21:28.0 黑衣施法者现身"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-021-ev3-001318000.jpg",
+          "note": "21:58.0 巨鼠战出现第三位角色的技能栏"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 22,
+      "start": 1320.0,
+      "end": 1380.0,
+      "main_frame": {
+        "timestamp": 1350.0,
+        "path": "screenshots/last-asylum/frames/slice-022-main-001350000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1325.0,
+          "path": "screenshots/last-asylum/frames/slice-022-ev1-001325000.jpg"
+        },
+        {
+          "timestamp": 1364.0,
+          "path": "screenshots/last-asylum/frames/slice-022-ev2-001364000.jpg"
+        },
+        {
+          "timestamp": 1376.0,
+          "path": "screenshots/last-asylum/frames/slice-022-ev3-001376000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 击退巨鼠，寻找解药 (Find the Antidote)",
+        "start": 1260.0,
+        "end": 1620.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 击退巨鼠，寻找解药 (Find the Antidote)\n防守成功后救治 Celia，追入森林取得第一瓶解药。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 击退巨鼠，启动 Celia 限时治疗",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 急救与用药（查看治疗次数，再前往森林）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "近 24 小时的五次治疗目标",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "首次转向诅咒森林，迷雾地块按节点推进。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "巨鼠退走后，医生说明药物只能减缓变异；隔离中的 Celia 请求救她。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "守城胜利几乎立即转为队友可能变异的个人危机"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "结算后转向患者与解药目标。防守成功、红色倒计时、0/5 连续出现。"
+      },
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-022-ev1-001325000.jpg",
+          "note": "22:05.0 巨鼠战胜利结算"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-022-ev2-001364000.jpg",
+          "note": "22:44.0 医生走进森林迷雾，第一个地块标记出现"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-022-ev3-001376000.jpg",
+          "note": "22:56.0 可从森林回看 Celia 的倒计时和 0/5 治疗进度"
+        }
+      ],
+      "open_questions": [
+        "完整治愈需五次治疗，此处只看到任务启动。"
+      ]
+    },
+    {
+      "index": 23,
+      "start": 1380.0,
+      "end": 1440.0,
+      "main_frame": {
+        "timestamp": 1410.0,
+        "path": "screenshots/last-asylum/frames/slice-023-main-001410000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1400.0,
+          "path": "screenshots/last-asylum/frames/slice-023-ev1-001400000.jpg"
+        },
+        {
+          "timestamp": 1410.0,
+          "path": "screenshots/last-asylum/frames/slice-023-ev2-001410000.jpg"
+        },
+        {
+          "timestamp": 1430.0,
+          "path": "screenshots/last-asylum/frames/slice-023-ev3-001430000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 击退巨鼠，寻找解药 (Find the Antidote)",
+        "start": 1260.0,
+        "end": 1620.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 击退巨鼠，寻找解药 (Find the Antidote)\n防守成功后救治 Celia，追入森林取得第一瓶解药。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 沿诅咒森林前进",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 探索与战斗（逐块开地，接受英雄支援）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "角色获取与治疗之路奖励入口同时出现",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "救治倒计时留在探索界面。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "限时救人目标持续，短期行动转为逐关清剿"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "沿地块清敌与领取奖励。战斗结算与奖励页反馈。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-023-ev1-001400000.jpg",
+          "note": "23:20.0 森林探索战斗"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-023-ev2-001410000.jpg",
+          "note": "23:30.0 Marlena 的限时获取界面"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-023-ev3-001430000.jpg",
+          "note": "23:50.0 治疗之路奖励页"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 24,
+      "start": 1440.0,
+      "end": 1500.0,
+      "main_frame": {
+        "timestamp": 1470.0,
+        "path": "screenshots/last-asylum/frames/slice-024-main-001470000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1460.0,
+          "path": "screenshots/last-asylum/frames/slice-024-ev1-001460000.jpg"
+        },
+        {
+          "timestamp": 1470.0,
+          "path": "screenshots/last-asylum/frames/slice-024-ev2-001470000.jpg"
+        },
+        {
+          "timestamp": 1480.0,
+          "path": "screenshots/last-asylum/frames/slice-024-ev3-001480000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 击退巨鼠，寻找解药 (Find the Antidote)",
+        "start": 1260.0,
+        "end": 1620.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 击退巨鼠，寻找解药 (Find the Antidote)\n防守成功后救治 Celia，追入森林取得第一瓶解药。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 建设酒馆，招募英雄",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄培养（建酒馆并进入招募界面）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "免费招募入口和新英雄",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "为继续找解药补充战斗人员"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从建筑引导直接转到英雄招募。获得酒馆奖励与可用英雄。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-024-ev1-001460000.jpg",
+          "note": "24:20.0 奖励页领取物资与角色碎片"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-024-ev2-001470000.jpg",
+          "note": "24:30.0 酒馆相关奖励"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-024-ev3-001480000.jpg",
+          "note": "24:40.0 英雄招募界面"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 25,
+      "start": 1500.0,
+      "end": 1560.0,
+      "main_frame": {
+        "timestamp": 1530.0,
+        "path": "screenshots/last-asylum/frames/slice-025-main-001530000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1530.0,
+          "path": "screenshots/last-asylum/frames/slice-025-ev1-001530000.jpg"
+        },
+        {
+          "timestamp": 1550.0,
+          "path": "screenshots/last-asylum/frames/slice-025-ev2-001550000.jpg"
+        },
+        {
+          "timestamp": 1558.0,
+          "path": "screenshots/last-asylum/frames/slice-025-ev3-001558000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 击退巨鼠，寻找解药 (Find the Antidote)",
+        "start": 1260.0,
+        "end": 1620.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 击退巨鼠，寻找解药 (Find the Antidote)\n防守成功后救治 Celia，追入森林取得第一瓶解药。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 培养 Durant 并继续推关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 探索与战斗（升级英雄后重复部署）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "新成员等级提升",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "25:50 Durant Lv.13，个人战力 29,911。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "连续战斗把队伍送到解药关前"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "战斗、结算、养成后再出战。胜利和英雄升级交替。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-025-ev1-001530000.jpg",
+          "note": "25:30.0 探索胜利"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-025-ev2-001550000.jpg",
+          "note": "25:50.0 Durant 的等级成长"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-025-ev3-001558000.jpg",
+          "note": "25:58.0 继续探索目标"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 26,
+      "start": 1560.0,
+      "end": 1620.0,
+      "main_frame": {
+        "timestamp": 1590.0,
+        "path": "screenshots/last-asylum/frames/slice-026-main-001590000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1588.0,
+          "path": "screenshots/last-asylum/frames/slice-026-ev1-001588000.jpg"
+        },
+        {
+          "timestamp": 1593.0,
+          "path": "screenshots/last-asylum/frames/slice-026-ev2-001593000.jpg"
+        },
+        {
+          "timestamp": 1596.0,
+          "path": "screenshots/last-asylum/frames/slice-026-ev3-001596000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 击退巨鼠，寻找解药 (Find the Antidote)",
+        "start": 1260.0,
+        "end": 1620.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 击退巨鼠，寻找解药 (Find the Antidote)\n防守成功后救治 Celia，追入森林取得第一瓶解药。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 取得首瓶解药，给 Celia 用药",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 急救与用药（胜利得药，返回隔离页使用）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "首次看到五次治疗进度实际增加",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "William 确认病情稳定，随后遇到新的幸存者。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "追入森林约四分钟后，第一次把战利品变成患者好转"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "打赢、拿药、治疗与病情反馈紧密相连。0/5 变为 1/5，并有稳定病情对白。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-026-ev1-001588000.jpg",
+          "note": "26:28.0 首瓶解药对应战斗胜利"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-026-ev2-001593000.jpg",
+          "note": "26:33.0 为 Celia 用药"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-026-ev3-001596000.jpg",
+          "note": "26:36.0 William 确认病情稳定"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 27,
+      "start": 1620.0,
+      "end": 1680.0,
+      "main_frame": {
+        "timestamp": 1650.0,
+        "path": "screenshots/last-asylum/frames/slice-027-main-001650000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1621.0,
+          "path": "screenshots/last-asylum/frames/slice-027-ev1-001621000.jpg"
+        },
+        {
+          "timestamp": 1640.0,
+          "path": "screenshots/last-asylum/frames/slice-027-ev2-001640000.jpg"
+        },
+        {
+          "timestamp": 1670.0,
+          "path": "screenshots/last-asylum/frames/slice-027-ev3-001670000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 培养探索队 (Strengthen the Party)",
+        "start": 1620.0,
+        "end": 2700.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 培养探索队 (Strengthen the Party)\n招募、升级并补强队伍，循环挑战更深的探索关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 救治 Ash 一行，建立探索营地",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄培养（院内急救、快速派驻并培养 Ash）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "探索营地可累计放置收益，Ash 成为可培养英雄",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "领地新增探索营地，可派驻探索者并积累放置收益。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "27:38 探索营地 Lv.1，27:50 Ash 达到 Lv.10。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "受感染的幸存者被送回诊所。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "救治再次获得人手，这次还开启探索营地"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从担架救治连到营地和英雄详情。获救者卡、营地与等级连续变化。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-027-ev1-001621000.jpg",
+          "note": "27:01.0 幸存者抵达，任务转为院内救治"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-027-ev2-001640000.jpg",
+          "note": "27:20.0 Ash 急诊进度"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-027-ev3-001670000.jpg",
+          "note": "27:50.0 SSR 英雄 Ash 培养"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 28,
+      "start": 1680.0,
+      "end": 1740.0,
+      "main_frame": {
+        "timestamp": 1710.0,
+        "path": "screenshots/last-asylum/frames/slice-028-main-001710000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1690.0,
+          "path": "screenshots/last-asylum/frames/slice-028-ev1-001690000.jpg"
+        },
+        {
+          "timestamp": 1715.0,
+          "path": "screenshots/last-asylum/frames/slice-028-ev2-001715000.jpg"
+        },
+        {
+          "timestamp": 1730.0,
+          "path": "screenshots/last-asylum/frames/slice-028-ev3-001730000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 培养探索队 (Strengthen the Party)",
+        "start": 1620.0,
+        "end": 2700.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 培养探索队 (Strengthen the Party)\n招募、升级并补强队伍，循环挑战更深的探索关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 用三人队继续探索",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 探索与战斗（三人编队清敌、开地）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "救治倒计时仍在界面。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "队伍扩大后重复验证输出能力"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "以连续战斗为主。胜利后推进迷雾地块。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-028-ev1-001690000.jpg",
+          "note": "28:10.0 三人阵容探索"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-028-ev2-001715000.jpg",
+          "note": "28:35.0 切换至下一次探索的加载页"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-028-ev3-001730000.jpg",
+          "note": "28:50.0 下一场探索战"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 29,
+      "start": 1740.0,
+      "end": 1800.0,
+      "main_frame": {
+        "timestamp": 1770.0,
+        "path": "screenshots/last-asylum/frames/slice-029-main-001770000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1750.0,
+          "path": "screenshots/last-asylum/frames/slice-029-ev1-001750000.jpg"
+        },
+        {
+          "timestamp": 1770.0,
+          "path": "screenshots/last-asylum/frames/slice-029-ev2-001770000.jpg"
+        },
+        {
+          "timestamp": 1790.0,
+          "path": "screenshots/last-asylum/frames/slice-029-ev3-001790000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 培养探索队 (Strengthen the Party)",
+        "start": 1620.0,
+        "end": 2700.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 培养探索队 (Strengthen the Party)\n招募、升级并补强队伍，循环挑战更深的探索关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 挑战强敌并查看战果",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 探索与战斗（结算后核对三人伤害）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "胜利面板可比较输出",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "伤害统计让培养结果可比较"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "集中观察三人作战。胜利后列出三名英雄的伤害。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-029-ev1-001750000.jpg",
+          "note": "29:10.0 三名英雄战斗"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-029-ev2-001770000.jpg",
+          "note": "29:30.0 胜利面板列出三人伤害"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-029-ev3-001790000.jpg",
+          "note": "29:50.0 返回探索地图"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 30,
+      "start": 1800.0,
+      "end": 2100.0,
+      "main_frame": {
+        "timestamp": 1950.0,
+        "path": "screenshots/last-asylum/frames/slice-030-main-001950000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1869.0,
+          "path": "screenshots/last-asylum/frames/slice-030-ev1-001869000.jpg"
+        },
+        {
+          "timestamp": 1930.0,
+          "path": "screenshots/last-asylum/frames/slice-030-ev2-001930000.jpg"
+        },
+        {
+          "timestamp": 1950.0,
+          "path": "screenshots/last-asylum/frames/slice-030-ev3-001950000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 培养探索队 (Strengthen the Party)",
+        "start": 1620.0,
+        "end": 2700.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 培养探索队 (Strengthen the Party)\n招募、升级并补强队伍，循环挑战更深的探索关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 推进探索，继续用药，开放工坊",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄培养（领地块奖励、治疗、招募并制作装备）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "Bella、装备制作、四人阵容与倍速",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "再次为 Celia 用药，治疗页仍显示倒计时。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "重复推关之间出现第二次治疗与多项成长入口"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "开头一段地图停留，后段操作密集。治疗奖励、新英雄和制作计时连续出现。"
+      },
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-030-ev1-001869000.jpg",
+          "note": "31:09.0 再次打开 Celia 治疗页并用药"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-030-ev2-001930000.jpg",
+          "note": "32:10.0 Bella 加入成长线"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-030-ev3-001950000.jpg",
+          "note": "32:30.0 工坊武器制作倒计时"
+        }
+      ],
+      "open_questions": [
+        "此处再次使用解药并获得奖励，后续五次治疗是否全部完成需以完整进度画面确认。"
+      ]
+    },
+    {
+      "index": 31,
+      "start": 2100.0,
+      "end": 2400.0,
+      "main_frame": {
+        "timestamp": 2250.0,
+        "path": "screenshots/last-asylum/frames/slice-031-main-002250000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2110.0,
+          "path": "screenshots/last-asylum/frames/slice-031-ev1-002110000.jpg"
+        },
+        {
+          "timestamp": 2313.0,
+          "path": "screenshots/last-asylum/frames/slice-031-ev2-002313000.jpg"
+        },
+        {
+          "timestamp": 2365.0,
+          "path": "screenshots/last-asylum/frames/slice-031-ev3-002365000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 培养探索队 (Strengthen the Party)",
+        "start": 1620.0,
+        "end": 2700.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 培养探索队 (Strengthen the Party)\n招募、升级并补强队伍，循环挑战更深的探索关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 让聚落升为小镇，连续挑战探索",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 探索与战斗（推关直到败北，查看变强途径）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "败北面板给出回城、招募和升级入口",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "35:10 庇护所达到 Lv.5，发展为 Small Town。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "连续胜利后出现明确的实力门槛"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "多场战斗之后停在败北反馈页。小镇升级、胜利与败北的回报有差别。"
+      },
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-031-ev1-002110000.jpg",
+          "note": "35:10.0 庇护所达成 Small Town"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-031-ev2-002313000.jpg",
+          "note": "38:33.0 探索胜利结算"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-031-ev3-002365000.jpg",
+          "note": "39:25.0 败北后出现多条变强途径"
+        }
+      ],
+      "open_questions": [
+        "录屏不能确定玩家停留在败北界面的原因。"
+      ]
+    },
+    {
+      "index": 32,
+      "start": 2400.0,
+      "end": 2700.0,
+      "main_frame": {
+        "timestamp": 2550.0,
+        "path": "screenshots/last-asylum/frames/slice-032-main-002550000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2440.0,
+          "path": "screenshots/last-asylum/frames/slice-032-ev1-002440000.jpg"
+        },
+        {
+          "timestamp": 2500.0,
+          "path": "screenshots/last-asylum/frames/slice-032-ev2-002500000.jpg"
+        },
+        {
+          "timestamp": 2690.0,
+          "path": "screenshots/last-asylum/frames/slice-032-ev3-002690000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 培养探索队 (Strengthen the Party)",
+        "start": 1620.0,
+        "end": 2700.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 培养探索队 (Strengthen the Party)\n招募、升级并补强队伍，循环挑战更深的探索关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 回城提升建筑、诊所与英雄",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 英雄培养（轮流处理城墙、床位和英雄等级）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "英雄晋升与技能升级并行",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "40:40 城墙达到 Lv.5。44:50 Bella 个人战力 50,472。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "养成目标明确，但短期内多次切换系统"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "主要在已有成长系统中分配资源。城建、病床与英雄数值逐步提升。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-032-ev1-002440000.jpg",
+          "note": "40:40.0 返回领地建设"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-032-ev2-002500000.jpg",
+          "note": "41:40.0 诊所内继续扩容"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-032-ev3-002690000.jpg",
+          "note": "44:50.0 回到英雄培养"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 33,
+      "start": 2700.0,
+      "end": 3000.0,
+      "main_frame": {
+        "timestamp": 2850.0,
+        "path": "screenshots/last-asylum/frames/slice-033-main-002850000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2936.5,
+          "path": "screenshots/last-asylum/frames/slice-033-ev1-002936500.jpg"
+        },
+        {
+          "timestamp": 2937.0,
+          "path": "screenshots/last-asylum/frames/slice-033-ev2-002937000.jpg"
+        },
+        {
+          "timestamp": 2939.5,
+          "path": "screenshots/last-asylum/frames/slice-033-ev3-002939500.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 从探索转入世界任务 (Enter the World)",
+        "start": 2700.0,
+        "end": 3046.125828
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 从探索转入世界任务 (Enter the World)\n继续推关后跟随猎鹰任务，首次在世界地图发起行军。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 继续推关，从猎鹰塔发起第一次世界救援",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 探索与战斗（在任务节点选择救援，切到世界地图派队）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "共享地图、命名城镇与行军消耗",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "48:51 猎鹰塔先显示任务节点。48:57 首次出现带护盾城镇与行军线的世界地图，随后可派队救援。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "Celia 提示使用猎鹰关注领地外的求救。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "森林推关之后首次看见行军目标所在的世界地图"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前段继续推关，后段集中接任务和派遣。世界地图、任务目标与行军面板连续出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-033-ev1-002936500.jpg",
+          "note": "48:56.5 任务目标选定后切入地图加载"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-033-ev2-002937000.jpg",
+          "note": "48:57.0 首次出现有城镇和行军线的世界图"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-033-ev3-002939500.jpg",
+          "note": "48:59.5 士兵救援弹出行军消耗"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 34,
+      "start": 3000.0,
+      "end": 3046.125828,
+      "main_frame": {
+        "timestamp": 3023.062914,
+        "path": "screenshots/last-asylum/frames/slice-034-main-003023063.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 3000.0,
+          "path": "screenshots/last-asylum/frames/slice-034-ev1-003000000.jpg"
+        },
+        {
+          "timestamp": 3030.0,
+          "path": "screenshots/last-asylum/frames/slice-034-ev2-003030000.jpg"
+        },
+        {
+          "timestamp": 3043.0,
+          "path": "screenshots/last-asylum/frames/slice-034-ev3-003043000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 从探索转入世界任务 (Enter the World)",
+        "start": 2700.0,
+        "end": 3046.125828
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 从探索转入世界任务 (Enter the World)\n继续推关后跟随猎鹰任务，首次在世界地图发起行军。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 领取世界任务回报，查看日常",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 建设与扩容（收取物资并检查任务记录）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "猎鹰任务纳入日常进度",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "首个世界任务留下可在日常列表核对的进度"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "收尾主要是领奖与查看面板。日常记录已完成的猎鹰任务。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/last-asylum/frames/slice-034-ev1-003000000.jpg",
+          "note": "50:00.0 世界任务的物资反馈"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-034-ev2-003030000.jpg",
+          "note": "50:30.0 Arthur 的获取活动"
+        },
+        {
+          "frame": "screenshots/last-asylum/frames/slice-034-ev3-003043000.jpg",
+          "note": "50:43.0 日常任务记录猎鹰任务进度"
+        }
+      ],
+      "open_questions": []
+    }
+  ],
+  "global_curves": {
+    "scale": {
+      "min": 0,
+      "max": 5
+    },
+    "points": [
+      {
+        "start": 0.0,
+        "end": 60.0,
+        "emotion": {
+          "narrative_score": 3.5,
+          "supporting_score": 3.3,
+          "intensity": 3.5,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency"
+          ],
+          "event": "威胁先于操作出现，火光回应求生目标",
+          "reason": "瘟疫医生在林中遇见 Celia，鼠患把两人逼到避难处。"
+        },
+        "experience": {
+          "score": 2.1,
+          "basis": {
+            "gameplay_concentration": "前段主要观看，结尾才点按",
+            "feedback_density": "火盆由暗转亮",
+            "goal_challenge": "先弄清身处何地及如何避险",
+            "interruption": "对白占据多数时间"
+          },
+          "summary": "先弄清身处何地及如何避险。对白占据多数时间。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "首个点按操作"
+          },
+          "repetition_context": {
+            "loop_family_id": "",
+            "variation": "full_break",
+            "reason": "按手势点燃火盆。前段主要观看，结尾才点按。"
+          },
+          "effective_score": 2.5,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 0
+          }
+        }
+      },
+      {
+        "start": 60.0,
+        "end": 120.0,
+        "emotion": {
+          "narrative_score": 3.3,
+          "supporting_score": 3.4,
+          "intensity": 3.3,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "镇长的回应证明这间诊所能救人",
+          "reason": "镇长接受试药并表示疼痛消失。"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "在同一房间连续移动和治疗",
+            "feedback_density": "病床亮起绿色反馈，接诊计数完成",
+            "goal_challenge": "把治疗动作与好转对应起来",
+            "interruption": "有短对白解释病情"
+          },
+          "summary": "把治疗动作与好转对应起来。有短对白解释病情。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "首次自由移动、建病房和床旁治疗"
+          },
+          "repetition_context": {
+            "loop_family_id": "care",
+            "variation": "full_break",
+            "reason": "从接待处走到病床治疗。在同一房间连续移动和治疗。"
+          },
+          "effective_score": 4.3,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 120.0,
+        "end": 180.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.6,
+          "intensity": 0.8,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "床位增加，雇护士成为下一笔支出",
+          "reason": "铜币到账，新增床位可见"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "多个床位之间往返",
+            "feedback_density": "铜币到账，新增床位可见",
+            "goal_challenge": "资源不足时继续接诊",
+            "interruption": "走动和治疗已开始重复"
+          },
+          "summary": "资源不足时继续接诊。走动和治疗已开始重复。",
+          "progression_pull": {
+            "score": 3.1,
+            "reason": "用诊疗收入扩床"
+          },
+          "repetition_context": {
+            "loop_family_id": "care",
+            "variation": "partial_break",
+            "reason": "接诊、治疗、收铜币。多个床位之间往返。"
+          },
+          "effective_score": 3.8,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 180.0,
+        "end": 240.0,
+        "emotion": {
+          "narrative_score": 1.4,
+          "supporting_score": 3.0,
+          "intensity": 1.9,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "重复劳动换来第一个能接手治疗的员工",
+          "reason": "医生提出有了护士便可筹建药房。"
+        },
+        "experience": {
+          "score": 2.9,
+          "basis": {
+            "gameplay_concentration": "前半继续从柜台到病床",
+            "feedback_density": "护士到岗后出现药房目标",
+            "goal_challenge": "积累足够费用",
+            "interruption": "招募前有一段等候"
+          },
+          "summary": "积累足够费用。招募前有一段等候。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "床旁工作首次能够交给 NPC"
+          },
+          "repetition_context": {
+            "loop_family_id": "job",
+            "variation": "full_break",
+            "reason": "重复接诊至护士到岗。前半继续从柜台到病床。"
+          },
+          "effective_score": 3.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 240.0,
+        "end": 300.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.7,
+          "intensity": 0.8,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "护士与医生分工，诊所新增供药环节",
+          "reason": "药房在诊所内落成"
+        },
+        "experience": {
+          "score": 3.2,
+          "basis": {
+            "gameplay_concentration": "熟悉的接诊动作引向新设施",
+            "feedback_density": "药房在诊所内落成",
+            "goal_challenge": "满足设施费用",
+            "interruption": "多次走过相同路线"
+          },
+          "summary": "满足设施费用。多次走过相同路线。",
+          "progression_pull": {
+            "score": 3.3,
+            "reason": "院内增加独立的药品供应点"
+          },
+          "repetition_context": {
+            "loop_family_id": "works",
+            "variation": "partial_break",
+            "reason": "接诊补收入并开药房。熟悉的接诊动作引向新设施。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 300.0,
+        "end": 360.0,
+        "emotion": {
+          "narrative_score": 3.9,
+          "supporting_score": 3.7,
+          "intensity": 3.9,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency"
+          ],
+          "event": "刚建好的诊所遭破坏，经营目标转向院外",
+          "reason": "鼠群冲入诊所，医生发现病房受损，Celia 提出取木材修复。"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "搬运中途被鼠群打断",
+            "feedback_density": "补给进度之后出现受损病房",
+            "goal_challenge": "找到院内无法提供的木材",
+            "interruption": "鼠袭演出暂时接管操作"
+          },
+          "summary": "找到院内无法提供的木材。鼠袭演出暂时接管操作。",
+          "progression_pull": {
+            "score": 4.4,
+            "reason": "医生开始成批搬药"
+          },
+          "repetition_context": {
+            "loop_family_id": "care",
+            "variation": "partial_break",
+            "reason": "搬药后查看受损病房。搬运中途被鼠群打断。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 360.0,
+        "end": 420.0,
+        "emotion": {
+          "narrative_score": 2.2,
+          "supporting_score": 3.9,
+          "intensity": 2.7,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "为同一个伤损目标切换到领地与清剿",
+          "reason": "修病房所需木材被鼠群挡住。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "从招工切到领地并立即实战",
+            "feedback_density": "胜利结算后伐木场可建",
+            "goal_challenge": "先打通木材生产地",
+            "interruption": "两次场景过渡"
+          },
+          "summary": "先打通木材生产地。两次场景过渡。",
+          "progression_pull": {
+            "score": 4.5,
+            "reason": "首次领地地块与英雄战斗"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "full_break",
+            "reason": "进入领地，为 Celia 编队并击退鼠群。从招工切到领地并立即实战。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 420.0,
+        "end": 480.0,
+        "emotion": {
+          "narrative_score": 2.8,
+          "supporting_score": 4.1,
+          "intensity": 3.2,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "战斗和采木的价值在原来的病房兑现",
+          "reason": "先前被鼠群毁坏的病房重新投入使用。"
+        },
+        "experience": {
+          "score": 4.2,
+          "basis": {
+            "gameplay_concentration": "派驻、采集、修复与领奖连在一起",
+            "feedback_density": "病房复原并显示移速加成",
+            "goal_challenge": "把两个场景里的资源和需求接起来",
+            "interruption": "短暂切换室内外"
+          },
+          "summary": "把两个场景里的资源和需求接起来。短暂切换室内外。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "星数里程碑能提高医生移速"
+          },
+          "repetition_context": {
+            "loop_family_id": "works",
+            "variation": "partial_break",
+            "reason": "把领地产出送回病房。派驻、采集、修复与领奖连在一起。"
+          },
+          "effective_score": 4.7,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 480.0,
+        "end": 540.0,
+        "emotion": {
+          "narrative_score": 3.9,
+          "supporting_score": 4.0,
+          "intensity": 3.9,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "urgency"
+          ],
+          "event": "入院病人的身份与病情改变了经营节奏",
+          "reason": "William 踉跄入院、掉剑倒地，常规药物无效。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "前台刚交接便要亲自抢救",
+            "feedback_density": "倒地与急救提示给出明确响应",
+            "goal_challenge": "找到能救 William 的药",
+            "interruption": "中途穿插病情对白"
+          },
+          "summary": "找到能救 William 的药。中途穿插病情对白。",
+          "progression_pull": {
+            "score": 4.5,
+            "reason": "接待自动化，出现具名急诊"
+          },
+          "repetition_context": {
+            "loop_family_id": "medicine",
+            "variation": "full_break",
+            "reason": "接管急诊并找专用药。前台刚交接便要亲自抢救。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 540.0,
+        "end": 600.0,
+        "emotion": {
+          "narrative_score": 3.8,
+          "supporting_score": 4.4,
+          "intensity": 4.0,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "一位病人接通了急诊、英雄成长和领地战斗",
+          "reason": "William 醒来后加入队伍，与 Celia 一同战斗。"
+        },
+        "experience": {
+          "score": 4.5,
+          "basis": {
+            "gameplay_concentration": "连续完成递药、升级和出战",
+            "feedback_density": "苏醒对白、英雄等级和战斗胜利接连出现",
+            "goal_challenge": "验证新英雄在队伍中的作用",
+            "interruption": "界面多次切换但目标连续"
+          },
+          "summary": "验证新英雄在队伍中的作用。界面多次切换但目标连续。",
+          "progression_pull": {
+            "score": 4.6,
+            "reason": "获救病人能成为可上阵英雄"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "full_break",
+            "reason": "送药、培养新英雄并派上场。连续完成递药、升级和出战。"
+          },
+          "effective_score": 5.0,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 600.0,
+        "end": 660.0,
+        "emotion": {
+          "narrative_score": 1.2,
+          "supporting_score": 2.6,
+          "intensity": 1.6,
+          "valence": "neutral",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "资源生产恢复后，药品搬运成为下一个岗位需求",
+          "reason": "医生提醒药房补给消耗很快。"
+        },
+        "experience": {
+          "score": 3.2,
+          "basis": {
+            "gameplay_concentration": "接诊与招工交替",
+            "feedback_density": "农场可派驻农民",
+            "goal_challenge": "补上生产岗位",
+            "interruption": "人员面板和室内来回切换"
+          },
+          "summary": "补上生产岗位。人员面板和室内来回切换。",
+          "progression_pull": {
+            "score": 3.0,
+            "reason": "生产地与指定职业配套"
+          },
+          "repetition_context": {
+            "loop_family_id": "job",
+            "variation": "partial_break",
+            "reason": "招募并分配农民。接诊与招工交替。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 660.0,
+        "end": 720.0,
+        "emotion": {
+          "narrative_score": 3.0,
+          "supporting_score": 3.6,
+          "intensity": 3.2,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency"
+          ],
+          "event": "日常补给被一批伤员打断",
+          "reason": "院外有人求救，多名病人被担架送进诊所。"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "补充药品并运往集中救治点",
+            "feedback_density": "担架与药品投放能直观看到",
+            "goal_challenge": "同时应对数名伤者",
+            "interruption": "求救演出短暂切走镜头"
+          },
+          "summary": "同时应对数名伤者。求救演出短暂切走镜头。",
+          "progression_pull": {
+            "score": 3.9,
+            "reason": "批量伤员取代逐床接待"
+          },
+          "repetition_context": {
+            "loop_family_id": "medicine",
+            "variation": "partial_break",
+            "reason": "雇人后赶去处理成批急诊。补充药品并运往集中救治点。"
+          },
+          "effective_score": 4.3,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 720.0,
+        "end": 780.0,
+        "emotion": {
+          "narrative_score": 2.0,
+          "supporting_score": 3.6,
+          "intensity": 2.5,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "刚处理完的一批伤员解释了扩院需求",
+          "reason": "伤者获救后，医生提出空间不足。"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "从急诊结算接着升级与开区",
+            "feedback_density": "新区域清理后可放新病房",
+            "goal_challenge": "先补领地建筑条件",
+            "interruption": "诊所和领地之间切换"
+          },
+          "summary": "先补领地建筑条件。诊所和领地之间切换。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "领地建筑等级解锁院内面积"
+          },
+          "repetition_context": {
+            "loop_family_id": "works",
+            "variation": "partial_break",
+            "reason": "提高庇护所等级并扩床。从急诊结算接着升级与开区。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 780.0,
+        "end": 840.0,
+        "emotion": {
+          "narrative_score": 3.0,
+          "supporting_score": 3.4,
+          "intensity": 3.1,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency"
+          ],
+          "event": "诊所从等人上门转为主动外出接人",
+          "reason": "镇长提议用车接回重病者，车队随后遇险。"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "治疗、升级和招人沿用既有动作",
+            "feedback_density": "新病房和护士到位",
+            "goal_challenge": "为更多病患备足床位人手",
+            "interruption": "后段转入车队演出"
+          },
+          "summary": "为更多病患备足床位人手。后段转入车队演出。",
+          "progression_pull": {
+            "score": 3.7,
+            "reason": "扩容后的第二名护士"
+          },
+          "repetition_context": {
+            "loop_family_id": "job",
+            "variation": "reinforcement",
+            "reason": "扩床并补医护岗位。治疗、升级和招人沿用既有动作。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 840.0,
+        "end": 900.0,
+        "emotion": {
+          "narrative_score": 5.0,
+          "supporting_score": 4.4,
+          "intensity": 5.0,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency"
+          ],
+          "event": "本段最强情绪转折是医生无力挽救曾亲手治好的镇长",
+          "reason": "镇长重伤并开始变异，求医生终止痛苦，交出印戒；葬礼确认他为保护小镇牺牲。"
+        },
+        "experience": {
+          "score": 2.0,
+          "basis": {
+            "gameplay_concentration": "主要阅读对白与观看葬礼",
+            "feedback_density": "印戒特写与葬礼交代结果",
+            "goal_challenge": "接受此前治疗能力的边界",
+            "interruption": "连续剧情接管操作"
+          },
+          "summary": "接受此前治疗能力的边界。连续剧情接管操作。",
+          "progression_pull": {
+            "score": 4.5,
+            "reason": "诊所的责任转交给医生"
+          },
+          "repetition_context": {
+            "loop_family_id": "",
+            "variation": "full_break",
+            "reason": "跟随角色对白走完告别。主要阅读对白与观看葬礼。"
+          },
+          "effective_score": 2.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 0
+          }
+        }
+      },
+      {
+        "start": 900.0,
+        "end": 960.0,
+        "emotion": {
+          "narrative_score": 3.0,
+          "supporting_score": 3.6,
+          "intensity": 3.2,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "urgency",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "告别后立即恢复照护职责",
+          "reason": "镇长牺牲后，新的伤员仍等待医生救治。"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "处理急诊，随后查看新任务",
+            "feedback_density": "出现幸存者卡及倒计时",
+            "goal_challenge": "兼顾短期救人与限时建设",
+            "interruption": "招募与任务面板连续出现"
+          },
+          "summary": "兼顾短期救人与限时建设。招募与任务面板连续出现。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "限时目标将清鼠、星数和资源并列"
+          },
+          "repetition_context": {
+            "loop_family_id": "medicine",
+            "variation": "partial_break",
+            "reason": "急救后收编幸存者。处理急诊，随后查看新任务。"
+          },
+          "effective_score": 4.3,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 960.0,
+        "end": 1020.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.8,
+          "intensity": 0.8,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "领地分工扩大，星数给出下一间病房的方向",
+          "reason": "获得粮食并推进星数目标"
+        },
+        "experience": {
+          "score": 3.2,
+          "basis": {
+            "gameplay_concentration": "在岗位分配和病房升级间切换",
+            "feedback_density": "获得粮食并推进星数目标",
+            "goal_challenge": "满足下一次扩床条件",
+            "interruption": "多次领取反馈"
+          },
+          "summary": "满足下一次扩床条件。多次领取反馈。",
+          "progression_pull": {
+            "score": 3.2,
+            "reason": "草药生产接入领地"
+          },
+          "repetition_context": {
+            "loop_family_id": "job",
+            "variation": "partial_break",
+            "reason": "让 Eva 到草药园工作，再收星数。在岗位分配和病房升级间切换。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1020.0,
+        "end": 1080.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.2,
+          "intensity": 0.7,
+          "valence": "neutral",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "建造链碰到庇护所等级前置",
+          "reason": "出现 Elizabeth 招募卡"
+        },
+        "experience": {
+          "score": 2.9,
+          "basis": {
+            "gameplay_concentration": "重复院内经营与招募",
+            "feedback_density": "出现 Elizabeth 招募卡",
+            "goal_challenge": "需要提高主建筑等级",
+            "interruption": "升级前置中断连续动作"
+          },
+          "summary": "需要提高主建筑等级。升级前置中断连续动作。",
+          "progression_pull": {
+            "score": 2.8,
+            "reason": "新农民可补领地岗位"
+          },
+          "repetition_context": {
+            "loop_family_id": "job",
+            "variation": "reinforcement",
+            "reason": "治疗、收星、再招工。重复院内经营与招募。"
+          },
+          "effective_score": 3.2,
+          "adjustments": {
+            "progression_bonus": 0.3,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1080.0,
+        "end": 1140.0,
+        "emotion": {
+          "narrative_score": 2.8,
+          "supporting_score": 3.4,
+          "intensity": 3.0,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency"
+          ],
+          "event": "建筑条件的反复尝试后，鼠群进入视野",
+          "reason": "鼠群开始逼近庇护所。"
+        },
+        "experience": {
+          "score": 2.8,
+          "basis": {
+            "gameplay_concentration": "前段反复查看同一升级条件",
+            "feedback_density": "后段庇护所成长与鼠群镜头提供反馈",
+            "goal_challenge": "理清派驻与升级前置",
+            "interruption": "仅计算游戏内前置停滞"
+          },
+          "summary": "理清派驻与升级前置。仅计算游戏内前置停滞。",
+          "progression_pull": {
+            "score": 3.5,
+            "reason": "城内发展转向鼠潮预警"
+          },
+          "repetition_context": {
+            "loop_family_id": "works",
+            "variation": "partial_break",
+            "reason": "调整岗位再回主建筑升级。前段反复查看同一升级条件。"
+          },
+          "effective_score": 3.2,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1140.0,
+        "end": 1200.0,
+        "emotion": {
+          "narrative_score": 3.4,
+          "supporting_score": 3.9,
+          "intensity": 3.6,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency"
+          ],
+          "event": "城建被赋予守住庇护所的期限",
+          "reason": "Marlena 预警，医生要求扩大安全区，William 留下抵挡。"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "沿防守目标连续建设",
+            "feedback_density": "设施与人员派驻有即时反馈",
+            "goal_challenge": "在危机前达到建设条件",
+            "interruption": "对话引导多次出现"
+          },
+          "summary": "在危机前达到建设条件。对话引导多次出现。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "鼠潮危机倒计时进入建设界面"
+          },
+          "repetition_context": {
+            "loop_family_id": "works",
+            "variation": "partial_break",
+            "reason": "跟随蓝图建设并快速派驻。沿防守目标连续建设。"
+          },
+          "effective_score": 4.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1200.0,
+        "end": 1260.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "neutral",
+          "drivers": [
+            "urgency",
+            "progression_reward"
+          ],
+          "event": "备战中间回到已经熟悉的经营步骤",
+          "reason": "病房升级出现结算"
+        },
+        "experience": {
+          "score": 3.0,
+          "basis": {
+            "gameplay_concentration": "木材设施、病房、星数循环",
+            "feedback_density": "病房升级出现结算",
+            "goal_challenge": "继续向庇护所等级推进",
+            "interruption": "同类升级多次发生"
+          },
+          "summary": "继续向庇护所等级推进。同类升级多次发生。",
+          "progression_pull": {
+            "score": 3.3,
+            "reason": "防守前置与院内星数并行"
+          },
+          "repetition_context": {
+            "loop_family_id": "works",
+            "variation": "reinforcement",
+            "reason": "完成资源建筑目标并返回病房。木材设施、病房、星数循环。"
+          },
+          "effective_score": 3.4,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1260.0,
+        "end": 1320.0,
+        "emotion": {
+          "narrative_score": 4.3,
+          "supporting_score": 4.8,
+          "intensity": 4.4,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "combat",
+            "urgency"
+          ],
+          "event": "建设倒计时兑现为首领战，战斗中已出现染病伏笔",
+          "reason": "黑衣人称巨鼠为自己的造物；战中 Celia 咳嗽，Marlena 加入。"
+        },
+        "experience": {
+          "score": 4.7,
+          "basis": {
+            "gameplay_concentration": "建设收束后集中在首领战与技能",
+            "feedback_density": "加速完成、敌人现身、援军加入",
+            "goal_challenge": "在新敌人面前维持战线",
+            "interruption": "首领战前有登场演出"
+          },
+          "summary": "在新敌人面前维持战线。首领战前有登场演出。",
+          "progression_pull": {
+            "score": 4.8,
+            "reason": "巨鼠首领战中加入第三名援手"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "full_break",
+            "reason": "加速庇护所并用英雄迎敌。建设收束后集中在首领战与技能。"
+          },
+          "effective_score": 5.0,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1320.0,
+        "end": 1380.0,
+        "emotion": {
+          "narrative_score": 4.9,
+          "supporting_score": 4.8,
+          "intensity": 4.9,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency",
+            "relief"
+          ],
+          "event": "守城胜利几乎立即转为队友可能变异的个人危机",
+          "reason": "巨鼠退走后，医生说明药物只能减缓变异；隔离中的 Celia 请求救她。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "结算后转向患者与解药目标",
+            "feedback_density": "防守成功、红色倒计时、0/5 连续出现",
+            "goal_challenge": "将追击目标换成获取解药",
+            "interruption": "对白和隔离特写接管一段时间"
+          },
+          "summary": "将追击目标换成获取解药。对白和隔离特写接管一段时间。",
+          "progression_pull": {
+            "score": 4.9,
+            "reason": "近 24 小时的五次治疗目标"
+          },
+          "repetition_context": {
+            "loop_family_id": "medicine",
+            "variation": "full_break",
+            "reason": "查看治疗次数，再前往森林。结算后转向患者与解药目标。"
+          },
+          "effective_score": 4.7,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1380.0,
+        "end": 1440.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.6,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "urgency",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "限时救人目标持续，短期行动转为逐关清剿",
+          "reason": "救治倒计时留在探索界面。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "沿地块清敌与领取奖励",
+            "feedback_density": "战斗结算与奖励页反馈",
+            "goal_challenge": "推进解药所需的探索节点",
+            "interruption": "Marlena 获取弹窗打断推进"
+          },
+          "summary": "推进解药所需的探索节点。Marlena 获取弹窗打断推进。",
+          "progression_pull": {
+            "score": 3.7,
+            "reason": "角色获取与治疗之路奖励入口同时出现"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "逐块开地，接受英雄支援。沿地块清敌与领取奖励。"
+          },
+          "effective_score": 3.8,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1440.0,
+        "end": 1500.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.2,
+          "intensity": 1.0,
+          "valence": "positive",
+          "drivers": [
+            "urgency",
+            "progression_reward"
+          ],
+          "event": "为继续找解药补充战斗人员",
+          "reason": "获得酒馆奖励与可用英雄"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "从建筑引导直接转到英雄招募",
+            "feedback_density": "获得酒馆奖励与可用英雄",
+            "goal_challenge": "建立下一次探索所需阵容",
+            "interruption": "招募结算占用数步"
+          },
+          "summary": "建立下一次探索所需阵容。招募结算占用数步。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "免费招募入口和新英雄"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "建酒馆并进入招募界面。从建筑引导直接转到英雄招募。"
+          },
+          "effective_score": 4.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1500.0,
+        "end": 1560.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.3,
+          "intensity": 1.0,
+          "valence": "neutral",
+          "drivers": [
+            "urgency",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "连续战斗把队伍送到解药关前",
+          "reason": "胜利和英雄升级交替"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "战斗、结算、养成后再出战",
+            "feedback_density": "胜利和英雄升级交替",
+            "goal_challenge": "补战力应对下一关",
+            "interruption": "切换英雄详情"
+          },
+          "summary": "补战力应对下一关。切换英雄详情。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "新成员等级提升"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "升级英雄后重复部署。战斗、结算、养成后再出战。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1560.0,
+        "end": 1620.0,
+        "emotion": {
+          "narrative_score": 4.1,
+          "supporting_score": 4.5,
+          "intensity": 4.2,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "追入森林约四分钟后，第一次把战利品变成患者好转",
+          "reason": "William 确认病情稳定，随后遇到新的幸存者。"
+        },
+        "experience": {
+          "score": 4.5,
+          "basis": {
+            "gameplay_concentration": "打赢、拿药、治疗与病情反馈紧密相连",
+            "feedback_density": "0/5 变为 1/5，并有稳定病情对白",
+            "goal_challenge": "治疗有明确进展，尚需后续剂量",
+            "interruption": "短对白给出结果"
+          },
+          "summary": "治疗有明确进展，尚需后续剂量。短对白给出结果。",
+          "progression_pull": {
+            "score": 4.7,
+            "reason": "首次看到五次治疗进度实际增加"
+          },
+          "repetition_context": {
+            "loop_family_id": "medicine",
+            "variation": "partial_break",
+            "reason": "胜利得药，返回隔离页使用。打赢、拿药、治疗与病情反馈紧密相连。"
+          },
+          "effective_score": 5.0,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1620.0,
+        "end": 1680.0,
+        "emotion": {
+          "narrative_score": 2.5,
+          "supporting_score": 3.6,
+          "intensity": 2.8,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "救治再次获得人手，这次还开启探索营地",
+          "reason": "受感染的幸存者被送回诊所。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "从担架救治连到营地和英雄详情",
+            "feedback_density": "获救者卡、营地与等级连续变化",
+            "goal_challenge": "让新援进入战斗队伍",
+            "interruption": "多个功能页相继开启"
+          },
+          "summary": "让新援进入战斗队伍。多个功能页相继开启。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "探索营地可累计放置收益，Ash 成为可培养英雄"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "院内急救、快速派驻并培养 Ash。从担架救治连到营地和英雄详情。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1680.0,
+        "end": 1740.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "neutral",
+          "drivers": [
+            "urgency",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "队伍扩大后重复验证输出能力",
+          "reason": "救治倒计时仍在界面。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "以连续战斗为主",
+            "feedback_density": "胜利后推进迷雾地块",
+            "goal_challenge": "继续解锁探索节点",
+            "interruption": "重复结算和短加载"
+          },
+          "summary": "继续解锁探索节点。重复结算和短加载。",
+          "progression_pull": {
+            "score": 3.4,
+            "reason": "继续解锁探索节点"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "三人编队清敌、开地。以连续战斗为主。"
+          },
+          "effective_score": 3.8,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1740.0,
+        "end": 1800.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.4,
+          "intensity": 1.0,
+          "valence": "positive",
+          "drivers": [
+            "urgency",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "伤害统计让培养结果可比较",
+          "reason": "胜利后列出三名英雄的伤害"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "集中观察三人作战",
+            "feedback_density": "胜利后列出三名英雄的伤害",
+            "goal_challenge": "击败当前敌人继续开地",
+            "interruption": "随后停留在探索图"
+          },
+          "summary": "击败当前敌人继续开地。随后停留在探索图。",
+          "progression_pull": {
+            "score": 3.5,
+            "reason": "胜利面板可比较输出"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "结算后核对三人伤害。集中观察三人作战。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1800.0,
+        "end": 2100.0,
+        "emotion": {
+          "narrative_score": 2.2,
+          "supporting_score": 3.8,
+          "intensity": 2.7,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "urgency",
+            "progression_reward"
+          ],
+          "event": "重复推关之间出现第二次治疗与多项成长入口",
+          "reason": "再次为 Celia 用药，治疗页仍显示倒计时。"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "开头一段地图停留，后段操作密集",
+            "feedback_density": "治疗奖励、新英雄和制作计时连续出现",
+            "goal_challenge": "在养成与推关间分配注意力",
+            "interruption": "界面与功能教学较多"
+          },
+          "summary": "在养成与推关间分配注意力。界面与功能教学较多。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "Bella、装备制作、四人阵容与倍速"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "领地块奖励、治疗、招募并制作装备。开头一段地图停留，后段操作密集。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2100.0,
+        "end": 2400.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "mixed",
+          "drivers": [
+            "urgency",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "连续胜利后出现明确的实力门槛",
+          "reason": "小镇升级、胜利与败北的回报有差别"
+        },
+        "experience": {
+          "score": 3.3,
+          "basis": {
+            "gameplay_concentration": "多场战斗之后停在败北反馈页",
+            "feedback_density": "小镇升级、胜利与败北的回报有差别",
+            "goal_challenge": "强敌要求回城补强",
+            "interruption": "败北面板停留时间较长"
+          },
+          "summary": "强敌要求回城补强。败北面板停留时间较长。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "败北面板给出回城、招募和升级入口"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "推关直到败北，查看变强途径。多场战斗之后停在败北反馈页。"
+          },
+          "effective_score": 3.8,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2400.0,
+        "end": 2700.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.8,
+          "intensity": 0.8,
+          "valence": "positive",
+          "drivers": [
+            "urgency",
+            "progression_reward"
+          ],
+          "event": "养成目标明确，但短期内多次切换系统",
+          "reason": "城建、病床与英雄数值逐步提升"
+        },
+        "experience": {
+          "score": 3.0,
+          "basis": {
+            "gameplay_concentration": "主要在已有成长系统中分配资源",
+            "feedback_density": "城建、病床与英雄数值逐步提升",
+            "goal_challenge": "准备再次挑战探索关卡",
+            "interruption": "多处菜单往返"
+          },
+          "summary": "准备再次挑战探索关卡。多处菜单往返。",
+          "progression_pull": {
+            "score": 3.2,
+            "reason": "英雄晋升与技能升级并行"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "reinforcement",
+            "reason": "轮流处理城墙、床位和英雄等级。主要在已有成长系统中分配资源。"
+          },
+          "effective_score": 3.4,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2700.0,
+        "end": 3000.0,
+        "emotion": {
+          "narrative_score": 2.7,
+          "supporting_score": 4.3,
+          "intensity": 3.2,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "urgency",
+            "progression_reward"
+          ],
+          "event": "森林推关之后首次看见行军目标所在的世界地图",
+          "reason": "Celia 提示使用猎鹰关注领地外的求救。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "前段继续推关，后段集中接任务和派遣",
+            "feedback_density": "世界地图、任务目标与行军面板连续出现",
+            "goal_challenge": "理解任务定位与部队派遣",
+            "interruption": "中间经过邮件、背包和任务地图"
+          },
+          "summary": "理解任务定位与部队派遣。中间经过邮件、背包和任务地图。",
+          "progression_pull": {
+            "score": 4.8,
+            "reason": "共享地图、命名城镇与行军消耗"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "full_break",
+            "reason": "在任务节点选择救援，切到世界地图派队。前段继续推关，后段集中接任务和派遣。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 3000.0,
+        "end": 3046.125828,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.7,
+          "intensity": 0.8,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "首个世界任务留下可在日常列表核对的进度",
+          "reason": "日常记录已完成的猎鹰任务"
+        },
+        "experience": {
+          "score": 3.1,
+          "basis": {
+            "gameplay_concentration": "收尾主要是领奖与查看面板",
+            "feedback_density": "日常记录已完成的猎鹰任务",
+            "goal_challenge": "确认新任务的奖励落点",
+            "interruption": "出现 Arthur 活动界面，片尾录制结束"
+          },
+          "summary": "确认新任务的奖励落点。出现 Arthur 活动界面，片尾录制结束。",
+          "progression_pull": {
+            "score": 3.2,
+            "reason": "猎鹰任务纳入日常进度"
+          },
+          "repetition_context": {
+            "loop_family_id": "works",
+            "variation": "partial_break",
+            "reason": "收取物资并检查任务记录。收尾主要是领奖与查看面板。"
+          },
+          "effective_score": 3.5,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      }
+    ],
+    "experience_model": {
+      "version": "progression-repetition-v1",
+      "parameters": {
+        "progression_weight": 0.6,
+        "penalty_step": 0.2,
+        "penalty_cap": 1.2,
+        "partial_recovery": 2
+      }
+    }
+  },
+  "global_loops": {
+    "scope": {
+      "start": 0,
+      "end": 2937.0,
+      "end_label": "首次进入 SLG 世界地图",
+      "outside_exit_label": "世界救援与日常任务"
+    },
+    "macro_loops": [
+      {
+        "id": "settlement",
+        "title": "诊所与领地经营",
+        "summary": "收治病患引出床位、工人和领地建设。",
+        "accent": "settlement"
+      },
+      {
+        "id": "expedition",
+        "title": "清剿与探索",
+        "summary": "领地清剿升级为森林推关，最终开放世界行军。",
+        "accent": "expedition"
+      },
+      {
+        "id": "hero_growth",
+        "title": "英雄成长",
+        "summary": "被救者成为英雄，培养与编队反过来支持探索。",
+        "accent": "hero_growth"
+      }
+    ],
+    "loop_families": [
+      {
+        "id": "care",
+        "title": "接诊与治疗",
+        "summary": "接病人、到床旁治疗，回收铜币与星数。",
+        "accent": "building_production"
+      },
+      {
+        "id": "works",
+        "title": "建设与扩容",
+        "summary": "补齐前置、提升建筑，开放床位、土地或防守能力。",
+        "accent": "building_growth"
+      },
+      {
+        "id": "job",
+        "title": "招工与派驻",
+        "summary": "招募有职业的幸存者并分配岗位。",
+        "accent": "law_system"
+      },
+      {
+        "id": "battle",
+        "title": "探索与战斗",
+        "summary": "编队、清敌、结算并前往下一块领地或关卡。",
+        "accent": "expedition_progression"
+      },
+      {
+        "id": "hero",
+        "title": "英雄培养",
+        "summary": "招募与提升英雄，再投入编队。",
+        "accent": "hero_growth"
+      },
+      {
+        "id": "medicine",
+        "title": "急救与用药",
+        "summary": "按具名患者病情取药，回到患者身边完成救治。",
+        "accent": "heating_boost"
+      }
+    ],
+    "nodes": [
+      {
+        "type": "transition",
+        "id": "la1",
+        "title": "点燃火盆进入庇护所",
+        "summary": "首次操作直接回应 Celia 与医生的求生目标。",
+        "slice_indices": [
+          0
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-000-ev1-000048500.jpg",
+          "screenshots/last-asylum/frames/slice-000-ev2-000049500.jpg",
+          "screenshots/last-asylum/frames/slice-000-ev3-000052500.jpg"
+        ]
+      },
+      {
+        "type": "micro_loop",
+        "id": "la2",
+        "title": "开诊接第一批病人",
+        "summary": "病情缓解，收取铜币，第二和第三间病房投入使用",
+        "slice_indices": [
+          1,
+          2
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-001-ev1-000072000.jpg",
+          "screenshots/last-asylum/frames/slice-001-ev2-000088000.jpg",
+          "screenshots/last-asylum/frames/slice-001-ev3-000113000.jpg",
+          "screenshots/last-asylum/frames/slice-002-ev1-000122000.jpg",
+          "screenshots/last-asylum/frames/slice-002-ev2-000136000.jpg",
+          "screenshots/last-asylum/frames/slice-002-ev3-000152000.jpg"
+        ],
+        "motivation": "镇长和排队病人急需照护",
+        "behaviors": [
+          "清理房间、接人、走到床边治疗"
+        ],
+        "reward": "病情缓解，收取铜币，第二和第三间病房投入使用",
+        "next_motivation": "有床位后需要有人代为照护",
+        "loop_family_id": "care",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la3",
+        "title": "雇护士接手床边工作",
+        "summary": "护士进入病房，医生开始筹备药房",
+        "slice_indices": [
+          2,
+          3
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-002-ev1-000122000.jpg",
+          "screenshots/last-asylum/frames/slice-002-ev2-000136000.jpg",
+          "screenshots/last-asylum/frames/slice-002-ev3-000152000.jpg",
+          "screenshots/last-asylum/frames/slice-003-ev1-000202000.jpg",
+          "screenshots/last-asylum/frames/slice-003-ev2-000218000.jpg",
+          "screenshots/last-asylum/frames/slice-003-ev3-000222000.jpg"
+        ],
+        "motivation": "手动接诊与治疗占用同一名医生",
+        "behaviors": [
+          "往返柜台与床边，积攒费用后招护士"
+        ],
+        "reward": "护士进入病房，医生开始筹备药房",
+        "next_motivation": "让药物跟上治疗速度",
+        "loop_family_id": "job",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la4",
+        "title": "开药房并补货",
+        "summary": "供药设施投入使用",
+        "slice_indices": [
+          4,
+          5
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-004-ev1-000246000.jpg",
+          "screenshots/last-asylum/frames/slice-004-ev2-000277000.jpg",
+          "screenshots/last-asylum/frames/slice-004-ev3-000289000.jpg",
+          "screenshots/last-asylum/frames/slice-005-ev1-000325000.jpg",
+          "screenshots/last-asylum/frames/slice-005-ev2-000344000.jpg",
+          "screenshots/last-asylum/frames/slice-005-ev3-000357000.jpg"
+        ],
+        "motivation": "护士已经在岗，诊所需要药品供应",
+        "behaviors": [
+          "建设药房，医生搬运药品补给"
+        ],
+        "reward": "供药设施投入使用",
+        "next_motivation": "鼠袭后需从领地找木材修复",
+        "loop_family_id": "works",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la5",
+        "title": "清出伐木场",
+        "summary": "伐木场地块可用于生产",
+        "slice_indices": [
+          6
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-006-ev1-000386000.jpg",
+          "screenshots/last-asylum/frames/slice-006-ev2-000388000.jpg",
+          "screenshots/last-asylum/frames/slice-006-ev3-000411000.jpg"
+        ],
+        "motivation": "修复病房所需木材还没有来源",
+        "behaviors": [
+          "招到 Wood，切入领地，用 Celia 击退鼠群"
+        ],
+        "reward": "伐木场地块可用于生产",
+        "next_motivation": "派工人采木带回诊所",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la6",
+        "title": "采木修回病房",
+        "summary": "病房恢复，星数里程碑提高医生移速",
+        "slice_indices": [
+          7
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-007-ev1-000429000.jpg",
+          "screenshots/last-asylum/frames/slice-007-ev2-000443000.jpg",
+          "screenshots/last-asylum/frames/slice-007-ev3-000454000.jpg"
+        ],
+        "motivation": "先前遭毁的病房无法继续收治",
+        "behaviors": [
+          "派 Wood 伐木，带回木材并修复"
+        ],
+        "reward": "病房恢复，星数里程碑提高医生移速",
+        "next_motivation": "扩大接待能力",
+        "loop_family_id": "works",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la7",
+        "title": "让接待员接手前台",
+        "summary": "前台有人负责，主角转去救倒下的 William",
+        "slice_indices": [
+          8
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-008-ev1-000501000.jpg",
+          "screenshots/last-asylum/frames/slice-008-ev2-000513000.jpg",
+          "screenshots/last-asylum/frames/slice-008-ev3-000529000.jpg"
+        ],
+        "motivation": "手动接待与紧急病患抢占医生时间",
+        "behaviors": [
+          "招募接待员"
+        ],
+        "reward": "前台有人负责，主角转去救倒下的 William",
+        "next_motivation": "找出常规药物失效时的救治办法",
+        "loop_family_id": "job",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la8",
+        "title": "救回 William",
+        "summary": "William 醒来并成为可上阵英雄",
+        "slice_indices": [
+          8,
+          9
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-008-ev1-000501000.jpg",
+          "screenshots/last-asylum/frames/slice-008-ev2-000513000.jpg",
+          "screenshots/last-asylum/frames/slice-008-ev3-000529000.jpg",
+          "screenshots/last-asylum/frames/slice-009-ev1-000547000.jpg",
+          "screenshots/last-asylum/frames/slice-009-ev2-000570000.jpg",
+          "screenshots/last-asylum/frames/slice-009-ev3-000588000.jpg"
+        ],
+        "motivation": "William 倒地，常规药物无效",
+        "behaviors": [
+          "到物资间备药并运回病人身边"
+        ],
+        "reward": "William 醒来并成为可上阵英雄",
+        "next_motivation": "培养他以参加下一场战斗",
+        "loop_family_id": "medicine",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la9",
+        "title": "首次培养 William",
+        "summary": "William 完成首轮培养，可与 Celia 编队",
+        "slice_indices": [
+          9
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-009-ev1-000547000.jpg",
+          "screenshots/last-asylum/frames/slice-009-ev2-000570000.jpg",
+          "screenshots/last-asylum/frames/slice-009-ev3-000588000.jpg"
+        ],
+        "motivation": "新获救的 William 可以补充队伍",
+        "behaviors": [
+          "进入英雄界面提升等级与技能"
+        ],
+        "reward": "William 完成首轮培养，可与 Celia 编队",
+        "next_motivation": "测试两名英雄能否清出农场",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la10",
+        "title": "双人清出农场",
+        "summary": "战斗胜利，农场恢复建设",
+        "slice_indices": [
+          9
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-009-ev1-000547000.jpg",
+          "screenshots/last-asylum/frames/slice-009-ev2-000570000.jpg",
+          "screenshots/last-asylum/frames/slice-009-ev3-000588000.jpg"
+        ],
+        "motivation": "农场地块被敌人占据",
+        "behaviors": [
+          "部署 Celia 和 William 清敌"
+        ],
+        "reward": "战斗胜利，农场恢复建设",
+        "next_motivation": "为新设施派驻农民",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la11",
+        "title": "补农场与药房岗位",
+        "summary": "农场获得劳动力，院内转向下一项升级",
+        "slice_indices": [
+          10,
+          11
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-010-ev1-000610000.jpg",
+          "screenshots/last-asylum/frames/slice-010-ev2-000630000.jpg",
+          "screenshots/last-asylum/frames/slice-010-ev3-000640000.jpg",
+          "screenshots/last-asylum/frames/slice-011-ev1-000665000.jpg",
+          "screenshots/last-asylum/frames/slice-011-ev2-000690000.jpg",
+          "screenshots/last-asylum/frames/slice-011-ev3-000712000.jpg"
+        ],
+        "motivation": "新地块需要农民，诊所又缺运药人手",
+        "behaviors": [
+          "从公告板招人，派农民驻场并处理搬运岗位"
+        ],
+        "reward": "农场获得劳动力，院内转向下一项升级",
+        "next_motivation": "处理城外接回的伤员",
+        "loop_family_id": "job",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la12",
+        "title": "担架集中急救",
+        "summary": "急诊完成，诊所空间不足浮现",
+        "slice_indices": [
+          11,
+          12
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-011-ev1-000665000.jpg",
+          "screenshots/last-asylum/frames/slice-011-ev2-000690000.jpg",
+          "screenshots/last-asylum/frames/slice-011-ev3-000712000.jpg",
+          "screenshots/last-asylum/frames/slice-012-ev1-000720000.jpg",
+          "screenshots/last-asylum/frames/slice-012-ev2-000765000.jpg",
+          "screenshots/last-asylum/frames/slice-012-ev3-000775000.jpg"
+        ],
+        "motivation": "镇外出现求救，多名伤员同时入院",
+        "behaviors": [
+          "为担架上的病人准备并递送药品"
+        ],
+        "reward": "急诊完成，诊所空间不足浮现",
+        "next_motivation": "扩大庇护所与病区",
+        "loop_family_id": "medicine",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la13",
+        "title": "开出第二病区",
+        "summary": "出现新的床位与医护人员",
+        "slice_indices": [
+          12,
+          13
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-012-ev1-000720000.jpg",
+          "screenshots/last-asylum/frames/slice-012-ev2-000765000.jpg",
+          "screenshots/last-asylum/frames/slice-012-ev3-000775000.jpg",
+          "screenshots/last-asylum/frames/slice-013-ev1-000805000.jpg",
+          "screenshots/last-asylum/frames/slice-013-ev2-000825000.jpg",
+          "screenshots/last-asylum/frames/slice-013-ev3-000830000.jpg"
+        ],
+        "motivation": "现有空间装不下更多病人",
+        "behaviors": [
+          "提升庇护所，开区并增设病房、护士"
+        ],
+        "reward": "出现新的床位与医护人员",
+        "next_motivation": "镇长提出派车接更多病人",
+        "loop_family_id": "works",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la14",
+        "title": "让草药师参与生产",
+        "summary": "草药师开始工作，继续补足病房星数",
+        "slice_indices": [
+          15,
+          16
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-015-ev1-000914000.jpg",
+          "screenshots/last-asylum/frames/slice-015-ev2-000917000.jpg",
+          "screenshots/last-asylum/frames/slice-015-ev3-000924000.jpg",
+          "screenshots/last-asylum/frames/slice-016-ev1-000970000.jpg",
+          "screenshots/last-asylum/frames/slice-016-ev2-000980000.jpg",
+          "screenshots/last-asylum/frames/slice-016-ev3-001005000.jpg"
+        ],
+        "motivation": "剩余伤员得到救治，备战需要更多生产者",
+        "behaviors": [
+          "招募 Eva，前往草药园派驻"
+        ],
+        "reward": "草药师开始工作，继续补足病房星数",
+        "next_motivation": "满足限时目标并增强庇护所",
+        "loop_family_id": "job",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la15",
+        "title": "升四级备战",
+        "summary": "四级庇护所达成，守城首领战触发",
+        "slice_indices": [
+          18,
+          19,
+          20,
+          21
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-018-ev1-001086000.jpg",
+          "screenshots/last-asylum/frames/slice-018-ev2-001110000.jpg",
+          "screenshots/last-asylum/frames/slice-018-ev3-001125000.jpg",
+          "screenshots/last-asylum/frames/slice-019-ev1-001142000.jpg",
+          "screenshots/last-asylum/frames/slice-019-ev2-001160000.jpg",
+          "screenshots/last-asylum/frames/slice-019-ev3-001170000.jpg",
+          "screenshots/last-asylum/frames/slice-020-ev1-001210000.jpg",
+          "screenshots/last-asylum/frames/slice-020-ev2-001240000.jpg",
+          "screenshots/last-asylum/frames/slice-020-ev3-001250000.jpg",
+          "screenshots/last-asylum/frames/slice-021-ev1-001270000.jpg",
+          "screenshots/last-asylum/frames/slice-021-ev2-001288000.jpg",
+          "screenshots/last-asylum/frames/slice-021-ev3-001318000.jpg"
+        ],
+        "motivation": "Marlena 预警鼠群逼近，需要扩大安全区",
+        "behaviors": [
+          "派工、提升木材设施和庇护所，使用加速"
+        ],
+        "reward": "四级庇护所达成，守城首领战触发",
+        "next_motivation": "迎战逼近的巨鼠",
+        "loop_family_id": "works",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la16",
+        "title": "击退巨鼠",
+        "summary": "防守成功，巨鼠撤退，Celia 出现变异风险",
+        "slice_indices": [
+          21,
+          22
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-021-ev1-001270000.jpg",
+          "screenshots/last-asylum/frames/slice-021-ev2-001288000.jpg",
+          "screenshots/last-asylum/frames/slice-021-ev3-001318000.jpg",
+          "screenshots/last-asylum/frames/slice-022-ev1-001325000.jpg",
+          "screenshots/last-asylum/frames/slice-022-ev2-001364000.jpg",
+          "screenshots/last-asylum/frames/slice-022-ev3-001376000.jpg"
+        ],
+        "motivation": "巨鼠已逼近庇护所",
+        "behaviors": [
+          "部署英雄，战中接受 Marlena 支援"
+        ],
+        "reward": "防守成功，巨鼠撤退，Celia 出现变异风险",
+        "next_motivation": "追进森林寻找解药",
+        "loop_family_id": "battle",
+        "confidence": 0.87
+      },
+      {
+        "type": "micro_loop",
+        "id": "la17",
+        "title": "用酒馆补探索队",
+        "summary": "新英雄进入队伍并继续推关",
+        "slice_indices": [
+          24,
+          25
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-024-ev1-001460000.jpg",
+          "screenshots/last-asylum/frames/slice-024-ev2-001470000.jpg",
+          "screenshots/last-asylum/frames/slice-024-ev3-001480000.jpg",
+          "screenshots/last-asylum/frames/slice-025-ev1-001530000.jpg",
+          "screenshots/last-asylum/frames/slice-025-ev2-001550000.jpg",
+          "screenshots/last-asylum/frames/slice-025-ev3-001558000.jpg"
+        ],
+        "motivation": "森林探索需要可持续的战斗能力",
+        "behaviors": [
+          "建酒馆，进入招募并提升 Durant"
+        ],
+        "reward": "新英雄进入队伍并继续推关",
+        "next_motivation": "挑战掉落解药的敌人",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la18",
+        "title": "拿到首瓶解药",
+        "summary": "胜利后取得首瓶解药",
+        "slice_indices": [
+          25,
+          26
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-025-ev1-001530000.jpg",
+          "screenshots/last-asylum/frames/slice-025-ev2-001550000.jpg",
+          "screenshots/last-asylum/frames/slice-025-ev3-001558000.jpg",
+          "screenshots/last-asylum/frames/slice-026-ev1-001588000.jpg",
+          "screenshots/last-asylum/frames/slice-026-ev2-001593000.jpg",
+          "screenshots/last-asylum/frames/slice-026-ev3-001596000.jpg"
+        ],
+        "motivation": "Celia 的治疗栏为 0/5，时间持续减少",
+        "behaviors": [
+          "带队通过森林关卡并战胜守敌"
+        ],
+        "reward": "胜利后取得首瓶解药",
+        "next_motivation": "返回隔离点马上用药",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la19",
+        "title": "让 Celia 的病情稳定",
+        "summary": "进度达到 1/5，William 确认病情稳定",
+        "slice_indices": [
+          26
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-026-ev1-001588000.jpg",
+          "screenshots/last-asylum/frames/slice-026-ev2-001593000.jpg",
+          "screenshots/last-asylum/frames/slice-026-ev3-001596000.jpg"
+        ],
+        "motivation": "已取得解药，Celia 仍在隔离",
+        "behaviors": [
+          "进入治疗页并使用药瓶"
+        ],
+        "reward": "进度达到 1/5，William 确认病情稳定",
+        "next_motivation": "继续探索收集剩余剂量",
+        "loop_family_id": "medicine",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la20",
+        "title": "救助并培养 Ash",
+        "summary": "SSR Ash 进入三人探索队",
+        "slice_indices": [
+          27,
+          28
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-027-ev1-001621000.jpg",
+          "screenshots/last-asylum/frames/slice-027-ev2-001640000.jpg",
+          "screenshots/last-asylum/frames/slice-027-ev3-001670000.jpg",
+          "screenshots/last-asylum/frames/slice-028-ev1-001690000.jpg",
+          "screenshots/last-asylum/frames/slice-028-ev2-001715000.jpg",
+          "screenshots/last-asylum/frames/slice-028-ev3-001730000.jpg"
+        ],
+        "motivation": "新到幸存者有感染者，探索队也需要新成员",
+        "behaviors": [
+          "完成 Ash 的急诊治疗，提升等级后编队"
+        ],
+        "reward": "SSR Ash 进入三人探索队",
+        "next_motivation": "在更强敌人面前验证三人输出",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la21",
+        "title": "验证三人队输出",
+        "summary": "能比较 Durant、William、Ash 的伤害，再开下一块地",
+        "slice_indices": [
+          28,
+          29
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-028-ev1-001690000.jpg",
+          "screenshots/last-asylum/frames/slice-028-ev2-001715000.jpg",
+          "screenshots/last-asylum/frames/slice-028-ev3-001730000.jpg",
+          "screenshots/last-asylum/frames/slice-029-ev1-001750000.jpg",
+          "screenshots/last-asylum/frames/slice-029-ev2-001770000.jpg",
+          "screenshots/last-asylum/frames/slice-029-ev3-001790000.jpg"
+        ],
+        "motivation": "新阵容能够推进更深的森林节点",
+        "behaviors": [
+          "连续开地、攻击，在胜利页查看伤害"
+        ],
+        "reward": "能比较 Durant、William、Ash 的伤害，再开下一块地",
+        "next_motivation": "推进探索并取得下一次治疗机会",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la22",
+        "title": "再次给 Celia 用药",
+        "summary": "治疗后弹出一批补给奖励",
+        "slice_indices": [
+          30
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-030-ev1-001869000.jpg",
+          "screenshots/last-asylum/frames/slice-030-ev2-001930000.jpg",
+          "screenshots/last-asylum/frames/slice-030-ev3-001950000.jpg"
+        ],
+        "motivation": "治疗页仍需更多剂量",
+        "behaviors": [
+          "获取地块奖励，回到治疗页使用已有药瓶"
+        ],
+        "reward": "治疗后弹出一批补给奖励",
+        "next_motivation": "继续探索并补强队伍",
+        "loop_family_id": "medicine",
+        "confidence": 0.87
+      },
+      {
+        "type": "micro_loop",
+        "id": "la23",
+        "title": "探索遇阻",
+        "summary": "败北面板列出数条变强路径，也可返回领地",
+        "slice_indices": [
+          31
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-031-ev1-002110000.jpg",
+          "screenshots/last-asylum/frames/slice-031-ev2-002313000.jpg",
+          "screenshots/last-asylum/frames/slice-031-ev3-002365000.jpg"
+        ],
+        "motivation": "小镇升级后继续向高关推进",
+        "behaviors": [
+          "连续挑战，先取胜，后一次挑战中全队败北"
+        ],
+        "reward": "败北面板列出数条变强路径，也可返回领地",
+        "next_motivation": "选择回城提升英雄与设施",
+        "loop_family_id": "battle",
+        "confidence": 0.87
+      },
+      {
+        "type": "micro_loop",
+        "id": "la24",
+        "title": "回城补强",
+        "summary": "英雄战力和技能获得提升",
+        "slice_indices": [
+          32
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-032-ev1-002440000.jpg",
+          "screenshots/last-asylum/frames/slice-032-ev2-002500000.jpg",
+          "screenshots/last-asylum/frames/slice-032-ev3-002690000.jpg"
+        ],
+        "motivation": "败北提示队伍还需成长",
+        "behaviors": [
+          "返回领地处理升级并强化 Bella、Ash"
+        ],
+        "reward": "英雄战力和技能获得提升",
+        "next_motivation": "回到探索队再度挑战",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "end",
+        "id": "la25",
+        "title": "首次进入 SLG 世界地图",
+        "summary": "猎鹰塔救援将本地单人探索接到共享地图与行军。",
+        "slice_indices": [
+          33
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-033-ev1-002936500.jpg",
+          "screenshots/last-asylum/frames/slice-033-ev2-002937000.jpg",
+          "screenshots/last-asylum/frames/slice-033-ev3-002939500.jpg"
+        ]
+      },
+      {
+        "type": "outside_exit",
+        "id": "la26",
+        "title": "世界救援与日常任务",
+        "summary": "发起士兵救援，处理物资任务，日常面板记录猎鹰任务进度。",
+        "slice_indices": [
+          34
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/last-asylum/frames/slice-034-ev1-003000000.jpg",
+          "screenshots/last-asylum/frames/slice-034-ev2-003030000.jpg",
+          "screenshots/last-asylum/frames/slice-034-ev3-003043000.jpg"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "la1",
+        "to": "la2",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la2",
+        "to": "la3",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la3",
+        "to": "la4",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la4",
+        "to": "la5",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la5",
+        "to": "la6",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la6",
+        "to": "la7",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la7",
+        "to": "la8",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la8",
+        "to": "la9",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la9",
+        "to": "la10",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la10",
+        "to": "la11",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la11",
+        "to": "la12",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la12",
+        "to": "la13",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la13",
+        "to": "la14",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la14",
+        "to": "la15",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la15",
+        "to": "la16",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la16",
+        "to": "la17",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la17",
+        "to": "la18",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la18",
+        "to": "la19",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la19",
+        "to": "la20",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la20",
+        "to": "la21",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la21",
+        "to": "la22",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la22",
+        "to": "la23",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la23",
+        "to": "la24",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la24",
+        "to": "la25",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la25",
+        "to": "la26",
+        "kind": "conditional",
+        "label": "进入世界玩法"
+      },
+      {
+        "from": "la4",
+        "to": "la6",
+        "kind": "macro_return",
+        "label": "回到诊所与领地经营"
+      },
+      {
+        "from": "la5",
+        "to": "la10",
+        "kind": "macro_return",
+        "label": "回到清剿与探索"
+      },
+      {
+        "from": "la8",
+        "to": "la11",
+        "kind": "macro_return",
+        "label": "回到诊所与领地经营"
+      },
+      {
+        "from": "la10",
+        "to": "la16",
+        "kind": "macro_return",
+        "label": "回到清剿与探索"
+      },
+      {
+        "from": "la9",
+        "to": "la17",
+        "kind": "macro_return",
+        "label": "回到英雄成长"
+      },
+      {
+        "from": "la16",
+        "to": "la18",
+        "kind": "macro_return",
+        "label": "回到清剿与探索"
+      },
+      {
+        "from": "la15",
+        "to": "la19",
+        "kind": "macro_return",
+        "label": "回到诊所与领地经营"
+      },
+      {
+        "from": "la17",
+        "to": "la20",
+        "kind": "macro_return",
+        "label": "回到英雄成长"
+      },
+      {
+        "from": "la18",
+        "to": "la21",
+        "kind": "macro_return",
+        "label": "回到清剿与探索"
+      },
+      {
+        "from": "la19",
+        "to": "la22",
+        "kind": "macro_return",
+        "label": "回到诊所与领地经营"
+      },
+      {
+        "from": "la21",
+        "to": "la23",
+        "kind": "macro_return",
+        "label": "回到清剿与探索"
+      },
+      {
+        "from": "la20",
+        "to": "la24",
+        "kind": "macro_return",
+        "label": "回到英雄成长"
+      },
+      {
+        "from": "la5",
+        "to": "la6",
+        "kind": "cross_macro",
+        "label": "战斗腾出的生产地提供修缮资源"
+      },
+      {
+        "from": "la8",
+        "to": "la9",
+        "kind": "cross_macro",
+        "label": "急诊成功让病人加入英雄队伍"
+      },
+      {
+        "from": "la9",
+        "to": "la10",
+        "kind": "cross_macro",
+        "label": "获救英雄与 Celia 组队出战"
+      },
+      {
+        "from": "la18",
+        "to": "la19",
+        "kind": "cross_macro",
+        "label": "探索战利品成为治疗耗材"
+      },
+      {
+        "from": "la23",
+        "to": "la24",
+        "kind": "cross_macro",
+        "label": "败北界面把玩家引回经营和成长"
+      }
+    ]
+  }
+}
