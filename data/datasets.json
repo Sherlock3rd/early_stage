@@ -35,6 +35,10 @@
     {
       "id": "last-asylum",
       "label": "Last Asylum"
+    },
+    {
+      "id": "debe",
+      "label": "DOBE 玩测版"
     }
   ]
 }

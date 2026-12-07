@@ -1,0 +1,5173 @@
+{
+  "video": {
+    "path": "debe玩测版本.mp4",
+    "duration_seconds": 2577.321995
+  },
+  "capture_exclusions": [
+    {
+      "start": 0,
+      "end": 16.5,
+      "reason": "external_capture_interruption",
+      "source": "启动器及进入游戏前的白屏，首个 DOBE 游戏画面约在 00:16.5"
+    }
+  ],
+  "timeline_milestones": [
+    {
+      "type": "cg_end",
+      "id": "cg_end0",
+      "label": "开场追逐进入可操控状态",
+      "timestamp": 69.5,
+      "slice_index": 1,
+      "note": "01:09 仍为无 HUD 的追逐，01:09.5 镜头出现车速与任务，01:11 显示左右滑动提示。"
+    }
+  ],
+  "slices": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 60.0,
+      "main_frame": {
+        "timestamp": 30.0,
+        "path": "screenshots/debe/frames/slice-000-main-000030000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 17.0,
+          "path": "screenshots/debe/frames/slice-000-ev1-000017000.jpg"
+        },
+        {
+          "timestamp": 48.0,
+          "path": "screenshots/debe/frames/slice-000-ev2-000048000.jpg"
+        },
+        {
+          "timestamp": 59.0,
+          "path": "screenshots/debe/frames/slice-000-ev3-000059000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 逃离路障，追上车队 (Ride to Ash Creek)",
+        "start": 0.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 逃离路障，追上车队 (Ride to Ash Creek)\n通过公路追逐学会变道、加速和后座射击。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Intro: 等待进入游戏，观看科尔被拦截",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T0 情节推进（目睹封路与追逐）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "开场公路追逐演出",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "科尔接到博的电话，警方要求他靠边停车，他选择继续前进。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "平静通话被封路打断"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先等待加载，再观看短片。角色通话交代人物与方向。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-000-ev1-000017000.jpg",
+          "note": "00:17.0 DOBE 启动图"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-000-ev2-000048000.jpg",
+          "note": "00:48.0 科尔与博通话"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-000-ev3-000059000.jpg",
+          "note": "00:59.0 科尔回应道路封锁"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 1,
+      "start": 60.0,
+      "end": 120.0,
+      "main_frame": {
+        "timestamp": 90.0,
+        "path": "screenshots/debe/frames/slice-001-main-000090000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 69.0,
+          "path": "screenshots/debe/frames/slice-001-ev1-000069000.jpg"
+        },
+        {
+          "timestamp": 69.5,
+          "path": "screenshots/debe/frames/slice-001-ev2-000069500.jpg"
+        },
+        {
+          "timestamp": 71.0,
+          "path": "screenshots/debe/frames/slice-001-ev3-000071000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 逃离路障，追上车队 (Ride to Ash Creek)",
+        "start": 0.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 逃离路障，追上车队 (Ride to Ash Creek)\n通过公路追逐学会变道、加速和后座射击。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 骑摩托甩开追车",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 公路驾驶与竞速（左右滑动、躲避路障并加速）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "首次横移和加速提示",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "首次进入可操控的第三人称公路追逐场景。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "追车贴近后，科尔飞跃障碍，追车落在身后。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "刚学会的变道与加速紧接一次飞跃演出"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "注意力集中在车道和障碍。速度表、擦车和加速尾焰即时回应操作。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-001-ev1-000069000.jpg",
+          "note": "01:09.0 追逐演出末尾尚无车速读数"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-001-ev2-000069500.jpg",
+          "note": "01:09.5 镜头归位并出现任务和车速界面"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-001-ev3-000071000.jpg",
+          "note": "01:11.0 出现左右滑动操作提示"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 2,
+      "start": 120.0,
+      "end": 180.0,
+      "main_frame": {
+        "timestamp": 150.0,
+        "path": "screenshots/debe/frames/slice-002-main-000150000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 130.0,
+          "path": "screenshots/debe/frames/slice-002-ev1-000130000.jpg"
+        },
+        {
+          "timestamp": 150.0,
+          "path": "screenshots/debe/frames/slice-002-ev2-000150000.jpg"
+        },
+        {
+          "timestamp": 156.0,
+          "path": "screenshots/debe/frames/slice-002-ev3-000156000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 逃离路障，追上车队 (Ride to Ash Creek)",
+        "start": 0.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 逃离路障，追上车队 (Ride to Ash Creek)\n通过公路追逐学会变道、加速和后座射击。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 与骑手会合，追击目标车队",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 公路追击（从骑行切换为后座瞄准射击）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "按住拖动瞄准、弹匣与装填",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "科尔与同伴会合，发现经过的车队，随后一同追击。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "会合画面把独自逃离转为共同追车"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先看会合，再持续锁定车辆。弹量下降、换弹和命中反馈清晰。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-002-ev1-000130000.jpg",
+          "note": "02:10.0 科尔和骑手汇合"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-002-ev2-000150000.jpg",
+          "note": "02:30.0 车队经过后众人追上公路"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-002-ev3-000156000.jpg",
+          "note": "02:36.0 拖动瞄准并射击的首次教学"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 3,
+      "start": 180.0,
+      "end": 240.0,
+      "main_frame": {
+        "timestamp": 210.0,
+        "path": "screenshots/debe/frames/slice-003-main-000210000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 194.0,
+          "path": "screenshots/debe/frames/slice-003-ev1-000194000.jpg"
+        },
+        {
+          "timestamp": 209.0,
+          "path": "screenshots/debe/frames/slice-003-ev2-000209000.jpg"
+        },
+        {
+          "timestamp": 214.0,
+          "path": "screenshots/debe/frames/slice-003-ev3-000214000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 逃离路障，追上车队 (Ride to Ash Creek)",
+        "start": 0.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 逃离路障，追上车队 (Ride to Ash Creek)\n通过公路追逐学会变道、加速和后座射击。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 在公路上击退拦截者",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 公路追击（追踪移动目标并对标记车辆使用投掷道具）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "标记目标和投掷道具",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "对方派车阻拦，科尔和同伴清除追兵后返回小镇。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "瞄准移动目标的基础上增加蓄势明显的爆炸反馈"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "敌车接连进入画面，操作连续。爆炸、飞散部件和目标消失直接可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-003-ev1-000194000.jpg",
+          "note": "03:14.0 公路敌车被击中"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-003-ev2-000209000.jpg",
+          "note": "03:29.0 标记车辆与新道具操作提示"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-003-ev3-000214000.jpg",
+          "note": "03:34.0 标记目标爆炸"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 4,
+      "start": 240.0,
+      "end": 300.0,
+      "main_frame": {
+        "timestamp": 270.0,
+        "path": "screenshots/debe/frames/slice-004-main-000270000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 260.0,
+          "path": "screenshots/debe/frames/slice-004-ev1-000260000.jpg"
+        },
+        {
+          "timestamp": 277.0,
+          "path": "screenshots/debe/frames/slice-004-ev2-000277000.jpg"
+        },
+        {
+          "timestamp": 294.0,
+          "path": "screenshots/debe/frames/slice-004-ev3-000294000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 加入灰烬之子 (Earn the Patch)",
+        "start": 240.0,
+        "end": 660.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 加入灰烬之子 (Earn the Patch)\n接手改装店、修车，再用竞速和公路战兑现成员身份。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 返回俱乐部，结束见习期",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 声望与身份晋升（查看上位之路和背章）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "帮派身份、声望和晋升路线预览",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "镜头从公路进入灰溪镇与灰烬之子俱乐部。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "科尔带封条归来，杰森确认货物与账目无误，允许他正式加入灰烬之子。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "此前的车队任务换来帮派身份"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "主要观看回镇与身份说明。正式认可、背章和晋升路线同时出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-004-ev1-000260000.jpg",
+          "note": "04:20.0 骑手进入俱乐部"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-004-ev2-000277000.jpg",
+          "note": "04:37.0 杰森宣布见习期结束"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-004-ev3-000294000.jpg",
+          "note": "04:54.0 灰烬之子背章展示"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 5,
+      "start": 300.0,
+      "end": 360.0,
+      "main_frame": {
+        "timestamp": 330.0,
+        "path": "screenshots/debe/frames/slice-005-main-000330000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 302.0,
+          "path": "screenshots/debe/frames/slice-005-ev1-000302000.jpg"
+        },
+        {
+          "timestamp": 328.0,
+          "path": "screenshots/debe/frames/slice-005-ev2-000328000.jpg"
+        },
+        {
+          "timestamp": 337.0,
+          "path": "screenshots/debe/frames/slice-005-ev3-000337000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 加入灰烬之子 (Earn the Patch)",
+        "start": 240.0,
+        "end": 660.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 加入灰烬之子 (Earn the Patch)\n接手改装店、修车，再用竞速和公路战兑现成员身份。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 晋升二级，接管奥尔森改装店",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 店铺建设与派驻（领身份奖励、接管店铺并升设施）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "章节任务与店铺设施升级",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "镇内经营视图开放，可从任务定位到奥尔森改装店。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "上位之路由 1 级升至 2 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "博为科尔争取管理改装店的机会，要求他先证明能力。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "帮派认可转成可经营的实际地点"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从身份页沿任务定位到镇上店面。建筑亮起、显示等级和升级效果。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-005-ev1-000302000.jpg",
+          "note": "05:02.0 上位之路从一级晋升到二级"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-005-ev2-000328000.jpg",
+          "note": "05:28.0 博介绍奥尔森改装店"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-005-ev3-000337000.jpg",
+          "note": "05:37.0 改装店等级与升级效果"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 6,
+      "start": 360.0,
+      "end": 420.0,
+      "main_frame": {
+        "timestamp": 390.0,
+        "path": "screenshots/debe/frames/slice-006-main-000390000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 371.0,
+          "path": "screenshots/debe/frames/slice-006-ev1-000371000.jpg"
+        },
+        {
+          "timestamp": 382.0,
+          "path": "screenshots/debe/frames/slice-006-ev2-000382000.jpg"
+        },
+        {
+          "timestamp": 395.0,
+          "path": "screenshots/debe/frames/slice-006-ev3-000395000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 加入灰烬之子 (Earn the Patch)",
+        "start": 240.0,
+        "end": 660.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 加入灰烬之子 (Earn the Patch)\n接手改装店、修车，再用竞速和公路战兑现成员身份。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 修好座驾，为仓库遇袭后的反击作准备",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 英雄与载具培养（修车并洽谈取得可拆解载具）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "修复工序、对话选项和反击任务",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "博报告帮派仓库爆炸；杰森确认德拉尼动手，并要求科尔先强化车辆。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "修车收尾被仓库被炸的消息打断，车辆成长有了眼前用途"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先修车，再在镇内接触能提供载具的人。修车完成、爆炸插图和反击清单相继出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-006-ev1-000371000.jpg",
+          "note": "06:11.0 车辆修复完成"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-006-ev2-000382000.jpg",
+          "note": "06:22.0 博报告俱乐部仓库被炸"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-006-ev3-000395000.jpg",
+          "note": "06:35.0 杰森确认袭击者"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 7,
+      "start": 420.0,
+      "end": 480.0,
+      "main_frame": {
+        "timestamp": 450.0,
+        "path": "screenshots/debe/frames/slice-007-main-000450000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 427.0,
+          "path": "screenshots/debe/frames/slice-007-ev1-000427000.jpg"
+        },
+        {
+          "timestamp": 442.0,
+          "path": "screenshots/debe/frames/slice-007-ev2-000442000.jpg"
+        },
+        {
+          "timestamp": 466.0,
+          "path": "screenshots/debe/frames/slice-007-ev3-000466000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 加入灰烬之子 (Earn the Patch)",
+        "start": 240.0,
+        "end": 660.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 加入灰烬之子 (Earn the Patch)\n接手改装店、修车，再用竞速和公路战兑现成员身份。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 接受萨曼莎的比赛",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 公路驾驶与竞速（起跑、避让车辆并加速超越）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "有实时名次的竞速任务",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "萨曼莎提出跑完比赛即可交车，另给下注选项。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "公路驾驶从脱逃变成与具名对手争夺车辆"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "起跑后持续观察对手与车道。第一与第二名反复切换。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-007-ev1-000427000.jpg",
+          "note": "07:07.0 萨曼莎提出竞速条件"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-007-ev2-000442000.jpg",
+          "note": "07:22.0 竞速正式起跑"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-007-ev3-000466000.jpg",
+          "note": "07:46.0 加速超越后抢回第一"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 8,
+      "start": 480.0,
+      "end": 540.0,
+      "main_frame": {
+        "timestamp": 510.0,
+        "path": "screenshots/debe/frames/slice-008-main-000510000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 503.0,
+          "path": "screenshots/debe/frames/slice-008-ev1-000503000.jpg"
+        },
+        {
+          "timestamp": 516.0,
+          "path": "screenshots/debe/frames/slice-008-ev2-000516000.jpg"
+        },
+        {
+          "timestamp": 527.0,
+          "path": "screenshots/debe/frames/slice-008-ev3-000527000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 加入灰烬之子 (Earn the Patch)",
+        "start": 240.0,
+        "end": 660.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 加入灰烬之子 (Earn the Patch)\n接手改装店、修车，再用竞速和公路战兑现成员身份。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 赢下比赛并回镇领奖",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 公路驾驶与竞速（利用加速追回名次并冲线）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "萨曼莎的竞速约定兑现。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "中途掉到第二后反超，第一名结算直接给出部件"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "围绕同一名次目标连续驾驶。名次与速度同步变化，终点显示第一。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-008-ev1-000503000.jpg",
+          "note": "08:23.0 名次失守"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-008-ev2-000516000.jpg",
+          "note": "08:36.0 重新取得领先"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-008-ev3-000527000.jpg",
+          "note": "08:47.0 第一名胜利与零件奖励"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 9,
+      "start": 540.0,
+      "end": 600.0,
+      "main_frame": {
+        "timestamp": 570.0,
+        "path": "screenshots/debe/frames/slice-009-main-000570000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 547.0,
+          "path": "screenshots/debe/frames/slice-009-ev1-000547000.jpg"
+        },
+        {
+          "timestamp": 563.0,
+          "path": "screenshots/debe/frames/slice-009-ev2-000563000.jpg"
+        },
+        {
+          "timestamp": 569.0,
+          "path": "screenshots/debe/frames/slice-009-ev3-000569000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 加入灰烬之子 (Earn the Patch)",
+        "start": 240.0,
+        "end": 660.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 加入灰烬之子 (Earn the Patch)\n接手改装店、修车，再用竞速和公路战兑现成员身份。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 拆车取件并强化座驾",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄与载具培养（进入车库安装部件，再出发反击）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "车库部位与发动机替换",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "09:21 远行者车辆战力 6,725。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "科尔完成反击准备，再次进入公路战。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "赢来的车辆与部件进入实际装配流程"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从拆车场景转到一个明确部件槽。部件属性对比、替换按钮和任务勾选形成回馈。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-009-ev1-000547000.jpg",
+          "note": "09:07.0 领取拆解所得部件"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-009-ev2-000563000.jpg",
+          "note": "09:23.0 安装或替换零件的界面"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-009-ev3-000569000.jpg",
+          "note": "09:29.0 反击黑手党任务奖励"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 10,
+      "start": 600.0,
+      "end": 660.0,
+      "main_frame": {
+        "timestamp": 630.0,
+        "path": "screenshots/debe/frames/slice-010-main-000630000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 610.0,
+          "path": "screenshots/debe/frames/slice-010-ev1-000610000.jpg"
+        },
+        {
+          "timestamp": 635.0,
+          "path": "screenshots/debe/frames/slice-010-ev2-000635000.jpg"
+        },
+        {
+          "timestamp": 655.0,
+          "path": "screenshots/debe/frames/slice-010-ev3-000655000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 加入灰烬之子 (Earn the Patch)",
+        "start": 240.0,
+        "end": 660.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 加入灰烬之子 (Earn the Patch)\n接手改装店、修车，再用竞速和公路战兑现成员身份。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成反击黑手党的公路战",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 公路追击（在车流中继续瞄准敌人）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "攻击回到开场已经学过的追击方式。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "操作熟悉，战斗压力主要来自移动目标"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "长时间跟随敌车射击。弹匣、命中和目标提示持续出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-010-ev1-000610000.jpg",
+          "note": "10:10.0 公路敌人带目标标记"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-010-ev2-000635000.jpg",
+          "note": "10:35.0 弹量和敌车同屏"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-010-ev3-000655000.jpg",
+          "note": "10:55.0 本轮最后一段公路交火"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 11,
+      "start": 660.0,
+      "end": 720.0,
+      "main_frame": {
+        "timestamp": 690.0,
+        "path": "screenshots/debe/frames/slice-011-main-000690000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 680.0,
+          "path": "screenshots/debe/frames/slice-011-ev1-000680000.jpg"
+        },
+        {
+          "timestamp": 685.0,
+          "path": "screenshots/debe/frames/slice-011-ev2-000685000.jpg"
+        },
+        {
+          "timestamp": 700.0,
+          "path": "screenshots/debe/frames/slice-011-ev3-000700000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 招兵买马 (Recruit the Crew)",
+        "start": 660.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 招兵买马 (Recruit the Crew)\n以建筑、竞速和声望招募职员与战斗英雄。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 反击结算并晋升，开启招兵买马",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 声望与身份晋升（领奖达到身份三级，接管废车场）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "第二章与新经营地点",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "11:25 上位之路达到 3 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "杰森在俱乐部布置新的发展目标。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "首章收束后，下一阶段的目标转为招揽人手"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "战斗收尾接到晋升和章节开启。三级身份奖励和第二章封面明确分段。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-011-ev1-000680000.jpg",
+          "note": "11:20.0 上位之路晋升界面"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-011-ev2-000685000.jpg",
+          "note": "11:25.0 身份三级奖励"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-011-ev3-000700000.jpg",
+          "note": "11:40.0 第二章招兵买马"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 12,
+      "start": 720.0,
+      "end": 780.0,
+      "main_frame": {
+        "timestamp": 750.0,
+        "path": "screenshots/debe/frames/slice-012-main-000750000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 730.0,
+          "path": "screenshots/debe/frames/slice-012-ev1-000730000.jpg"
+        },
+        {
+          "timestamp": 740.0,
+          "path": "screenshots/debe/frames/slice-012-ev2-000740000.jpg"
+        },
+        {
+          "timestamp": 760.0,
+          "path": "screenshots/debe/frames/slice-012-ev3-000760000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 招兵买马 (Recruit the Crew)",
+        "start": 660.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 招兵买马 (Recruit the Crew)\n以建筑、竞速和声望招募职员与战斗英雄。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 满足成员条件并再跑一场比赛",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄与载具培养（调教传动部件后接受竞速挑战）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "成员档案和零件调教",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "候选成员要求科尔用比赛证明自己。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "同一条公路再次出现，这次奖励目标变成招人"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先查看属性门槛，再转回驾驶。调教前后数值并列，任务引出比赛。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-012-ev1-000730000.jpg",
+          "note": "12:10.0 成员档案中的收服条件"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-012-ev2-000740000.jpg",
+          "note": "12:20.0 变速箱调教成长对照"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-012-ev3-000760000.jpg",
+          "note": "12:40.0 新一场招募竞赛的倒数"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 13,
+      "start": 780.0,
+      "end": 840.0,
+      "main_frame": {
+        "timestamp": 810.0,
+        "path": "screenshots/debe/frames/slice-013-main-000810000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 800.0,
+          "path": "screenshots/debe/frames/slice-013-ev1-000800000.jpg"
+        },
+        {
+          "timestamp": 810.0,
+          "path": "screenshots/debe/frames/slice-013-ev2-000810000.jpg"
+        },
+        {
+          "timestamp": 835.0,
+          "path": "screenshots/debe/frames/slice-013-ev3-000835000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 招兵买马 (Recruit the Crew)",
+        "start": 660.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 招兵买马 (Recruit the Crew)\n以建筑、竞速和声望招募职员与战斗英雄。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 赢下招募竞速",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 公路驾驶与竞速（跌速后追回名次并冲线）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "同一路段和加速方式再次出现，中途跌速形成局部挑战"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "持续操作直至终点。速度跌到 42，随后排名回到第一。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-013-ev1-000800000.jpg",
+          "note": "13:20.0 碰撞后速度降到 42"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-013-ev2-000810000.jpg",
+          "note": "13:30.0 重新加速追赶"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-013-ev3-000835000.jpg",
+          "note": "13:55.0 冲线前回到第一"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 14,
+      "start": 840.0,
+      "end": 900.0,
+      "main_frame": {
+        "timestamp": 870.0,
+        "path": "screenshots/debe/frames/slice-014-main-000870000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 848.0,
+          "path": "screenshots/debe/frames/slice-014-ev1-000848000.jpg"
+        },
+        {
+          "timestamp": 860.0,
+          "path": "screenshots/debe/frames/slice-014-ev2-000860000.jpg"
+        },
+        {
+          "timestamp": 894.0,
+          "path": "screenshots/debe/frames/slice-014-ev3-000894000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 招兵买马 (Recruit the Crew)",
+        "start": 660.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 招兵买马 (Recruit the Crew)\n以建筑、竞速和声望招募职员与战斗英雄。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 招职员并收编斯宾塞",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄与载具培养（查看废车场岗位，在镇上接触新成员）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "职员与可上阵英雄分开呈现",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "14:42 镇内界面显示战力 13,407。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "斯宾塞主动要求加入，科尔让他一起行动。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "先得到经营人手，再得到能上阵的新英雄"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "招人、查看档案和接任务连续发生。职员卡与斯宾塞英雄卡可辨。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-014-ev1-000848000.jpg",
+          "note": "14:08.0 获得废车场成员"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-014-ev2-000860000.jpg",
+          "note": "14:20.0 废车场人员岗位"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-014-ev3-000894000.jpg",
+          "note": "14:54.0 新英雄斯宾塞加入"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 15,
+      "start": 900.0,
+      "end": 960.0,
+      "main_frame": {
+        "timestamp": 930.0,
+        "path": "screenshots/debe/frames/slice-015-main-000930000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 904.0,
+          "path": "screenshots/debe/frames/slice-015-ev1-000904000.jpg"
+        },
+        {
+          "timestamp": 912.0,
+          "path": "screenshots/debe/frames/slice-015-ev2-000912000.jpg"
+        },
+        {
+          "timestamp": 946.0,
+          "path": "screenshots/debe/frames/slice-015-ev3-000946000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 追查泄密者 (Follow the Convoy)",
+        "start": 900.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 追查泄密者 (Follow the Convoy)\n组队挑战公路护航，取得情报并追到比利。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 首次进入侧视编队战，升到身份四级",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 公路护航推关（部署斯宾塞、释放技能，再领取载具）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "特殊关卡、快捷上阵、英雄技与第三章",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "公路护航切到侧视编队战场，按关卡编号推进。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "15:36 上位之路 4 级，镇内战力 34,532。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "公路交火后，杰森宣布与德拉尼的战争已经开始。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "同是公路战，玩家首次由直接控车转为指挥车队"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在阵位、技能和战场之间建立对应。技能命中后开晋升奖励，获得边疆·滑翔者。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-015-ev1-000904000.jpg",
+          "note": "15:04.0 特殊关卡阵容部署"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-015-ev2-000912000.jpg",
+          "note": "15:12.0 斯宾塞技能命中"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-015-ev3-000946000.jpg",
+          "note": "15:46.0 第三章枪火与背叛"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 16,
+      "start": 960.0,
+      "end": 1020.0,
+      "main_frame": {
+        "timestamp": 990.0,
+        "path": "screenshots/debe/frames/slice-016-main-000990000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 970.0,
+          "path": "screenshots/debe/frames/slice-016-ev1-000970000.jpg"
+        },
+        {
+          "timestamp": 990.0,
+          "path": "screenshots/debe/frames/slice-016-ev2-000990000.jpg"
+        },
+        {
+          "timestamp": 1003.0,
+          "path": "screenshots/debe/frames/slice-016-ev3-001003000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 追查泄密者 (Follow the Convoy)",
+        "start": 900.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 追查泄密者 (Follow the Convoy)\n组队挑战公路护航，取得情报并追到比利。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成公路护航前三关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 公路护航推关（连续编队、释放技能、结算）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "护航关卡编号与下一关入口",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "16:43 第 3 关出战战力 14,797，对方 17,100。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "特殊关教学变成可重复推进的正式关卡"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "相邻关卡重复部署同一位英雄。伤害数字与关卡胜利能连续对照。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-016-ev1-000970000.jpg",
+          "note": "16:10.0 护航第一关结算"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-016-ev2-000990000.jpg",
+          "note": "16:30.0 第三关编队与战力对照"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-016-ev3-001003000.jpg",
+          "note": "16:43.0 第三关道路战斗"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 17,
+      "start": 1020.0,
+      "end": 1080.0,
+      "main_frame": {
+        "timestamp": 1050.0,
+        "path": "screenshots/debe/frames/slice-017-main-001050000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1024.0,
+          "path": "screenshots/debe/frames/slice-017-ev1-001024000.jpg"
+        },
+        {
+          "timestamp": 1057.0,
+          "path": "screenshots/debe/frames/slice-017-ev2-001057000.jpg"
+        },
+        {
+          "timestamp": 1079.0,
+          "path": "screenshots/debe/frames/slice-017-ev3-001079000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 追查泄密者 (Follow the Convoy)",
+        "start": 900.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 追查泄密者 (Follow the Convoy)\n组队挑战公路护航，取得情报并追到比利。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 招募伊莱，以双人队接近马特奥",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 公路护航推关（让第二位英雄上阵并完成第五关）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "双英雄阵容",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "第 5 关出战战力 30,650。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "伊莱加入；第五关结束时马特奥出面，对话转向情报。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "阵容扩张让第五关同时成为找人的节点"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从单人转为双人技能操作。新英雄卡、双阵位与具名角色连续出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-017-ev1-001024000.jpg",
+          "note": "17:04.0 新英雄伊莱加入"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-017-ev2-001057000.jpg",
+          "note": "17:37.0 第五关双英雄编队"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-017-ev3-001079000.jpg",
+          "note": "17:59.0 马特奥在关底出现"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 18,
+      "start": 1080.0,
+      "end": 1140.0,
+      "main_frame": {
+        "timestamp": 1110.0,
+        "path": "screenshots/debe/frames/slice-018-main-001110000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1097.0,
+          "path": "screenshots/debe/frames/slice-018-ev1-001097000.jpg"
+        },
+        {
+          "timestamp": 1106.0,
+          "path": "screenshots/debe/frames/slice-018-ev2-001106000.jpg"
+        },
+        {
+          "timestamp": 1130.0,
+          "path": "screenshots/debe/frames/slice-018-ev3-001130000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 追查泄密者 (Follow the Convoy)",
+        "start": 900.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 追查泄密者 (Follow the Convoy)\n组队挑战公路护航，取得情报并追到比利。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 让马特奥开口",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 公路驾驶与竞速（从护航切换到汽车驾驶，用近距离会车推进目标）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "汽车驾驶与恐吓进度条",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "恐吓任务开放可驾驶汽车的独立公路场景。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "科尔让伊莱开车带马特奥兜一圈，马特奥被固定在车身上。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "剧情让原有避障操作有了新目标，需要主动靠近车流"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "任务以车辆距离和进度条给反馈。靠近车流后目标百分比上升。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-018-ev1-001097000.jpg",
+          "note": "18:17.0 伊莱准备开车"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-018-ev2-001106000.jpg",
+          "note": "18:26.0 汽车驶离谷仓"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-018-ev3-001130000.jpg",
+          "note": "18:50.0 驾车靠近其他车辆推进恐吓目标"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 19,
+      "start": 1140.0,
+      "end": 1200.0,
+      "main_frame": {
+        "timestamp": 1170.0,
+        "path": "screenshots/debe/frames/slice-019-main-001170000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1151.0,
+          "path": "screenshots/debe/frames/slice-019-ev1-001151000.jpg"
+        },
+        {
+          "timestamp": 1170.0,
+          "path": "screenshots/debe/frames/slice-019-ev2-001170000.jpg"
+        },
+        {
+          "timestamp": 1198.0,
+          "path": "screenshots/debe/frames/slice-019-ev3-001198000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 追查泄密者 (Follow the Convoy)",
+        "start": 900.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 追查泄密者 (Follow the Convoy)\n组队挑战公路护航，取得情报并追到比利。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 将恐吓进度推满并返回",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 公路驾驶与竞速（连续擦近车辆直至 100%）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "马特奥答应开口，回到谷仓后科尔追问谁出卖了俱乐部。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "任务条结束后立刻进入审问，操作结果被人物回应"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "驾驶目标单一，进度直接可见。进度满值，马特奥改口并回到谷仓。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-019-ev1-001151000.jpg",
+          "note": "19:11.0 汽车靠近旁车"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-019-ev2-001170000.jpg",
+          "note": "19:30.0 目标进度达到 100%"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-019-ev3-001198000.jpg",
+          "note": "19:58.0 科尔追问谁出卖了俱乐部"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 20,
+      "start": 1200.0,
+      "end": 1260.0,
+      "main_frame": {
+        "timestamp": 1230.0,
+        "path": "screenshots/debe/frames/slice-020-main-001230000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1202.0,
+          "path": "screenshots/debe/frames/slice-020-ev1-001202000.jpg"
+        },
+        {
+          "timestamp": 1230.0,
+          "path": "screenshots/debe/frames/slice-020-ev2-001230000.jpg"
+        },
+        {
+          "timestamp": 1240.0,
+          "path": "screenshots/debe/frames/slice-020-ev3-001240000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 追查泄密者 (Follow the Convoy)",
+        "start": 900.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 追查泄密者 (Follow the Convoy)\n组队挑战公路护航，取得情报并追到比利。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 取得内鬼姓名，补强英雄",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄与载具培养（汇报情报并提升伊莱）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "英雄等级培养入口",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "马特奥指认比利收钱泄露运货人与路线，杰森让科尔追查带货离镇的比利。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "仓库遇袭第一次有了具体内应，下一次出车有了明确对象"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先读证词再回镇提升队员。新目标与伊莱面板交替出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-020-ev1-001202000.jpg",
+          "note": "20:02.0 马特奥供出比利收钱泄密"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-020-ev2-001230000.jpg",
+          "note": "20:30.0 杰森将追击比利交给科尔"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-020-ev3-001240000.jpg",
+          "note": "20:40.0 伊莱英雄培养界面"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 21,
+      "start": 1260.0,
+      "end": 1320.0,
+      "main_frame": {
+        "timestamp": 1290.0,
+        "path": "screenshots/debe/frames/slice-021-main-001290000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1278.0,
+          "path": "screenshots/debe/frames/slice-021-ev1-001278000.jpg"
+        },
+        {
+          "timestamp": 1290.0,
+          "path": "screenshots/debe/frames/slice-021-ev2-001290000.jpg"
+        },
+        {
+          "timestamp": 1310.0,
+          "path": "screenshots/debe/frames/slice-021-ev3-001310000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 追查泄密者 (Follow the Convoy)",
+        "start": 900.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 追查泄密者 (Follow the Convoy)\n组队挑战公路护航，取得情报并追到比利。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 补强后追车，推进第六、七关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 公路护航推关（双人队沿公路连续交战）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "主线已给出追查动机，画面重心回到数值战斗"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "同一对英雄反复出战。等级编号与两侧战力不断更新。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-021-ev1-001278000.jpg",
+          "note": "21:18.0 第六关双英雄已经出战"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-021-ev2-001290000.jpg",
+          "note": "21:30.0 双英雄车队迎敌"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-021-ev3-001310000.jpg",
+          "note": "21:50.0 战斗推进到第七关"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 22,
+      "start": 1320.0,
+      "end": 1380.0,
+      "main_frame": {
+        "timestamp": 1350.0,
+        "path": "screenshots/debe/frames/slice-022-main-001350000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1330.0,
+          "path": "screenshots/debe/frames/slice-022-ev1-001330000.jpg"
+        },
+        {
+          "timestamp": 1360.0,
+          "path": "screenshots/debe/frames/slice-022-ev2-001360000.jpg"
+        },
+        {
+          "timestamp": 1370.0,
+          "path": "screenshots/debe/frames/slice-022-ev3-001370000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 追查泄密者 (Follow the Convoy)",
+        "start": 900.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 追查泄密者 (Follow the Convoy)\n组队挑战公路护航，取得情报并追到比利。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 通过第八、九关，挑战第十关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 公路护航推关（按技能节奏应对具名敌人）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "带首领血条的节点战斗",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "第十关的具名敌人给普通护航关增加一个阶段终点"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "数场战斗集中到首领条。胜利结算后立即出现新的敌方名牌。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-022-ev1-001330000.jpg",
+          "note": "22:10.0 护航第八关"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-022-ev2-001360000.jpg",
+          "note": "22:40.0 第九关胜利结算"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-022-ev3-001370000.jpg",
+          "note": "22:50.0 第十关出现具名对手"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 23,
+      "start": 1380.0,
+      "end": 1440.0,
+      "main_frame": {
+        "timestamp": 1410.0,
+        "path": "screenshots/debe/frames/slice-023-main-001410000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1412.0,
+          "path": "screenshots/debe/frames/slice-023-ev1-001412000.jpg"
+        },
+        {
+          "timestamp": 1421.0,
+          "path": "screenshots/debe/frames/slice-023-ev2-001421000.jpg"
+        },
+        {
+          "timestamp": 1429.0,
+          "path": "screenshots/debe/frames/slice-023-ev3-001429000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 追查泄密者 (Follow the Convoy)",
+        "start": 900.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 追查泄密者 (Follow the Convoy)\n组队挑战公路护航，取得情报并追到比利。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 追到比利，将最后的话带回俱乐部",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T0 情节推进（经历路边对峙，再向杰森汇报）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "比利承认拿钱并试图交易，科尔持枪面对他；旁白称这是比利最后的话。杰森忆及他加入帮派的过去，随后要求科尔扩大生意、招可信的人。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "对峙和杰森的疲惫把此前的追击变成一段关于帮派信任的剧情高潮"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "大部分时间在观看对峙和事后对白。谈判、持枪和转述最后的话形成完整结果。"
+      },
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-023-ev1-001412000.jpg",
+          "note": "23:32.0 比利以德拉尼的钱作交换"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-023-ev2-001421000.jpg",
+          "note": "23:41.0 科尔持枪对准比利"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-023-ev3-001429000.jpg",
+          "note": "23:49.0 旁白确认科尔向杰森转述比利最后的话"
+        }
+      ],
+      "open_questions": [
+        "当前测试版比利姓名显示文本键；人物身份由前后对白和事后旁白确认。"
+      ]
+    },
+    {
+      "index": 24,
+      "start": 1440.0,
+      "end": 1500.0,
+      "main_frame": {
+        "timestamp": 1470.0,
+        "path": "screenshots/debe/frames/slice-024-main-001470000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1440.0,
+          "path": "screenshots/debe/frames/slice-024-ev1-001440000.jpg"
+        },
+        {
+          "timestamp": 1450.0,
+          "path": "screenshots/debe/frames/slice-024-ev2-001450000.jpg"
+        },
+        {
+          "timestamp": 1480.0,
+          "path": "screenshots/debe/frames/slice-024-ev3-001480000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)\n提升街区与成员战力，沿护航关卡追查萨曼莎。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 领取测试特惠，回镇扩大店铺",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 店铺建设与派驻（获取新载具并提升主街店铺与废车场）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "免费内测特惠、红石·蝎与主街店铺",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "24:30 主街店铺 Lv.1，随后升至 Lv.2。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "杰森交代的扩大生意开始落到街区设施。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "重大剧情收尾后，短时间切回连续领取与升级"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "奖励和设施升级交替。新车展示与店铺升二级直接可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-024-ev1-001440000.jpg",
+          "note": "24:00.0 首充特惠测试界面"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-024-ev2-001450000.jpg",
+          "note": "24:10.0 新载具展示"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-024-ev3-001480000.jpg",
+          "note": "24:40.0 主街店铺升二级"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 25,
+      "start": 1500.0,
+      "end": 1560.0,
+      "main_frame": {
+        "timestamp": 1530.0,
+        "path": "screenshots/debe/frames/slice-025-main-001530000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1514.0,
+          "path": "screenshots/debe/frames/slice-025-ev1-001514000.jpg"
+        },
+        {
+          "timestamp": 1531.0,
+          "path": "screenshots/debe/frames/slice-025-ev2-001531000.jpg"
+        },
+        {
+          "timestamp": 1550.0,
+          "path": "screenshots/debe/frames/slice-025-ev3-001550000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)\n提升街区与成员战力，沿护航关卡追查萨曼莎。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 招募马尔科姆并升至身份五级",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 声望与身份晋升（谈妥条件、分配人员，再晋升）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "加油站开放",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "上位之路达到 5 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "马尔科姆愿意为店铺做事，科尔继续争取管理权。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "招募回报与身份提升再次汇合"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "依次招人、派驻和晋升。成员卡、五级徽章、加油站目标相继出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-025-ev1-001514000.jpg",
+          "note": "25:14.0 马尔科姆接受条件"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-025-ev2-001531000.jpg",
+          "note": "25:31.0 身份五级晋升"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-025-ev3-001550000.jpg",
+          "note": "25:50.0 回到领地解锁加油站"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 26,
+      "start": 1560.0,
+      "end": 1620.0,
+      "main_frame": {
+        "timestamp": 1590.0,
+        "path": "screenshots/debe/frames/slice-026-main-001590000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1560.0,
+          "path": "screenshots/debe/frames/slice-026-ev1-001560000.jpg"
+        },
+        {
+          "timestamp": 1572.0,
+          "path": "screenshots/debe/frames/slice-026-ev2-001572000.jpg"
+        },
+        {
+          "timestamp": 1607.0,
+          "path": "screenshots/debe/frames/slice-026-ev3-001607000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)\n提升街区与成员战力，沿护航关卡追查萨曼莎。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 跟进萨曼莎遇险线索",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 店铺建设与派驻（升级加油站及主街店铺的设施）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "加油站内部设施",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "26:47 主街店铺 Lv.3。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "斯宾塞报告平民遇袭；博认出萨曼莎，解释此前德拉尼试图借用卡特家的农场。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "被绑者与玩家之前赛过车，第二条救援线由熟人发起"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "听完任务后继续处理多处经营升级。人物线索、设施进度和新增任务并列。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-026-ev1-001560000.jpg",
+          "note": "26:00.0 加油站设施界面"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-026-ev2-001572000.jpg",
+          "note": "26:12.0 斯宾塞带来平民遭袭的消息"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-026-ev3-001607000.jpg",
+          "note": "26:47.0 主街店铺的设施升级进度"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 27,
+      "start": 1620.0,
+      "end": 1680.0,
+      "main_frame": {
+        "timestamp": 1650.0,
+        "path": "screenshots/debe/frames/slice-027-main-001650000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1620.0,
+          "path": "screenshots/debe/frames/slice-027-ev1-001620000.jpg"
+        },
+        {
+          "timestamp": 1630.0,
+          "path": "screenshots/debe/frames/slice-027-ev2-001630000.jpg"
+        },
+        {
+          "timestamp": 1650.0,
+          "path": "screenshots/debe/frames/slice-027-ev3-001650000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)\n提升街区与成员战力，沿护航关卡追查萨曼莎。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 培养凯西迪，进入三人护航",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄与载具培养（升级新英雄并部署第三位成员）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "三人出战、自动前往下一关选项",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "英雄成长与新的护航阶段接上"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "培养之后立即编队战斗。三张头像并列，胜利页有自动前往下一关。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-027-ev1-001620000.jpg",
+          "note": "27:00.0 凯西迪英雄培养"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-027-ev2-001630000.jpg",
+          "note": "27:10.0 累计时长任务奖励界面"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-027-ev3-001650000.jpg",
+          "note": "27:30.0 护航第十一关胜利"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 28,
+      "start": 1680.0,
+      "end": 1740.0,
+      "main_frame": {
+        "timestamp": 1710.0,
+        "path": "screenshots/debe/frames/slice-028-main-001710000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1680.0,
+          "path": "screenshots/debe/frames/slice-028-ev1-001680000.jpg"
+        },
+        {
+          "timestamp": 1710.0,
+          "path": "screenshots/debe/frames/slice-028-ev2-001710000.jpg"
+        },
+        {
+          "timestamp": 1730.0,
+          "path": "screenshots/debe/frames/slice-028-ev3-001730000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)\n提升街区与成员战力，沿护航关卡追查萨曼莎。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 以三人队连续推进",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 公路护航推关（在倍速下通过多个编号关卡）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "双倍速与自动续关在本段连续可见",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "第 16 关出战战力 65,155。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "结算与下一关衔接更快，玩家需要重新部署的次数减少"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "多场战斗沿相同路径展开。关卡编号、技能亮起及奖励高频出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-028-ev1-001680000.jpg",
+          "note": "28:00.0 第十三关结算"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-028-ev2-001710000.jpg",
+          "note": "28:30.0 第十六关三位英雄出战"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-028-ev3-001730000.jpg",
+          "note": "28:50.0 后续关卡释放技能"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 29,
+      "start": 1740.0,
+      "end": 1800.0,
+      "main_frame": {
+        "timestamp": 1770.0,
+        "path": "screenshots/debe/frames/slice-029-main-001770000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1750.0,
+          "path": "screenshots/debe/frames/slice-029-ev1-001750000.jpg"
+        },
+        {
+          "timestamp": 1770.0,
+          "path": "screenshots/debe/frames/slice-029-ev2-001770000.jpg"
+        },
+        {
+          "timestamp": 1790.0,
+          "path": "screenshots/debe/frames/slice-029-ev3-001790000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)\n提升街区与成员战力，沿护航关卡追查萨曼莎。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 击败第二十关对手，继续下关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 公路护航推关（沿用三人队打编号首领）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "具名首领提供短暂变化，关后回到熟悉的推进方式"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "主要观察倍速下的交火。首领血条和第二十一关形成明确进展。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-029-ev1-001750000.jpg",
+          "note": "29:10.0 第十八关胜利结算"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-029-ev2-001770000.jpg",
+          "note": "29:30.0 第二十关的具名敌人"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-029-ev3-001790000.jpg",
+          "note": "29:50.0 推进至第二十一关"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 30,
+      "start": 1800.0,
+      "end": 2100.0,
+      "main_frame": {
+        "timestamp": 1941.5,
+        "path": "screenshots/debe/frames/slice-030-alt-001941500.jpg",
+        "selection_reason": "midpoint_uninformative"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1930.0,
+          "path": "screenshots/debe/frames/slice-030-ev1-001930000.jpg"
+        },
+        {
+          "timestamp": 1962.0,
+          "path": "screenshots/debe/frames/slice-030-ev2-001962000.jpg"
+        },
+        {
+          "timestamp": 2000.0,
+          "path": "screenshots/debe/frames/slice-030-ev3-002000000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩大生意，救出萨曼莎 (Expand and Rescue)\n提升街区与成员战力，沿护航关卡追查萨曼莎。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 救出萨曼莎、领车并补街区设施",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄与载具培养（通过第三十关，接纳新队员，再回城升级）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "萨曼莎成为可上阵英雄，新增越野车",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "回城后上位之路升至 6 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "第 30 关后萨曼莎主动加入，也愿为车队带路；回镇弹出新英雄与载具。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "早期竞速对手在救援线收束时成为第四位队员"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前段连续推关，后段处理招募与建筑。具名角色回归，新车和经营设施都有可见变化。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-030-ev1-001930000.jpg",
+          "note": "32:10.0 第三十关首领战"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-030-ev2-001962000.jpg",
+          "note": "32:42.0 萨曼莎正式加入"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-030-ev3-002000000.jpg",
+          "note": "33:20.0 回城继续提升经营设施"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 31,
+      "start": 2100.0,
+      "end": 2400.0,
+      "main_frame": {
+        "timestamp": 2250.0,
+        "path": "screenshots/debe/frames/slice-031-main-002250000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2120.0,
+          "path": "screenshots/debe/frames/slice-031-ev1-002120000.jpg"
+        },
+        {
+          "timestamp": 2152.0,
+          "path": "screenshots/debe/frames/slice-031-ev2-002152000.jpg"
+        },
+        {
+          "timestamp": 2250.0,
+          "path": "screenshots/debe/frames/slice-031-ev3-002250000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 补强车队并连续推关 (Advance the Convoy)",
+        "start": 2100.0,
+        "end": 2577.321995
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 补强车队并连续推关 (Advance the Convoy)\n把英雄、载具和经营所得投入四人编队，挑战到第五十关。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 提升英雄和载具，组成四人队再出发",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 公路护航推关（调教车辆、提升英雄，再连续推进到四十余关）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "四个英雄位同时出战",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "37:30 第 35 关出战战力 134,885。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "队伍补强和新增席位形成一次变化，随后又进入连续过关"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "开始时多个养成页，随后长时间战斗。战力提升，阵容从三人扩到四人。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-031-ev1-002120000.jpg",
+          "note": "35:20.0 提升凯西迪英雄等级"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-031-ev2-002152000.jpg",
+          "note": "35:52.0 车辆变速箱调教"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-031-ev3-002250000.jpg",
+          "note": "37:30.0 四名英雄参与第三十五关"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 32,
+      "start": 2400.0,
+      "end": 2577.321995,
+      "main_frame": {
+        "timestamp": 2488.6609975,
+        "path": "screenshots/debe/frames/slice-032-main-002488661.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2514.0,
+          "path": "screenshots/debe/frames/slice-032-ev1-002514000.jpg"
+        },
+        {
+          "timestamp": 2530.0,
+          "path": "screenshots/debe/frames/slice-032-ev2-002530000.jpg"
+        },
+        {
+          "timestamp": 2575.0,
+          "path": "screenshots/debe/frames/slice-032-ev3-002575000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 补强车队并连续推关 (Advance the Convoy)",
+        "start": 2100.0,
+        "end": 2577.321995
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 补强车队并连续推关 (Advance the Convoy)\n把英雄、载具和经营所得投入四人编队，挑战到第五十关。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 打通第五十关并回镇",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 公路护航推关（按相同阵容持续推进，领取首领奖励并回看晋升进度）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "42:57 镇内战力 211,532，上位之路 6 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "第五十关出现德拉尼家族头目，结算后回到镇内。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "关卡数到达整十节点，主要回报是胜利、声望和可见的身份进度"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "四人队反复使用同类技能和自动续关。头目名牌、第五十关胜利及晋升条留下明确终点。"
+      },
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "frame": "screenshots/debe/frames/slice-032-ev1-002514000.jpg",
+          "note": "41:54.0 第五十关出现德拉尼家族头目"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-032-ev2-002530000.jpg",
+          "note": "42:10.0 第五十关胜利结算"
+        },
+        {
+          "frame": "screenshots/debe/frames/slice-032-ev3-002575000.jpg",
+          "note": "42:55.0 尾段回看上位之路六级进度"
+        }
+      ],
+      "open_questions": [
+        "录像止于 42:57；正式 SLG 世界地图的开放时机超出本次观察范围。"
+      ]
+    }
+  ],
+  "global_curves": {
+    "scale": {
+      "min": 0,
+      "max": 5
+    },
+    "points": [
+      {
+        "start": 0.0,
+        "end": 60.0,
+        "emotion": {
+          "narrative_score": 2.8,
+          "supporting_score": 2.9,
+          "intensity": 2.8,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency"
+          ],
+          "event": "平静通话被封路打断",
+          "reason": "科尔接到博的电话，警方要求他靠边停车，他选择继续前进。"
+        },
+        "experience": {
+          "score": 1.2,
+          "basis": {
+            "gameplay_concentration": "先等待加载，再观看短片",
+            "feedback_density": "角色通话交代人物与方向",
+            "goal_challenge": "认清追逐双方",
+            "interruption": "游戏启动图和载入持续较久"
+          },
+          "summary": "认清追逐双方。游戏启动图和载入持续较久。",
+          "progression_pull": {
+            "score": 1.8,
+            "reason": "开场公路追逐演出"
+          },
+          "repetition_context": {
+            "loop_family_id": "",
+            "variation": "full_break",
+            "reason": "目睹封路与追逐。先等待加载，再观看短片。"
+          },
+          "effective_score": 1.4,
+          "adjustments": {
+            "progression_bonus": 0.2,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 0
+          }
+        }
+      },
+      {
+        "start": 60.0,
+        "end": 120.0,
+        "emotion": {
+          "narrative_score": 3.5,
+          "supporting_score": 4.1,
+          "intensity": 3.7,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency",
+            "relief"
+          ],
+          "event": "刚学会的变道与加速紧接一次飞跃演出",
+          "reason": "追车贴近后，科尔飞跃障碍，追车落在身后。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "注意力集中在车道和障碍",
+            "feedback_density": "速度表、擦车和加速尾焰即时回应操作",
+            "goal_challenge": "避障并摆脱追车",
+            "interruption": "后段由演出接管"
+          },
+          "summary": "避障并摆脱追车。后段由演出接管。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "首次横移和加速提示"
+          },
+          "repetition_context": {
+            "loop_family_id": "drive",
+            "variation": "full_break",
+            "reason": "左右滑动、躲避路障并加速。注意力集中在车道和障碍。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 120.0,
+        "end": 180.0,
+        "emotion": {
+          "narrative_score": 3.2,
+          "supporting_score": 3.6,
+          "intensity": 3.3,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat"
+          ],
+          "event": "会合画面把独自逃离转为共同追车",
+          "reason": "科尔与同伴会合，发现经过的车队，随后一同追击。"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "先看会合，再持续锁定车辆",
+            "feedback_density": "弹量下降、换弹和命中反馈清晰",
+            "goal_challenge": "适应从驾驶者到射手的变化",
+            "interruption": "上下车与过场短暂中断瞄准"
+          },
+          "summary": "适应从驾驶者到射手的变化。上下车与过场短暂中断瞄准。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "按住拖动瞄准、弹匣与装填"
+          },
+          "repetition_context": {
+            "loop_family_id": "shoot",
+            "variation": "full_break",
+            "reason": "从骑行切换为后座瞄准射击。先看会合，再持续锁定车辆。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 180.0,
+        "end": 240.0,
+        "emotion": {
+          "narrative_score": 3.0,
+          "supporting_score": 4.3,
+          "intensity": 3.4,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency"
+          ],
+          "event": "瞄准移动目标的基础上增加蓄势明显的爆炸反馈",
+          "reason": "对方派车阻拦，科尔和同伴清除追兵后返回小镇。"
+        },
+        "experience": {
+          "score": 4.3,
+          "basis": {
+            "gameplay_concentration": "敌车接连进入画面，操作连续",
+            "feedback_density": "爆炸、飞散部件和目标消失直接可见",
+            "goal_challenge": "需要在多车和路障之间找对目标",
+            "interruption": "末段加载回镇"
+          },
+          "summary": "需要在多车和路障之间找对目标。末段加载回镇。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "标记目标和投掷道具"
+          },
+          "repetition_context": {
+            "loop_family_id": "shoot",
+            "variation": "partial_break",
+            "reason": "追踪移动目标并对标记车辆使用投掷道具。敌车接连进入画面，操作连续。"
+          },
+          "effective_score": 4.8,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 240.0,
+        "end": 300.0,
+        "emotion": {
+          "narrative_score": 3.8,
+          "supporting_score": 3.4,
+          "intensity": 3.8,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "此前的车队任务换来帮派身份",
+          "reason": "科尔带封条归来，杰森确认货物与账目无误，允许他正式加入灰烬之子。"
+        },
+        "experience": {
+          "score": 2.7,
+          "basis": {
+            "gameplay_concentration": "主要观看回镇与身份说明",
+            "feedback_density": "正式认可、背章和晋升路线同时出现",
+            "goal_challenge": "理解身份能开启哪些权力",
+            "interruption": "过场和长对白占比较高"
+          },
+          "summary": "理解身份能开启哪些权力。过场和长对白占比较高。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "帮派身份、声望和晋升路线预览"
+          },
+          "repetition_context": {
+            "loop_family_id": "rank",
+            "variation": "full_break",
+            "reason": "查看上位之路和背章。主要观看回镇与身份说明。"
+          },
+          "effective_score": 3.2,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 300.0,
+        "end": 360.0,
+        "emotion": {
+          "narrative_score": 2.8,
+          "supporting_score": 3.4,
+          "intensity": 3.0,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "帮派认可转成可经营的实际地点",
+          "reason": "博为科尔争取管理改装店的机会，要求他先证明能力。"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "从身份页沿任务定位到镇上店面",
+            "feedback_density": "建筑亮起、显示等级和升级效果",
+            "goal_challenge": "把声望条件与经营权对应起来",
+            "interruption": "章节页与店内介绍交替"
+          },
+          "summary": "把声望条件与经营权对应起来。章节页与店内介绍交替。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "章节任务与店铺设施升级"
+          },
+          "repetition_context": {
+            "loop_family_id": "city",
+            "variation": "full_break",
+            "reason": "领身份奖励、接管店铺并升设施。从身份页沿任务定位到镇上店面。"
+          },
+          "effective_score": 4.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 360.0,
+        "end": 420.0,
+        "emotion": {
+          "narrative_score": 4.0,
+          "supporting_score": 3.6,
+          "intensity": 4.0,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency"
+          ],
+          "event": "修车收尾被仓库被炸的消息打断，车辆成长有了眼前用途",
+          "reason": "博报告帮派仓库爆炸；杰森确认德拉尼动手，并要求科尔先强化车辆。"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "先修车，再在镇内接触能提供载具的人",
+            "feedback_density": "修车完成、爆炸插图和反击清单相继出现",
+            "goal_challenge": "取得改装件以便重返公路",
+            "interruption": "多个对话窗口"
+          },
+          "summary": "取得改装件以便重返公路。多个对话窗口。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "修复工序、对话选项和反击任务"
+          },
+          "repetition_context": {
+            "loop_family_id": "grow",
+            "variation": "full_break",
+            "reason": "修车并洽谈取得可拆解载具。先修车，再在镇内接触能提供载具的人。"
+          },
+          "effective_score": 4.3,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 420.0,
+        "end": 480.0,
+        "emotion": {
+          "narrative_score": 2.5,
+          "supporting_score": 3.8,
+          "intensity": 2.9,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "公路驾驶从脱逃变成与具名对手争夺车辆",
+          "reason": "萨曼莎提出跑完比赛即可交车，另给下注选项。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "起跑后持续观察对手与车道",
+            "feedback_density": "第一与第二名反复切换",
+            "goal_challenge": "需要保持速度并完成超越",
+            "interruption": "比赛前有任务对白和倒数"
+          },
+          "summary": "需要保持速度并完成超越。比赛前有任务对白和倒数。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "有实时名次的竞速任务"
+          },
+          "repetition_context": {
+            "loop_family_id": "drive",
+            "variation": "partial_break",
+            "reason": "起跑、避让车辆并加速超越。起跑后持续观察对手与车道。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 480.0,
+        "end": 540.0,
+        "emotion": {
+          "narrative_score": 2.2,
+          "supporting_score": 4.0,
+          "intensity": 2.7,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "中途掉到第二后反超，第一名结算直接给出部件",
+          "reason": "萨曼莎的竞速约定兑现。"
+        },
+        "experience": {
+          "score": 4.3,
+          "basis": {
+            "gameplay_concentration": "围绕同一名次目标连续驾驶",
+            "feedback_density": "名次与速度同步变化，终点显示第一",
+            "goal_challenge": "追回领先并保住终点名次",
+            "interruption": "结算后返回镇内"
+          },
+          "summary": "追回领先并保住终点名次。结算后返回镇内。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "追回领先并保住终点名次"
+          },
+          "repetition_context": {
+            "loop_family_id": "drive",
+            "variation": "reinforcement",
+            "reason": "利用加速追回名次并冲线。围绕同一名次目标连续驾驶。"
+          },
+          "effective_score": 4.8,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 540.0,
+        "end": 600.0,
+        "emotion": {
+          "narrative_score": 1.7,
+          "supporting_score": 3.6,
+          "intensity": 2.3,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "赢来的车辆与部件进入实际装配流程",
+          "reason": "科尔完成反击准备，再次进入公路战。"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "从拆车场景转到一个明确部件槽",
+            "feedback_density": "部件属性对比、替换按钮和任务勾选形成回馈",
+            "goal_challenge": "把竞速所得转成车辆提升",
+            "interruption": "车库和章节面板切换频繁"
+          },
+          "summary": "把竞速所得转成车辆提升。车库和章节面板切换频繁。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "车库部位与发动机替换"
+          },
+          "repetition_context": {
+            "loop_family_id": "grow",
+            "variation": "partial_break",
+            "reason": "进入车库安装部件，再出发反击。从拆车场景转到一个明确部件槽。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 600.0,
+        "end": 660.0,
+        "emotion": {
+          "narrative_score": 1.5,
+          "supporting_score": 3.6,
+          "intensity": 2.1,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat"
+          ],
+          "event": "操作熟悉，战斗压力主要来自移动目标",
+          "reason": "攻击回到开场已经学过的追击方式。"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "长时间跟随敌车射击",
+            "feedback_density": "弹匣、命中和目标提示持续出现",
+            "goal_challenge": "清除剩余敌人",
+            "interruption": "道路和敌车形态多次重复"
+          },
+          "summary": "清除剩余敌人。道路和敌车形态多次重复。",
+          "progression_pull": {
+            "score": 3.5,
+            "reason": "清除剩余敌人"
+          },
+          "repetition_context": {
+            "loop_family_id": "shoot",
+            "variation": "reinforcement",
+            "reason": "在车流中继续瞄准敌人。长时间跟随敌车射击。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 660.0,
+        "end": 720.0,
+        "emotion": {
+          "narrative_score": 2.3,
+          "supporting_score": 3.6,
+          "intensity": 2.7,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "首章收束后，下一阶段的目标转为招揽人手",
+          "reason": "杰森在俱乐部布置新的发展目标。"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "战斗收尾接到晋升和章节开启",
+            "feedback_density": "三级身份奖励和第二章封面明确分段",
+            "goal_challenge": "满足下一组成员条件",
+            "interruption": "晋升、章节、建筑之间切换"
+          },
+          "summary": "满足下一组成员条件。晋升、章节、建筑之间切换。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "第二章与新经营地点"
+          },
+          "repetition_context": {
+            "loop_family_id": "rank",
+            "variation": "partial_break",
+            "reason": "领奖达到身份三级，接管废车场。战斗收尾接到晋升和章节开启。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 720.0,
+        "end": 780.0,
+        "emotion": {
+          "narrative_score": 2.0,
+          "supporting_score": 3.2,
+          "intensity": 2.4,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "同一条公路再次出现，这次奖励目标变成招人",
+          "reason": "候选成员要求科尔用比赛证明自己。"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "先查看属性门槛，再转回驾驶",
+            "feedback_density": "调教前后数值并列，任务引出比赛",
+            "goal_challenge": "将车库成长用在新招募条件上",
+            "interruption": "菜单与赛事加载占去一段"
+          },
+          "summary": "将车库成长用在新招募条件上。菜单与赛事加载占去一段。",
+          "progression_pull": {
+            "score": 3.7,
+            "reason": "成员档案和零件调教"
+          },
+          "repetition_context": {
+            "loop_family_id": "grow",
+            "variation": "partial_break",
+            "reason": "调教传动部件后接受竞速挑战。先查看属性门槛，再转回驾驶。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 780.0,
+        "end": 840.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.6,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "同一路段和加速方式再次出现，中途跌速形成局部挑战",
+          "reason": "速度跌到 42，随后排名回到第一"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "持续操作直至终点",
+            "feedback_density": "速度跌到 42，随后排名回到第一",
+            "goal_challenge": "恢复速度、追回对手",
+            "interruption": "沿用首场竞速的道路和反馈"
+          },
+          "summary": "恢复速度、追回对手。沿用首场竞速的道路和反馈。",
+          "progression_pull": {
+            "score": 3.4,
+            "reason": "恢复速度、追回对手"
+          },
+          "repetition_context": {
+            "loop_family_id": "drive",
+            "variation": "reinforcement",
+            "reason": "跌速后追回名次并冲线。持续操作直至终点。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 840.0,
+        "end": 900.0,
+        "emotion": {
+          "narrative_score": 2.9,
+          "supporting_score": 3.8,
+          "intensity": 3.2,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "先得到经营人手，再得到能上阵的新英雄",
+          "reason": "斯宾塞主动要求加入，科尔让他一起行动。"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "招人、查看档案和接任务连续发生",
+            "feedback_density": "职员卡与斯宾塞英雄卡可辨",
+            "goal_challenge": "理解职员派驻和战斗上阵的差别",
+            "interruption": "岗位档案和晋升界面交替"
+          },
+          "summary": "理解职员派驻和战斗上阵的差别。岗位档案和晋升界面交替。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "职员与可上阵英雄分开呈现"
+          },
+          "repetition_context": {
+            "loop_family_id": "grow",
+            "variation": "partial_break",
+            "reason": "查看废车场岗位，在镇上接触新成员。招人、查看档案和接任务连续发生。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 900.0,
+        "end": 960.0,
+        "emotion": {
+          "narrative_score": 3.4,
+          "supporting_score": 4.2,
+          "intensity": 3.6,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "同是公路战，玩家首次由直接控车转为指挥车队",
+          "reason": "公路交火后，杰森宣布与德拉尼的战争已经开始。"
+        },
+        "experience": {
+          "score": 4.3,
+          "basis": {
+            "gameplay_concentration": "在阵位、技能和战场之间建立对应",
+            "feedback_density": "技能命中后开晋升奖励，获得边疆·滑翔者",
+            "goal_challenge": "学会用队员与载具通过新型关卡",
+            "interruption": "穿插上位之路和第三章封面"
+          },
+          "summary": "学会用队员与载具通过新型关卡。穿插上位之路和第三章封面。",
+          "progression_pull": {
+            "score": 4.6,
+            "reason": "特殊关卡、快捷上阵、英雄技与第三章"
+          },
+          "repetition_context": {
+            "loop_family_id": "convoy",
+            "variation": "full_break",
+            "reason": "部署斯宾塞、释放技能，再领取载具。在阵位、技能和战场之间建立对应。"
+          },
+          "effective_score": 4.9,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 960.0,
+        "end": 1020.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.5,
+          "intensity": 1.1,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "特殊关教学变成可重复推进的正式关卡",
+          "reason": "伤害数字与关卡胜利能连续对照"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "相邻关卡重复部署同一位英雄",
+            "feedback_density": "伤害数字与关卡胜利能连续对照",
+            "goal_challenge": "第三关对方显示战力超过己方",
+            "interruption": "各关之间短暂结算"
+          },
+          "summary": "第三关对方显示战力超过己方。各关之间短暂结算。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "护航关卡编号与下一关入口"
+          },
+          "repetition_context": {
+            "loop_family_id": "convoy",
+            "variation": "partial_break",
+            "reason": "连续编队、释放技能、结算。相邻关卡重复部署同一位英雄。"
+          },
+          "effective_score": 4.3,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1020.0,
+        "end": 1080.0,
+        "emotion": {
+          "narrative_score": 3.0,
+          "supporting_score": 3.8,
+          "intensity": 3.2,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "阵容扩张让第五关同时成为找人的节点",
+          "reason": "伊莱加入；第五关结束时马特奥出面，对话转向情报。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "从单人转为双人技能操作",
+            "feedback_density": "新英雄卡、双阵位与具名角色连续出现",
+            "goal_challenge": "验证第二位队员的实际作用",
+            "interruption": "回镇招募后再次加载"
+          },
+          "summary": "验证第二位队员的实际作用。回镇招募后再次加载。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "双英雄阵容"
+          },
+          "repetition_context": {
+            "loop_family_id": "convoy",
+            "variation": "partial_break",
+            "reason": "让第二位英雄上阵并完成第五关。从单人转为双人技能操作。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1080.0,
+        "end": 1140.0,
+        "emotion": {
+          "narrative_score": 3.7,
+          "supporting_score": 4.0,
+          "intensity": 3.8,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency"
+          ],
+          "event": "剧情让原有避障操作有了新目标，需要主动靠近车流",
+          "reason": "科尔让伊莱开车带马特奥兜一圈，马特奥被固定在车身上。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "任务以车辆距离和进度条给反馈",
+            "feedback_density": "靠近车流后目标百分比上升",
+            "goal_challenge": "兼顾靠近与躲避碰撞",
+            "interruption": "前段由谷仓演出接管"
+          },
+          "summary": "兼顾靠近与躲避碰撞。前段由谷仓演出接管。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "汽车驾驶与恐吓进度条"
+          },
+          "repetition_context": {
+            "loop_family_id": "drive",
+            "variation": "partial_break",
+            "reason": "从护航切换到汽车驾驶，用近距离会车推进目标。任务以车辆距离和进度条给反馈。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1140.0,
+        "end": 1200.0,
+        "emotion": {
+          "narrative_score": 3.7,
+          "supporting_score": 4.2,
+          "intensity": 3.9,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "urgency",
+            "relief"
+          ],
+          "event": "任务条结束后立刻进入审问，操作结果被人物回应",
+          "reason": "马特奥答应开口，回到谷仓后科尔追问谁出卖了俱乐部。"
+        },
+        "experience": {
+          "score": 4.2,
+          "basis": {
+            "gameplay_concentration": "驾驶目标单一，进度直接可见",
+            "feedback_density": "进度满值，马特奥改口并回到谷仓",
+            "goal_challenge": "维持距离以积累最后一段进度",
+            "interruption": "驾车结束后转为观看对白"
+          },
+          "summary": "维持距离以积累最后一段进度。驾车结束后转为观看对白。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "维持距离以积累最后一段进度"
+          },
+          "repetition_context": {
+            "loop_family_id": "drive",
+            "variation": "reinforcement",
+            "reason": "连续擦近车辆直至 100%。驾驶目标单一，进度直接可见。"
+          },
+          "effective_score": 4.7,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1200.0,
+        "end": 1260.0,
+        "emotion": {
+          "narrative_score": 4.4,
+          "supporting_score": 3.5,
+          "intensity": 4.4,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "urgency"
+          ],
+          "event": "仓库遇袭第一次有了具体内应，下一次出车有了明确对象",
+          "reason": "马特奥指认比利收钱泄露运货人与路线，杰森让科尔追查带货离镇的比利。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "先读证词再回镇提升队员",
+            "feedback_density": "新目标与伊莱面板交替出现",
+            "goal_challenge": "把情报推进条件与队伍战力接起来",
+            "interruption": "汇报、载入和养成界面切换"
+          },
+          "summary": "把情报推进条件与队伍战力接起来。汇报、载入和养成界面切换。",
+          "progression_pull": {
+            "score": 4.4,
+            "reason": "英雄等级培养入口"
+          },
+          "repetition_context": {
+            "loop_family_id": "grow",
+            "variation": "partial_break",
+            "reason": "汇报情报并提升伊莱。先读证词再回镇提升队员。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1260.0,
+        "end": 1320.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.3,
+          "intensity": 1.0,
+          "valence": "neutral",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "主线已给出追查动机，画面重心回到数值战斗",
+          "reason": "等级编号与两侧战力不断更新"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "同一对英雄反复出战",
+            "feedback_density": "等级编号与两侧战力不断更新",
+            "goal_challenge": "持续取胜以接近标记目标",
+            "interruption": "同类高速路战斗重复"
+          },
+          "summary": "持续取胜以接近标记目标。同类高速路战斗重复。",
+          "progression_pull": {
+            "score": 3.7,
+            "reason": "持续取胜以接近标记目标"
+          },
+          "repetition_context": {
+            "loop_family_id": "convoy",
+            "variation": "reinforcement",
+            "reason": "双人队沿公路连续交战。同一对英雄反复出战。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1320.0,
+        "end": 1380.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "第十关的具名敌人给普通护航关增加一个阶段终点",
+          "reason": "胜利结算后立即出现新的敌方名牌"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "数场战斗集中到首领条",
+            "feedback_density": "胜利结算后立即出现新的敌方名牌",
+            "goal_challenge": "赢下关键关卡以触发后续剧情",
+            "interruption": "先经过多场常规战斗"
+          },
+          "summary": "赢下关键关卡以触发后续剧情。先经过多场常规战斗。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "带首领血条的节点战斗"
+          },
+          "repetition_context": {
+            "loop_family_id": "convoy",
+            "variation": "partial_break",
+            "reason": "按技能节奏应对具名敌人。数场战斗集中到首领条。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1380.0,
+        "end": 1440.0,
+        "emotion": {
+          "narrative_score": 4.9,
+          "supporting_score": 4.2,
+          "intensity": 4.9,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency"
+          ],
+          "event": "对峙和杰森的疲惫把此前的追击变成一段关于帮派信任的剧情高潮",
+          "reason": "比利承认拿钱并试图交易，科尔持枪面对他；旁白称这是比利最后的话。杰森忆及他加入帮派的过去，随后要求科尔扩大生意、招可信的人。"
+        },
+        "experience": {
+          "score": 2.6,
+          "basis": {
+            "gameplay_concentration": "大部分时间在观看对峙和事后对白",
+            "feedback_density": "谈判、持枪和转述最后的话形成完整结果",
+            "goal_challenge": "理解科尔为何转回招人与经营",
+            "interruption": "较长时间由演出接管"
+          },
+          "summary": "理解科尔为何转回招人与经营。较长时间由演出接管。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "理解科尔为何转回招人与经营"
+          },
+          "repetition_context": {
+            "loop_family_id": "",
+            "variation": "full_break",
+            "reason": "经历路边对峙，再向杰森汇报。大部分时间在观看对峙和事后对白。"
+          },
+          "effective_score": 3.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 0
+          }
+        }
+      },
+      {
+        "start": 1440.0,
+        "end": 1500.0,
+        "emotion": {
+          "narrative_score": 1.6,
+          "supporting_score": 3.3,
+          "intensity": 2.1,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "重大剧情收尾后，短时间切回连续领取与升级",
+          "reason": "杰森交代的扩大生意开始落到街区设施。"
+        },
+        "experience": {
+          "score": 3.3,
+          "basis": {
+            "gameplay_concentration": "奖励和设施升级交替",
+            "feedback_density": "新车展示与店铺升二级直接可见",
+            "goal_challenge": "补经营前置以继续晋升",
+            "interruption": "特惠弹窗和多个设施面板打断连续操作"
+          },
+          "summary": "补经营前置以继续晋升。特惠弹窗和多个设施面板打断连续操作。",
+          "progression_pull": {
+            "score": 3.6,
+            "reason": "免费内测特惠、红石·蝎与主街店铺"
+          },
+          "repetition_context": {
+            "loop_family_id": "city",
+            "variation": "partial_break",
+            "reason": "获取新载具并提升主街店铺与废车场。奖励和设施升级交替。"
+          },
+          "effective_score": 3.7,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1500.0,
+        "end": 1560.0,
+        "emotion": {
+          "narrative_score": 2.1,
+          "supporting_score": 3.4,
+          "intensity": 2.5,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "招募回报与身份提升再次汇合",
+          "reason": "马尔科姆愿意为店铺做事，科尔继续争取管理权。"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "依次招人、派驻和晋升",
+            "feedback_density": "成员卡、五级徽章、加油站目标相继出现",
+            "goal_challenge": "让声望和设施相互满足开启条件",
+            "interruption": "需要跨多个菜单"
+          },
+          "summary": "让声望和设施相互满足开启条件。需要跨多个菜单。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "加油站开放"
+          },
+          "repetition_context": {
+            "loop_family_id": "rank",
+            "variation": "partial_break",
+            "reason": "谈妥条件、分配人员，再晋升。依次招人、派驻和晋升。"
+          },
+          "effective_score": 4.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1560.0,
+        "end": 1620.0,
+        "emotion": {
+          "narrative_score": 3.8,
+          "supporting_score": 3.4,
+          "intensity": 3.8,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "urgency"
+          ],
+          "event": "被绑者与玩家之前赛过车，第二条救援线由熟人发起",
+          "reason": "斯宾塞报告平民遇袭；博认出萨曼莎，解释此前德拉尼试图借用卡特家的农场。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "听完任务后继续处理多处经营升级",
+            "feedback_density": "人物线索、设施进度和新增任务并列",
+            "goal_challenge": "先补城内成长条件，再出发追人",
+            "interruption": "在叙事与相似设施面板间往返"
+          },
+          "summary": "先补城内成长条件，再出发追人。在叙事与相似设施面板间往返。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "加油站内部设施"
+          },
+          "repetition_context": {
+            "loop_family_id": "city",
+            "variation": "partial_break",
+            "reason": "升级加油站及主街店铺的设施。听完任务后继续处理多处经营升级。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1620.0,
+        "end": 1680.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.7,
+          "intensity": 1.1,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "英雄成长与新的护航阶段接上",
+          "reason": "三张头像并列，胜利页有自动前往下一关"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "培养之后立即编队战斗",
+            "feedback_density": "三张头像并列，胜利页有自动前往下一关",
+            "goal_challenge": "验证新成员加入后的强度",
+            "interruption": "先经过奖励页"
+          },
+          "summary": "验证新成员加入后的强度。先经过奖励页。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "三人出战、自动前往下一关选项"
+          },
+          "repetition_context": {
+            "loop_family_id": "grow",
+            "variation": "partial_break",
+            "reason": "升级新英雄并部署第三位成员。培养之后立即编队战斗。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1680.0,
+        "end": 1740.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.1,
+          "intensity": 0.9,
+          "valence": "neutral",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "结算与下一关衔接更快，玩家需要重新部署的次数减少",
+          "reason": "关卡编号、技能亮起及奖励高频出现"
+        },
+        "experience": {
+          "score": 3.1,
+          "basis": {
+            "gameplay_concentration": "多场战斗沿相同路径展开",
+            "feedback_density": "关卡编号、技能亮起及奖励高频出现",
+            "goal_challenge": "维持连续取胜",
+            "interruption": "胜利后自动倒计时反复出现"
+          },
+          "summary": "维持连续取胜。胜利后自动倒计时反复出现。",
+          "progression_pull": {
+            "score": 3.7,
+            "reason": "双倍速与自动续关在本段连续可见"
+          },
+          "repetition_context": {
+            "loop_family_id": "convoy",
+            "variation": "reinforcement",
+            "reason": "在倍速下通过多个编号关卡。多场战斗沿相同路径展开。"
+          },
+          "effective_score": 3.5,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1740.0,
+        "end": 1800.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.6,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "具名首领提供短暂变化，关后回到熟悉的推进方式",
+          "reason": "首领血条和第二十一关形成明确进展"
+        },
+        "experience": {
+          "score": 3.2,
+          "basis": {
+            "gameplay_concentration": "主要观察倍速下的交火",
+            "feedback_density": "首领血条和第二十一关形成明确进展",
+            "goal_challenge": "通过整数关节点",
+            "interruption": "技能与胜利表现重复"
+          },
+          "summary": "通过整数关节点。技能与胜利表现重复。",
+          "progression_pull": {
+            "score": 3.6,
+            "reason": "通过整数关节点"
+          },
+          "repetition_context": {
+            "loop_family_id": "convoy",
+            "variation": "reinforcement",
+            "reason": "沿用三人队打编号首领。主要观察倍速下的交火。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1800.0,
+        "end": 2100.0,
+        "emotion": {
+          "narrative_score": 4.0,
+          "supporting_score": 4.2,
+          "intensity": 4.1,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "早期竞速对手在救援线收束时成为第四位队员",
+          "reason": "第 30 关后萨曼莎主动加入，也愿为车队带路；回镇弹出新英雄与载具。"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "前段连续推关，后段处理招募与建筑",
+            "feedback_density": "具名角色回归，新车和经营设施都有可见变化",
+            "goal_challenge": "把已完成的救援目标转成队伍扩充",
+            "interruption": "回城有较长的游戏内载入"
+          },
+          "summary": "把已完成的救援目标转成队伍扩充。回城有较长的游戏内载入。",
+          "progression_pull": {
+            "score": 4.5,
+            "reason": "萨曼莎成为可上阵英雄，新增越野车"
+          },
+          "repetition_context": {
+            "loop_family_id": "grow",
+            "variation": "partial_break",
+            "reason": "通过第三十关，接纳新队员，再回城升级。前段连续推关，后段处理招募与建筑。"
+          },
+          "effective_score": 4.3,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2100.0,
+        "end": 2400.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "队伍补强和新增席位形成一次变化，随后又进入连续过关",
+          "reason": "战力提升，阵容从三人扩到四人"
+        },
+        "experience": {
+          "score": 3.2,
+          "basis": {
+            "gameplay_concentration": "开始时多个养成页，随后长时间战斗",
+            "feedback_density": "战力提升，阵容从三人扩到四人",
+            "goal_challenge": "验证培养结果并推进关卡",
+            "interruption": "后半段结算与出战重复"
+          },
+          "summary": "验证培养结果并推进关卡。后半段结算与出战重复。",
+          "progression_pull": {
+            "score": 3.6,
+            "reason": "四个英雄位同时出战"
+          },
+          "repetition_context": {
+            "loop_family_id": "convoy",
+            "variation": "partial_break",
+            "reason": "调教车辆、提升英雄，再连续推进到四十余关。开始时多个养成页，随后长时间战斗。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2400.0,
+        "end": 2577.321995,
+        "emotion": {
+          "narrative_score": 1.8,
+          "supporting_score": 3.8,
+          "intensity": 2.4,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "关卡数到达整十节点，主要回报是胜利、声望和可见的身份进度",
+          "reason": "第五十关出现德拉尼家族头目，结算后回到镇内。"
+        },
+        "experience": {
+          "score": 2.9,
+          "basis": {
+            "gameplay_concentration": "四人队反复使用同类技能和自动续关",
+            "feedback_density": "头目名牌、第五十关胜利及晋升条留下明确终点",
+            "goal_challenge": "持续推进到阶段首领",
+            "interruption": "重复战斗与结算的比重较高"
+          },
+          "summary": "持续推进到阶段首领。重复战斗与结算的比重较高。",
+          "progression_pull": {
+            "score": 3.5,
+            "reason": "持续推进到阶段首领"
+          },
+          "repetition_context": {
+            "loop_family_id": "convoy",
+            "variation": "reinforcement",
+            "reason": "按相同阵容持续推进，领取首领奖励并回看晋升进度。四人队反复使用同类技能和自动续关。"
+          },
+          "effective_score": 3.3,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      }
+    ],
+    "experience_model": {
+      "version": "progression-repetition-v1",
+      "parameters": {
+        "progression_weight": 0.6,
+        "penalty_step": 0.2,
+        "penalty_cap": 1.2,
+        "partial_recovery": 2
+      }
+    }
+  },
+  "global_loops": {
+    "scope": {
+      "start": 0,
+      "end": 2577.321995,
+      "end_label": "第五十关胜利，回镇查看晋升进度",
+      "outside_exit_label": "录屏结束"
+    },
+    "macro_loops": [
+      {
+        "id": "settlement",
+        "title": "俱乐部与街区经营",
+        "summary": "用声望提升身份，并解锁新的店铺和岗位。",
+        "accent": "settlement"
+      },
+      {
+        "id": "expedition",
+        "title": "公路行动",
+        "summary": "从直接驾驶、追击过渡到编队护航。",
+        "accent": "expedition"
+      },
+      {
+        "id": "hero_growth",
+        "title": "车队养成",
+        "summary": "招募成员、改造载具，把成长投入下一趟公路行动。",
+        "accent": "hero_growth"
+      }
+    ],
+    "loop_families": [
+      {
+        "id": "drive",
+        "title": "公路驾驶与竞速",
+        "summary": "通过横移、避障和加速完成道路目标。",
+        "accent": "expedition_progression"
+      },
+      {
+        "id": "shoot",
+        "title": "公路追击",
+        "summary": "瞄准车队目标，结合射击与投掷完成追击。",
+        "accent": "heating_boost"
+      },
+      {
+        "id": "city",
+        "title": "店铺建设与派驻",
+        "summary": "接手经营点、升级设施、满足成员条件并派驻。",
+        "accent": "building_growth"
+      },
+      {
+        "id": "rank",
+        "title": "声望与身份晋升",
+        "summary": "完成章节或成员条件积累声望，晋升后领取新内容。",
+        "accent": "law_system"
+      },
+      {
+        "id": "grow",
+        "title": "英雄与载具培养",
+        "summary": "收编队员，安装或调教零件，把战力带入编队。",
+        "accent": "hero_growth"
+      },
+      {
+        "id": "convoy",
+        "title": "公路护航推关",
+        "summary": "部署队员和车辆，触发技能，领取战果并接续下关。",
+        "accent": "building_production"
+      }
+    ],
+    "nodes": [
+      {
+        "type": "transition",
+        "id": "la1",
+        "title": "科尔遭遇公路封锁",
+        "summary": "片头先以封路和追车建立动机，然后才出现驾驶提示。",
+        "slice_indices": [
+          0
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-000-ev1-000017000.jpg",
+          "screenshots/debe/frames/slice-000-ev2-000048000.jpg",
+          "screenshots/debe/frames/slice-000-ev3-000059000.jpg"
+        ]
+      },
+      {
+        "type": "micro_loop",
+        "id": "la2",
+        "title": "第一次摆脱追车",
+        "summary": "摩托飞跃障碍，与追车拉开距离",
+        "slice_indices": [
+          1
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-001-ev1-000069000.jpg",
+          "screenshots/debe/frames/slice-001-ev2-000069500.jpg",
+          "screenshots/debe/frames/slice-001-ev3-000071000.jpg"
+        ],
+        "motivation": "科尔的去路被封，需要摆脱追车",
+        "behaviors": [
+          "跟随手势左右变道、避让路障并加速"
+        ],
+        "reward": "摩托飞跃障碍，与追车拉开距离",
+        "next_motivation": "赶去与同伴会合",
+        "loop_family_id": "drive",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la3",
+        "title": "截住公路车队",
+        "summary": "敌车被击退，科尔和博返回镇上",
+        "slice_indices": [
+          2,
+          3
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-002-ev1-000130000.jpg",
+          "screenshots/debe/frames/slice-002-ev2-000150000.jpg",
+          "screenshots/debe/frames/slice-002-ev3-000156000.jpg",
+          "screenshots/debe/frames/slice-003-ev1-000194000.jpg",
+          "screenshots/debe/frames/slice-003-ev2-000209000.jpg",
+          "screenshots/debe/frames/slice-003-ev3-000214000.jpg"
+        ],
+        "motivation": "车队出现，科尔要与同伴共同行动",
+        "behaviors": [
+          "切入后座射击，按住拖动瞄准，再使用投掷道具"
+        ],
+        "reward": "敌车被击退，科尔和博返回镇上",
+        "next_motivation": "向杰森交代货物和封条",
+        "loop_family_id": "shoot",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la4",
+        "title": "获得俱乐部正式身份",
+        "summary": "结束见习、升到二级，获准接手改装店",
+        "slice_indices": [
+          4,
+          5
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-004-ev1-000260000.jpg",
+          "screenshots/debe/frames/slice-004-ev2-000277000.jpg",
+          "screenshots/debe/frames/slice-004-ev3-000294000.jpg",
+          "screenshots/debe/frames/slice-005-ev1-000302000.jpg",
+          "screenshots/debe/frames/slice-005-ev2-000328000.jpg",
+          "screenshots/debe/frames/slice-005-ev3-000337000.jpg"
+        ],
+        "motivation": "会长需要确认这一趟行动的结果",
+        "behaviors": [
+          "交付封条、查看晋升路线并领取背章"
+        ],
+        "reward": "结束见习、升到二级，获准接手改装店",
+        "next_motivation": "证明自己能经营店面",
+        "loop_family_id": "rank",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la5",
+        "title": "开改装店并修回摩托",
+        "summary": "座驾完成维修，收到仓库遇袭消息",
+        "slice_indices": [
+          5,
+          6
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-005-ev1-000302000.jpg",
+          "screenshots/debe/frames/slice-005-ev2-000328000.jpg",
+          "screenshots/debe/frames/slice-005-ev3-000337000.jpg",
+          "screenshots/debe/frames/slice-006-ev1-000371000.jpg",
+          "screenshots/debe/frames/slice-006-ev2-000382000.jpg",
+          "screenshots/debe/frames/slice-006-ev3-000395000.jpg"
+        ],
+        "motivation": "帮派需要一名能维护车辆的负责人",
+        "behaviors": [
+          "接管改装店，投入设施并完成修车"
+        ],
+        "reward": "座驾完成维修，收到仓库遇袭消息",
+        "next_motivation": "寻找能拆解和强化车辆的部件",
+        "loop_family_id": "city",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la6",
+        "title": "第一场正式竞速",
+        "summary": "第一名结算给出货币和零件",
+        "slice_indices": [
+          7,
+          8
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-007-ev1-000427000.jpg",
+          "screenshots/debe/frames/slice-007-ev2-000442000.jpg",
+          "screenshots/debe/frames/slice-007-ev3-000466000.jpg",
+          "screenshots/debe/frames/slice-008-ev1-000503000.jpg",
+          "screenshots/debe/frames/slice-008-ev2-000516000.jpg",
+          "screenshots/debe/frames/slice-008-ev3-000527000.jpg"
+        ],
+        "motivation": "萨曼莎以跑完竞速为交车条件",
+        "behaviors": [
+          "下注选项后起跑，通过加速与超越争夺名次"
+        ],
+        "reward": "第一名结算给出货币和零件",
+        "next_motivation": "把奖励装回摩托",
+        "loop_family_id": "drive",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la7",
+        "title": "装上比赛所得零件",
+        "summary": "装配进度满足反击准备的任务项",
+        "slice_indices": [
+          9
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-009-ev1-000547000.jpg",
+          "screenshots/debe/frames/slice-009-ev2-000563000.jpg",
+          "screenshots/debe/frames/slice-009-ev3-000569000.jpg"
+        ],
+        "motivation": "车辆需要强化才能进入下一轮反击",
+        "behaviors": [
+          "处理废车与部件，在车库比较并替换发动机"
+        ],
+        "reward": "装配进度满足反击准备的任务项",
+        "next_motivation": "回到公路追击",
+        "loop_family_id": "grow",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la8",
+        "title": "完成公路反击",
+        "summary": "公路战胜利，得到货币与材料",
+        "slice_indices": [
+          9,
+          10,
+          11
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-009-ev1-000547000.jpg",
+          "screenshots/debe/frames/slice-009-ev2-000563000.jpg",
+          "screenshots/debe/frames/slice-009-ev3-000569000.jpg",
+          "screenshots/debe/frames/slice-010-ev1-000610000.jpg",
+          "screenshots/debe/frames/slice-010-ev2-000635000.jpg",
+          "screenshots/debe/frames/slice-010-ev3-000655000.jpg",
+          "screenshots/debe/frames/slice-011-ev1-000680000.jpg",
+          "screenshots/debe/frames/slice-011-ev2-000685000.jpg",
+          "screenshots/debe/frames/slice-011-ev3-000700000.jpg"
+        ],
+        "motivation": "帮派需要对仓库遇袭作出回应",
+        "behaviors": [
+          "追赶车辆、持续瞄准带标记的敌人"
+        ],
+        "reward": "公路战胜利，得到货币与材料",
+        "next_motivation": "领取声望并晋升",
+        "loop_family_id": "shoot",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la9",
+        "title": "晋升并开始招人",
+        "summary": "身份三级，进入招兵买马章节",
+        "slice_indices": [
+          11
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-011-ev1-000680000.jpg",
+          "screenshots/debe/frames/slice-011-ev2-000685000.jpg",
+          "screenshots/debe/frames/slice-011-ev3-000700000.jpg"
+        ],
+        "motivation": "第一章经营与反击目标已完成",
+        "behaviors": [
+          "在上位之路领取晋升奖励"
+        ],
+        "reward": "身份三级，进入招兵买马章节",
+        "next_motivation": "开废车场并寻找有专长的职员",
+        "loop_family_id": "rank",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la10",
+        "title": "为废车场招募职员",
+        "summary": "员工卡与废车场岗位出现",
+        "slice_indices": [
+          12,
+          13,
+          14
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-012-ev1-000730000.jpg",
+          "screenshots/debe/frames/slice-012-ev2-000740000.jpg",
+          "screenshots/debe/frames/slice-012-ev3-000760000.jpg",
+          "screenshots/debe/frames/slice-013-ev1-000800000.jpg",
+          "screenshots/debe/frames/slice-013-ev2-000810000.jpg",
+          "screenshots/debe/frames/slice-013-ev3-000835000.jpg",
+          "screenshots/debe/frames/slice-014-ev1-000848000.jpg",
+          "screenshots/debe/frames/slice-014-ev2-000860000.jpg",
+          "screenshots/debe/frames/slice-014-ev3-000894000.jpg"
+        ],
+        "motivation": "候选成员提出以赛车检验科尔",
+        "behaviors": [
+          "调教变速箱，再次完成公路竞速"
+        ],
+        "reward": "员工卡与废车场岗位出现",
+        "next_motivation": "寻找能随车出战的英雄",
+        "loop_family_id": "grow",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la11",
+        "title": "收编斯宾塞",
+        "summary": "获得新英雄斯宾塞",
+        "slice_indices": [
+          14
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-014-ev1-000848000.jpg",
+          "screenshots/debe/frames/slice-014-ev2-000860000.jpg",
+          "screenshots/debe/frames/slice-014-ev3-000894000.jpg"
+        ],
+        "motivation": "镇上的斯宾塞愿意帮忙，公路有战斗需求",
+        "behaviors": [
+          "前往标记地点对话并接纳他"
+        ],
+        "reward": "获得新英雄斯宾塞",
+        "next_motivation": "让新英雄第一次上阵",
+        "loop_family_id": "grow",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la12",
+        "title": "首次部署斯宾塞",
+        "summary": "斯宾塞打退敌人，返回俱乐部",
+        "slice_indices": [
+          15
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-015-ev1-000904000.jpg",
+          "screenshots/debe/frames/slice-015-ev2-000912000.jpg",
+          "screenshots/debe/frames/slice-015-ev3-000946000.jpg"
+        ],
+        "motivation": "试试新队员在公路上的作用",
+        "behaviors": [
+          "把英雄放入格位，发动技能完成特殊关"
+        ],
+        "reward": "斯宾塞打退敌人，返回俱乐部",
+        "next_motivation": "晋升并继续正式护航",
+        "loop_family_id": "convoy",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la13",
+        "title": "晋升四级并领新载具",
+        "summary": "身份四级，获得边疆·滑翔者，第三章开启",
+        "slice_indices": [
+          15
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-015-ev1-000904000.jpg",
+          "screenshots/debe/frames/slice-015-ev2-000912000.jpg",
+          "screenshots/debe/frames/slice-015-ev3-000946000.jpg"
+        ],
+        "motivation": "英雄试战后声望达到晋升条件",
+        "behaviors": [
+          "晋升并接收车辆奖励"
+        ],
+        "reward": "身份四级，获得边疆·滑翔者，第三章开启",
+        "next_motivation": "追击德拉尼的车队",
+        "loop_family_id": "rank",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la14",
+        "title": "连过护航前三关",
+        "summary": "护航前三关的推进被记录",
+        "slice_indices": [
+          16
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-016-ev1-000970000.jpg",
+          "screenshots/debe/frames/slice-016-ev2-000990000.jpg",
+          "screenshots/debe/frames/slice-016-ev3-001003000.jpg"
+        ],
+        "motivation": "沿着公路寻找目标车队",
+        "behaviors": [
+          "单英雄连续布阵、释放技能和结算"
+        ],
+        "reward": "护航前三关的推进被记录",
+        "next_motivation": "再找一名能上阵的队员",
+        "loop_family_id": "convoy",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la15",
+        "title": "收编伊莱",
+        "summary": "获得第二位可上阵英雄",
+        "slice_indices": [
+          16,
+          17
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-016-ev1-000970000.jpg",
+          "screenshots/debe/frames/slice-016-ev2-000990000.jpg",
+          "screenshots/debe/frames/slice-016-ev3-001003000.jpg",
+          "screenshots/debe/frames/slice-017-ev1-001024000.jpg",
+          "screenshots/debe/frames/slice-017-ev2-001057000.jpg",
+          "screenshots/debe/frames/slice-017-ev3-001079000.jpg"
+        ],
+        "motivation": "需要扩充车队阵容",
+        "behaviors": [
+          "回镇与成员接触，接纳伊莱"
+        ],
+        "reward": "获得第二位可上阵英雄",
+        "next_motivation": "验证双人编队",
+        "loop_family_id": "grow",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la16",
+        "title": "双人护航至第五关",
+        "summary": "马特奥出现，进入获取情报的剧情",
+        "slice_indices": [
+          17
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-017-ev1-001024000.jpg",
+          "screenshots/debe/frames/slice-017-ev2-001057000.jpg",
+          "screenshots/debe/frames/slice-017-ev3-001079000.jpg"
+        ],
+        "motivation": "两名英雄可协力追赶目标",
+        "behaviors": [
+          "双人上阵、用技能推进到第五关"
+        ],
+        "reward": "马特奥出现，进入获取情报的剧情",
+        "next_motivation": "让马特奥说出内鬼",
+        "loop_family_id": "convoy",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la17",
+        "title": "开车取得情报",
+        "summary": "马特奥供出比利收钱泄密",
+        "slice_indices": [
+          18,
+          19,
+          20
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-018-ev1-001097000.jpg",
+          "screenshots/debe/frames/slice-018-ev2-001106000.jpg",
+          "screenshots/debe/frames/slice-018-ev3-001130000.jpg",
+          "screenshots/debe/frames/slice-019-ev1-001151000.jpg",
+          "screenshots/debe/frames/slice-019-ev2-001170000.jpg",
+          "screenshots/debe/frames/slice-019-ev3-001198000.jpg",
+          "screenshots/debe/frames/slice-020-ev1-001202000.jpg",
+          "screenshots/debe/frames/slice-020-ev2-001230000.jpg",
+          "screenshots/debe/frames/slice-020-ev3-001240000.jpg"
+        ],
+        "motivation": "马特奥不愿说出谁泄露了路线",
+        "behaviors": [
+          "驾驶汽车，靠近车流推进恐吓百分比，回谷仓追问"
+        ],
+        "reward": "马特奥供出比利收钱泄密",
+        "next_motivation": "向杰森汇报并追查比利",
+        "loop_family_id": "drive",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la18",
+        "title": "追上比利",
+        "summary": "进入路边对峙，科尔将比利最后的话转述给杰森",
+        "slice_indices": [
+          21,
+          22,
+          23
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-021-ev1-001278000.jpg",
+          "screenshots/debe/frames/slice-021-ev2-001290000.jpg",
+          "screenshots/debe/frames/slice-021-ev3-001310000.jpg",
+          "screenshots/debe/frames/slice-022-ev1-001330000.jpg",
+          "screenshots/debe/frames/slice-022-ev2-001360000.jpg",
+          "screenshots/debe/frames/slice-022-ev3-001370000.jpg",
+          "screenshots/debe/frames/slice-023-ev1-001412000.jpg",
+          "screenshots/debe/frames/slice-023-ev2-001421000.jpg",
+          "screenshots/debe/frames/slice-023-ev3-001429000.jpg"
+        ],
+        "motivation": "杰森确认比利带货离镇，令科尔追查",
+        "behaviors": [
+          "提升队员后继续护航，通关第十关"
+        ],
+        "reward": "进入路边对峙，科尔将比利最后的话转述给杰森",
+        "next_motivation": "执行扩大生意与招募可信人手的新任务",
+        "loop_family_id": "convoy",
+        "confidence": 0.87
+      },
+      {
+        "type": "micro_loop",
+        "id": "la19",
+        "title": "扩街区并招马尔科姆",
+        "summary": "新增成员，经营进度支持身份晋升",
+        "slice_indices": [
+          24,
+          25
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-024-ev1-001440000.jpg",
+          "screenshots/debe/frames/slice-024-ev2-001450000.jpg",
+          "screenshots/debe/frames/slice-024-ev3-001480000.jpg",
+          "screenshots/debe/frames/slice-025-ev1-001514000.jpg",
+          "screenshots/debe/frames/slice-025-ev2-001531000.jpg",
+          "screenshots/debe/frames/slice-025-ev3-001550000.jpg"
+        ],
+        "motivation": "杰森要科尔扩张经营",
+        "behaviors": [
+          "提升主街店铺与废车场等级，和马尔科姆谈妥条件"
+        ],
+        "reward": "新增成员，经营进度支持身份晋升",
+        "next_motivation": "领取晋升并开放加油站",
+        "loop_family_id": "city",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la20",
+        "title": "成为五级成员",
+        "summary": "身份升到五级，可建设加油站设施",
+        "slice_indices": [
+          25,
+          26
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-025-ev1-001514000.jpg",
+          "screenshots/debe/frames/slice-025-ev2-001531000.jpg",
+          "screenshots/debe/frames/slice-025-ev3-001550000.jpg",
+          "screenshots/debe/frames/slice-026-ev1-001560000.jpg",
+          "screenshots/debe/frames/slice-026-ev2-001572000.jpg",
+          "screenshots/debe/frames/slice-026-ev3-001607000.jpg"
+        ],
+        "motivation": "街区发展和招募已积累声望",
+        "behaviors": [
+          "在上位之路晋升并接管加油站"
+        ],
+        "reward": "身份升到五级，可建设加油站设施",
+        "next_motivation": "投入设施并跟进平民遇袭消息",
+        "loop_family_id": "rank",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la21",
+        "title": "让凯西迪进入护航队",
+        "summary": "三名英雄实际参加第十一关",
+        "slice_indices": [
+          27
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-027-ev1-001620000.jpg",
+          "screenshots/debe/frames/slice-027-ev2-001630000.jpg",
+          "screenshots/debe/frames/slice-027-ev3-001650000.jpg"
+        ],
+        "motivation": "获知萨曼莎遇险，需要增强追击力量",
+        "behaviors": [
+          "培养凯西迪并组成三人队"
+        ],
+        "reward": "三名英雄实际参加第十一关",
+        "next_motivation": "加速通过接下来的护航节点",
+        "loop_family_id": "grow",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la22",
+        "title": "三人队连续推至二十关",
+        "summary": "第二十关过后进入第二十一关",
+        "slice_indices": [
+          27,
+          28,
+          29
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-027-ev1-001620000.jpg",
+          "screenshots/debe/frames/slice-027-ev2-001630000.jpg",
+          "screenshots/debe/frames/slice-027-ev3-001650000.jpg",
+          "screenshots/debe/frames/slice-028-ev1-001680000.jpg",
+          "screenshots/debe/frames/slice-028-ev2-001710000.jpg",
+          "screenshots/debe/frames/slice-028-ev3-001730000.jpg",
+          "screenshots/debe/frames/slice-029-ev1-001750000.jpg",
+          "screenshots/debe/frames/slice-029-ev2-001770000.jpg",
+          "screenshots/debe/frames/slice-029-ev3-001790000.jpg"
+        ],
+        "motivation": "救援任务要求继续向前推关",
+        "behaviors": [
+          "开启连续推进，使用三人技能挑战具名首领"
+        ],
+        "reward": "第二十关过后进入第二十一关",
+        "next_motivation": "继续追到救援剧情节点",
+        "loop_family_id": "convoy",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la23",
+        "title": "让萨曼莎加入",
+        "summary": "曾经的竞速对手成为可编入队伍的英雄，另得越野车",
+        "slice_indices": [
+          30
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-030-ev1-001930000.jpg",
+          "screenshots/debe/frames/slice-030-ev2-001962000.jpg",
+          "screenshots/debe/frames/slice-030-ev3-002000000.jpg"
+        ],
+        "motivation": "斯宾塞此前报告萨曼莎遇险",
+        "behaviors": [
+          "推到第三十关，完成路上对话，回镇接收角色"
+        ],
+        "reward": "曾经的竞速对手成为可编入队伍的英雄，另得越野车",
+        "next_motivation": "培养新队员并加入第四个位置",
+        "loop_family_id": "grow",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la24",
+        "title": "回城提升经营设施",
+        "summary": "多个设施等级提高，身份达到六级",
+        "slice_indices": [
+          30,
+          31
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-030-ev1-001930000.jpg",
+          "screenshots/debe/frames/slice-030-ev2-001962000.jpg",
+          "screenshots/debe/frames/slice-030-ev3-002000000.jpg",
+          "screenshots/debe/frames/slice-031-ev1-002120000.jpg",
+          "screenshots/debe/frames/slice-031-ev2-002152000.jpg",
+          "screenshots/debe/frames/slice-031-ev3-002250000.jpg"
+        ],
+        "motivation": "新阶段提供更高的经营与养成上限",
+        "behaviors": [
+          "升级货运公司、改装店、加油站和主街店铺设施"
+        ],
+        "reward": "多个设施等级提高，身份达到六级",
+        "next_motivation": "回到英雄与车辆面板补强队伍",
+        "loop_family_id": "city",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la25",
+        "title": "四人车队继续推关",
+        "summary": "第五十关战胜德拉尼家族头目，回镇查看声望进度",
+        "slice_indices": [
+          31,
+          32
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-031-ev1-002120000.jpg",
+          "screenshots/debe/frames/slice-031-ev2-002152000.jpg",
+          "screenshots/debe/frames/slice-031-ev3-002250000.jpg",
+          "screenshots/debe/frames/slice-032-ev1-002514000.jpg",
+          "screenshots/debe/frames/slice-032-ev2-002530000.jpg",
+          "screenshots/debe/frames/slice-032-ev3-002575000.jpg"
+        ],
+        "motivation": "第四名英雄加入后可验证完整车队",
+        "behaviors": [
+          "调教车辆并重新上阵，倍速推进至第五十关"
+        ],
+        "reward": "第五十关战胜德拉尼家族头目，回镇查看声望进度",
+        "next_motivation": "继续六级身份下的下一组目标",
+        "loop_family_id": "convoy",
+        "confidence": 0.87
+      },
+      {
+        "type": "end",
+        "id": "la26",
+        "title": "第五十关胜利，回镇查看晋升进度",
+        "summary": "片尾回到小镇和上位之路。护航为独立编号关卡，本次可见范围内未进入 SLG 世界地图。",
+        "slice_indices": [
+          32
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/debe/frames/slice-032-ev1-002514000.jpg",
+          "screenshots/debe/frames/slice-032-ev2-002530000.jpg",
+          "screenshots/debe/frames/slice-032-ev3-002575000.jpg"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "la1",
+        "to": "la2",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la2",
+        "to": "la3",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la3",
+        "to": "la4",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la4",
+        "to": "la5",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la5",
+        "to": "la6",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la6",
+        "to": "la7",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la7",
+        "to": "la8",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la8",
+        "to": "la9",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la9",
+        "to": "la10",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la10",
+        "to": "la11",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la11",
+        "to": "la12",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la12",
+        "to": "la13",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la13",
+        "to": "la14",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la14",
+        "to": "la15",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la15",
+        "to": "la16",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la16",
+        "to": "la17",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la17",
+        "to": "la18",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la18",
+        "to": "la19",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la19",
+        "to": "la20",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la20",
+        "to": "la21",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la21",
+        "to": "la22",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la22",
+        "to": "la23",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la23",
+        "to": "la24",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la24",
+        "to": "la25",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la25",
+        "to": "la26",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la3",
+        "to": "la6",
+        "kind": "macro_return",
+        "label": "回到公路行动"
+      },
+      {
+        "from": "la6",
+        "to": "la8",
+        "kind": "macro_return",
+        "label": "回到公路行动"
+      },
+      {
+        "from": "la5",
+        "to": "la9",
+        "kind": "macro_return",
+        "label": "回到俱乐部与街区经营"
+      },
+      {
+        "from": "la7",
+        "to": "la10",
+        "kind": "macro_return",
+        "label": "回到车队养成"
+      },
+      {
+        "from": "la8",
+        "to": "la12",
+        "kind": "macro_return",
+        "label": "回到公路行动"
+      },
+      {
+        "from": "la9",
+        "to": "la13",
+        "kind": "macro_return",
+        "label": "回到俱乐部与街区经营"
+      },
+      {
+        "from": "la12",
+        "to": "la14",
+        "kind": "macro_return",
+        "label": "回到公路行动"
+      },
+      {
+        "from": "la11",
+        "to": "la15",
+        "kind": "macro_return",
+        "label": "回到车队养成"
+      },
+      {
+        "from": "la14",
+        "to": "la16",
+        "kind": "macro_return",
+        "label": "回到公路行动"
+      },
+      {
+        "from": "la13",
+        "to": "la19",
+        "kind": "macro_return",
+        "label": "回到俱乐部与街区经营"
+      },
+      {
+        "from": "la15",
+        "to": "la21",
+        "kind": "macro_return",
+        "label": "回到车队养成"
+      },
+      {
+        "from": "la18",
+        "to": "la22",
+        "kind": "macro_return",
+        "label": "回到公路行动"
+      },
+      {
+        "from": "la21",
+        "to": "la23",
+        "kind": "macro_return",
+        "label": "回到车队养成"
+      },
+      {
+        "from": "la20",
+        "to": "la24",
+        "kind": "macro_return",
+        "label": "回到俱乐部与街区经营"
+      },
+      {
+        "from": "la22",
+        "to": "la25",
+        "kind": "macro_return",
+        "label": "回到公路行动"
+      },
+      {
+        "from": "la6",
+        "to": "la7",
+        "kind": "cross_macro",
+        "label": "竞速结算提供改装用的部件"
+      },
+      {
+        "from": "la11",
+        "to": "la12",
+        "kind": "cross_macro",
+        "label": "刚加入的斯宾塞被派入特殊战斗"
+      },
+      {
+        "from": "la15",
+        "to": "la16",
+        "kind": "cross_macro",
+        "label": "新英雄进入第二个出战位"
+      },
+      {
+        "from": "la23",
+        "to": "la25",
+        "kind": "cross_macro",
+        "label": "新成员补上第四个英雄位"
+      }
+    ]
+  }
+}
