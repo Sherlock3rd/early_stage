@@ -1,0 +1,4052 @@
+{
+  "video": {
+    "path": "lordrush前半小时.mp4",
+    "duration_seconds": 1453.6
+  },
+  "capture_exclusions": [
+    {
+      "start": 1453.0,
+      "end": 1453.6,
+      "reason": "external_capture_interruption",
+      "source": "片尾打开 iOS 控制中心"
+    }
+  ],
+  "timeline_milestones": [
+    {
+      "type": "cg_end",
+      "id": "cg_end0",
+      "label": "首次可操作 · 修复废弃前哨",
+      "timestamp": 34.0,
+      "slice_index": 0,
+      "note": "00:33.5 对话结束，00:34 建筑上出现修理锤。首个摇杆提示在 01:02。"
+    },
+    {
+      "type": "slg_entry",
+      "id": "slg_entry1",
+      "label": "首次进入 SLG 世界地图",
+      "timestamp": 1354.0,
+      "slice_index": 22,
+      "note": "22:33.5 仍在转场，22:34 首次看清世界坐标和野外目标，随后出现部队行军线。"
+    }
+  ],
+  "slices": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 60.0,
+      "main_frame": {
+        "timestamp": 30.0,
+        "path": "screenshots/lordrush/frames/slice-000-main-000030000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 21.0,
+          "path": "screenshots/lordrush/frames/slice-000-ev1-000021000.jpg"
+        },
+        {
+          "timestamp": 34.0,
+          "path": "screenshots/lordrush/frames/slice-000-ev2-000034000.jpg"
+        },
+        {
+          "timestamp": 53.0,
+          "path": "screenshots/lordrush/frames/slice-000-ev3-000053000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 救下村民，修复前哨 (Repair the Outpost)",
+        "start": 0.0,
+        "end": 120.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 救下村民，修复前哨 (Repair the Outpost)\n从逃亡与救援过渡到修复前哨、武装村民和解决饥饿。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Intro: 跟随威廉进入废弃前哨并修好据点",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 城镇建设与升级（点修理锤，给第一位居民选择战斗职业）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "修复入口、居民战士与弓手二选一",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "林地追击转到有可修复建筑的废弃前哨。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "威廉骑马救下被追的萨拉和路易，带他们到废弃前哨，在废墟找到武器。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "逃亡中的村民第一次有了可以防守的落脚点"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先跟随人物看清追逃，再对单一目标操作。建筑亮起、旗帜升起，随后居民拿起武器。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-000-ev1-000021000.jpg",
+          "note": "00:21.0 威廉让获救的人跟他前往安全地点"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-000-ev2-000034000.jpg",
+          "note": "00:34.0 废弃前哨上方出现可点的修理锤"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-000-ev3-000053000.jpg",
+          "note": "00:53.0 居民战斗职业可在战士与弓手之间选择"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 1,
+      "start": 60.0,
+      "end": 120.0,
+      "main_frame": {
+        "timestamp": 89.5,
+        "path": "screenshots/lordrush/frames/slice-001-alt-000089500.jpg",
+        "selection_reason": "midpoint_uninformative"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 62.0,
+          "path": "screenshots/lordrush/frames/slice-001-ev1-000062000.jpg"
+        },
+        {
+          "timestamp": 100.0,
+          "path": "screenshots/lordrush/frames/slice-001-ev2-000100000.jpg"
+        },
+        {
+          "timestamp": 116.0,
+          "path": "screenshots/lordrush/frames/slice-001-ev3-000116000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 救下村民，修复前哨 (Repair the Outpost)",
+        "start": 0.0,
+        "end": 120.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 救下村民，修复前哨 (Repair the Outpost)\n从逃亡与救援过渡到修复前哨、武装村民和解决饥饿。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 拖动骑士守住首波，再给路易找食物",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 营地防守（围绕前哨清敌，建厨房并安排做饭）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "摇杆移动、战斗半径和厨房岗位",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "守城后路易倒下，威廉询问他多久没吃饭，萨拉主动下厨。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "首战胜利后，倒地和饥饿让玩家转向照顾具体的人"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "拖动骑士追击不同方向的来敌。敌人消失、胜利旗帜与厨房炊事相继出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-001-ev1-000062000.jpg",
+          "note": "01:02.0 拖动摇杆控制骑士移动"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-001-ev2-000100000.jpg",
+          "note": "01:40.0 威廉询问倒地的路易多久没吃饭"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-001-ev3-000116000.jpg",
+          "note": "01:56.0 萨拉在刚建好的厨房做饭"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 2,
+      "start": 120.0,
+      "end": 180.0,
+      "main_frame": {
+        "timestamp": 150.0,
+        "path": "screenshots/lordrush/frames/slice-002-main-000150000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 140.0,
+          "path": "screenshots/lordrush/frames/slice-002-ev1-000140000.jpg"
+        },
+        {
+          "timestamp": 148.0,
+          "path": "screenshots/lordrush/frames/slice-002-ev2-000148000.jpg"
+        },
+        {
+          "timestamp": 164.0,
+          "path": "screenshots/lordrush/frames/slice-002-ev3-000164000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 抵御叛军，守住前哨 (Hold the Line)",
+        "start": 120.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 抵御叛军，守住前哨 (Hold the Line)\n听取难民示警，建弩塔、分配守军、击退第二波进攻。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 听难民示警，建塔并部署守军",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 营地防守（选择弩塔、造警钟，在岗位面板分配战士和弓手）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "两种塔的攻防差异、警钟和多人战斗分工",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "难民称叛军正在屠镇，请求庇护，威廉提出就地建立防线。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "求援者带来的消息让建塔和战斗分工有了紧迫性"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先看威胁从何而来，再迅速完成防线部署。塔楼建成，分配人数可见，天色转暗。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-002-ev1-000140000.jpg",
+          "note": "02:20.0 难民报告叛军正在镇中杀人"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-002-ev2-000148000.jpg",
+          "note": "02:28.0 建塔时选中弩塔"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-002-ev3-000164000.jpg",
+          "note": "02:44.0 部署面板要求把居民分到战士和弓手岗位"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 3,
+      "start": 180.0,
+      "end": 240.0,
+      "main_frame": {
+        "timestamp": 210.0,
+        "path": "screenshots/lordrush/frames/slice-003-main-000210000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 187.0,
+          "path": "screenshots/lordrush/frames/slice-003-ev1-000187000.jpg"
+        },
+        {
+          "timestamp": 206.0,
+          "path": "screenshots/lordrush/frames/slice-003-ev2-000206000.jpg"
+        },
+        {
+          "timestamp": 235.0,
+          "path": "screenshots/lordrush/frames/slice-003-ev3-000235000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 抵御叛军，守住前哨 (Hold the Line)",
+        "start": 120.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 抵御叛军，守住前哨 (Hold the Line)\n听取难民示警，建弩塔、分配守军、击退第二波进攻。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 击退第二波并领取敌人留下的物资",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 营地防守（沿红色来袭路径移动，依托塔火完成防守）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "战后物资与章节重建任务",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "镜头回到可建设的小镇，章节开始引导重建。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "守军在营地中截击敌人，战后居民发现叛军留下的补给，威廉要求带回。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "夜袭中建筑倒塌，胜利后城内出现可收的战利品"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "主要操作是走位、转向和清掉接近塔楼的小队。敌数递减、攻击光效、掉落物与章节卡连续出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-003-ev1-000187000.jpg",
+          "note": "03:07.0 敌人循红线进攻前哨"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-003-ev2-000206000.jpg",
+          "note": "03:26.0 守军在营地内继续清理来敌"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-003-ev3-000235000.jpg",
+          "note": "03:55.0 击退叛军后进入第一章重建城镇"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 4,
+      "start": 240.0,
+      "end": 300.0,
+      "main_frame": {
+        "timestamp": 270.0,
+        "path": "screenshots/lordrush/frames/slice-004-main-000270000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 246.0,
+          "path": "screenshots/lordrush/frames/slice-004-ev1-000246000.jpg"
+        },
+        {
+          "timestamp": 269.0,
+          "path": "screenshots/lordrush/frames/slice-004-ev2-000269000.jpg"
+        },
+        {
+          "timestamp": 270.0,
+          "path": "screenshots/lordrush/frames/slice-004-ev3-000270000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 赶在叛军到来前扩镇 (Rebuild the Town)",
+        "start": 240.0,
+        "end": 420.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 赶在叛军到来前扩镇 (Rebuild the Town)\n在入侵倒计时下增加人口、住房、木石产能和防御塔。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 开木材生产并升级镇中心",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 城镇建设与升级（修锯木厂、配生产岗位和家具，升镇中心二级）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "叛军入侵预告与持续倒计时",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "镇中心升至 2 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "重建刚有进展，叛军即将入侵的横幅再次出现。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "倒计时把平静的生产步骤放在下一次威胁之前"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "跟随章目标在生产建筑与镇中心之间移动。木材、战力增加，入侵图标留在界面。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-004-ev1-000246000.jpg",
+          "note": "04:06.0 锯木厂完工并显示战力增加"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-004-ev2-000269000.jpg",
+          "note": "04:29.0 镇中心升级结算"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-004-ev3-000270000.jpg",
+          "note": "04:30.0 叛军入侵倒计时出现"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 5,
+      "start": 300.0,
+      "end": 360.0,
+      "main_frame": {
+        "timestamp": 330.0,
+        "path": "screenshots/lordrush/frames/slice-005-main-000330000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 308.0,
+          "path": "screenshots/lordrush/frames/slice-005-ev1-000308000.jpg"
+        },
+        {
+          "timestamp": 321.0,
+          "path": "screenshots/lordrush/frames/slice-005-ev2-000321000.jpg"
+        },
+        {
+          "timestamp": 347.0,
+          "path": "screenshots/lordrush/frames/slice-005-ev3-000347000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 赶在叛军到来前扩镇 (Rebuild the Town)",
+        "start": 240.0,
+        "end": 420.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 赶在叛军到来前扩镇 (Rebuild the Town)\n在入侵倒计时下增加人口、住房、木石产能和防御塔。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 给新居民安家并升到三级镇中心",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 城镇建设与升级（补住房和工作台，领取章节奖励并升镇中心）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "建造队列与第三章领地拓展",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "镇中心升至 3 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "骑士伊莎贝尔护送难民到来，将他们托付给镇子后离开。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "伊莎贝尔的托付把住房容量变成眼前的人口需求"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在住处、锯木厂和镇中心间补前置。两名居民到达，镇中心升级时弹出战力奖励。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-005-ev1-000308000.jpg",
+          "note": "05:08.0 伊莎贝尔说明她救了沿途的难民"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-005-ev2-000321000.jpg",
+          "note": "05:21.0 锯木厂工作台的升级消耗与产量"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-005-ev3-000347000.jpg",
+          "note": "05:47.0 镇中心再次升级"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 6,
+      "start": 360.0,
+      "end": 420.0,
+      "main_frame": {
+        "timestamp": 390.0,
+        "path": "screenshots/lordrush/frames/slice-006-main-000390000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 376.0,
+          "path": "screenshots/lordrush/frames/slice-006-ev1-000376000.jpg"
+        },
+        {
+          "timestamp": 390.0,
+          "path": "screenshots/lordrush/frames/slice-006-ev2-000390000.jpg"
+        },
+        {
+          "timestamp": 406.0,
+          "path": "screenshots/lordrush/frames/slice-006-ev3-000406000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 赶在叛军到来前扩镇 (Rebuild the Town)",
+        "start": 240.0,
+        "end": 420.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 赶在叛军到来前扩镇 (Rebuild the Town)\n在入侵倒计时下增加人口、住房、木石产能和防御塔。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 把采石场升到三级并安排工人",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 设施与岗位（先升级家具和工具，再提升建筑并打开岗位）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "长按连续升级及即时完成的消耗提示",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "对同一建筑反复点按，达到岗位开放条件后才换操作"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "注意力集中在工具等级与建筑升级条。升级光效与岗位数量清楚可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-006-ev1-000376000.jpg",
+          "note": "06:16.0 立即完成建造弹出宝石消耗确认"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-006-ev2-000390000.jpg",
+          "note": "06:30.0 采石场的设施和建筑等级联动"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-006-ev3-000406000.jpg",
+          "note": "06:46.0 三级采石场居民页显示两个空位"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 7,
+      "start": 420.0,
+      "end": 480.0,
+      "main_frame": {
+        "timestamp": 450.0,
+        "path": "screenshots/lordrush/frames/slice-007-main-000450000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 440.0,
+          "path": "screenshots/lordrush/frames/slice-007-ev1-000440000.jpg"
+        },
+        {
+          "timestamp": 456.0,
+          "path": "screenshots/lordrush/frames/slice-007-ev2-000456000.jpg"
+        },
+        {
+          "timestamp": 474.0,
+          "path": "screenshots/lordrush/frames/slice-007-ev3-000474000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 营救马车，反击追兵 (Escort and Counterattack)",
+        "start": 420.0,
+        "end": 600.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 营救马车，反击追兵 (Escort and Counterattack)\n小镇升级后遇见赛普勒斯，联手守城，再派英雄出城征战。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 补防御并把镇中心升为小镇",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 城镇建设与升级（处理队列、完成镇中心升级，随后跟随林地马车）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "小镇升级演出与赛普勒斯出场",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "小镇外的森林马车遇袭场景首次出现。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "镇中心升至 4 级，定居点成为 Small Town。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "萨拉一行在林间遇险，赛普勒斯击退拦路者，邀请他们坐车回镇，追兵紧随其后。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "小镇晋升刚完成，车队遇袭就把注意力拉回城外"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前半处理建造，后半追踪森林里车队和敌人的位置。小镇称号、伏击和反击依次出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-007-ev1-000440000.jpg",
+          "note": "07:20.0 防御塔升级完成，同时显示在用建造队列"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-007-ev2-000456000.jpg",
+          "note": "07:36.0 镇中心达到小镇阶段"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-007-ev3-000474000.jpg",
+          "note": "07:54.0 萨拉向马车旁的赛普勒斯请求援助"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 8,
+      "start": 480.0,
+      "end": 540.0,
+      "main_frame": {
+        "timestamp": 510.0,
+        "path": "screenshots/lordrush/frames/slice-008-main-000510000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 508.0,
+          "path": "screenshots/lordrush/frames/slice-008-ev1-000508000.jpg"
+        },
+        {
+          "timestamp": 519.0,
+          "path": "screenshots/lordrush/frames/slice-008-ev2-000519000.jpg"
+        },
+        {
+          "timestamp": 537.0,
+          "path": "screenshots/lordrush/frames/slice-008-ev3-000537000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 营救马车，反击追兵 (Escort and Counterattack)",
+        "start": 420.0,
+        "end": 600.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 营救马车，反击追兵 (Escort and Counterattack)\n小镇升级后遇见赛普勒斯，联手守城，再派英雄出城征战。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 与赛普勒斯击退追兵",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 营地防守（骑士绕塔作战，倒地等待复活，再清掉余敌）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "战斗复活倒计时、SR 赛普勒斯和征战入口",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "追兵跟到城边，赛普勒斯和守军迎敌，战后他成为可用英雄。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "骑士倒地时战斗仍在继续，复活后的胜利换来具名队友"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "前段主动走位，倒地后等待同伴和塔继续攻击。敌数、复活秒数、英雄卡和新玩法入口先后兑现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-008-ev1-000508000.jpg",
+          "note": "08:28.0 骑士在城郊与来敌交战"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-008-ev2-000519000.jpg",
+          "note": "08:39.0 角色倒地后出现九秒复活倒计时"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-008-ev3-000537000.jpg",
+          "note": "08:57.0 获得赛普勒斯后解锁征战"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 9,
+      "start": 540.0,
+      "end": 600.0,
+      "main_frame": {
+        "timestamp": 570.0,
+        "path": "screenshots/lordrush/frames/slice-009-main-000570000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 547.0,
+          "path": "screenshots/lordrush/frames/slice-009-ev1-000547000.jpg"
+        },
+        {
+          "timestamp": 560.0,
+          "path": "screenshots/lordrush/frames/slice-009-ev2-000560000.jpg"
+        },
+        {
+          "timestamp": 567.0,
+          "path": "screenshots/lordrush/frames/slice-009-ev3-000567000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 营救马车，反击追兵 (Escort and Counterattack)",
+        "start": 420.0,
+        "end": 600.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 营救马车，反击追兵 (Escort and Counterattack)\n小镇升级后遇见赛普勒斯，联手守城，再派英雄出城征战。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 首次派英雄打征战关卡",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 英雄编队征战（快速部署赛普勒斯，点头像施放技能，打完前两关）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "英雄站位、主动技能和连续挑战",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "征战进入独立的编号石道战场，可编队和释放技能。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "第一关对手战力 11,212。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "赛普勒斯提出反击叛军，队伍沿石道主动出征。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "守城所得的新英雄立刻有了独立的战斗用途"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "由自由走位转向布阵和释放技能。技能、胜利页和下一关直接相连。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-009-ev1-000547000.jpg",
+          "note": "09:07.0 出战前打开编队"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-009-ev2-000560000.jpg",
+          "note": "09:20.0 征战中可点英雄头像释放技能"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-009-ev3-000567000.jpg",
+          "note": "09:27.0 第一关结算提供返回或继续的选择"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 10,
+      "start": 600.0,
+      "end": 660.0,
+      "main_frame": {
+        "timestamp": 630.0,
+        "path": "screenshots/lordrush/frames/slice-010-main-000630000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 614.0,
+          "path": "screenshots/lordrush/frames/slice-010-ev1-000614000.jpg"
+        },
+        {
+          "timestamp": 625.0,
+          "path": "screenshots/lordrush/frames/slice-010-ev2-000625000.jpg"
+        },
+        {
+          "timestamp": 654.0,
+          "path": "screenshots/lordrush/frames/slice-010-ev3-000654000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 招募英雄，安顿居民 (Recruit and Settle)",
+        "start": 600.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 招募英雄，安顿居民 (Recruit and Settle)\n把战果换成医院、英雄大厅和更强的守军，完成第四章。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成征战第三关，建诊所与英雄大厅",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 招募与提升英雄（返回城镇领章奖，建新设施并进行首次招募）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "诊所、英雄大厅和高级招募",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "威廉感叹难以独自兼顾事务，赛普勒斯建议他到英雄大厅寻求帮手。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "从自己应付所有事务过渡到招募新帮手"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "战后在多个城内目标间切换。诊所落成、新居民到达并抽到 SR 英雄。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-010-ev1-000614000.jpg",
+          "note": "10:14.0 第三关胜利结算"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-010-ev2-000625000.jpg",
+          "note": "10:25.0 诊所说明可治疗居民疾病和不适"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-010-ev3-000654000.jpg",
+          "note": "10:54.0 英雄大厅首次招募出现 SR 英雄"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 11,
+      "start": 660.0,
+      "end": 720.0,
+      "main_frame": {
+        "timestamp": 690.0,
+        "path": "screenshots/lordrush/frames/slice-011-main-000690000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 675.0,
+          "path": "screenshots/lordrush/frames/slice-011-ev1-000675000.jpg"
+        },
+        {
+          "timestamp": 690.0,
+          "path": "screenshots/lordrush/frames/slice-011-ev2-000690000.jpg"
+        },
+        {
+          "timestamp": 702.0,
+          "path": "screenshots/lordrush/frames/slice-011-ev3-000702000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 招募英雄，安顿居民 (Recruit and Settle)",
+        "start": 600.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 招募英雄，安顿居民 (Recruit and Settle)\n把战果换成医院、英雄大厅和更强的守军，完成第四章。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 让诊所投入工作并培养英雄",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 招募与提升英雄（给赛普勒斯投入经验、配置诊所人员并招募）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "经验提升属性和诊所岗位",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "赛普勒斯等级 2，个人战力 14,320。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "经营端有医护岗位，战斗端有新英雄和经验回报"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在英雄、诊所和招募三个面板切换。个人战力变化、岗位填充、宝箱开启。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-011-ev1-000675000.jpg",
+          "note": "11:15.0 赛普勒斯升到二级并显示属性增长"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-011-ev2-000690000.jpg",
+          "note": "11:30.0 诊所的居民岗位等待分配"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-011-ev3-000702000.jpg",
+          "note": "11:42.0 招募开出宝箱"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 12,
+      "start": 720.0,
+      "end": 780.0,
+      "main_frame": {
+        "timestamp": 750.0,
+        "path": "screenshots/lordrush/frames/slice-012-main-000750000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 735.0,
+          "path": "screenshots/lordrush/frames/slice-012-ev1-000735000.jpg"
+        },
+        {
+          "timestamp": 750.0,
+          "path": "screenshots/lordrush/frames/slice-012-ev2-000750000.jpg"
+        },
+        {
+          "timestamp": 774.0,
+          "path": "screenshots/lordrush/frames/slice-012-ev3-000774000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 招募英雄，安顿居民 (Recruit and Settle)",
+        "start": 600.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 招募英雄，安顿居民 (Recruit and Settle)\n把战果换成医院、英雄大厅和更强的守军，完成第四章。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 提升赛普勒斯等级，准备下一场守城",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 招募与提升英雄（推进锯木厂和住房，使用英雄经验并返回营地）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "同一英雄升到十一级后重新上场",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "赛普勒斯等级 11，个人战力 22,720。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "英雄等级与战力提升后，立即回到需要走位的守城"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "主要在升级面板操作，末段转入实时走位。战力变化和五十五名敌人的计数形成新目标。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-012-ev1-000735000.jpg",
+          "note": "12:15.0 镇内房屋和锯木厂升级计时并行"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-012-ev2-000750000.jpg",
+          "note": "12:30.0 赛普勒斯的等级与战力面板"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-012-ev3-000774000.jpg",
+          "note": "12:54.0 进入新一轮营地防守"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 13,
+      "start": 780.0,
+      "end": 840.0,
+      "main_frame": {
+        "timestamp": 810.0,
+        "path": "screenshots/lordrush/frames/slice-013-main-000810000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 786.0,
+          "path": "screenshots/lordrush/frames/slice-013-ev1-000786000.jpg"
+        },
+        {
+          "timestamp": 797.0,
+          "path": "screenshots/lordrush/frames/slice-013-ev2-000797000.jpg"
+        },
+        {
+          "timestamp": 814.0,
+          "path": "screenshots/lordrush/frames/slice-013-ev3-000814000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 招募英雄，安顿居民 (Recruit and Settle)",
+        "start": 600.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 招募英雄，安顿居民 (Recruit and Settle)\n把战果换成医院、英雄大厅和更强的守军，完成第四章。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 守住五十五敌人的进攻",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 营地防守（移动骑士，绕着防御塔清敌，再返回镇内升级住房）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "塔防重新要求持续操作，胜利后回到熟悉的建设节奏"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "骑士要持续调整位置以接住多路敌人。倒数由五十五降到零，胜利页结算资源。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-013-ev1-000786000.jpg",
+          "note": "13:06.0 在防御塔附近拦截来敌"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-013-ev2-000797000.jpg",
+          "note": "13:17.0 剩余敌人计数随击杀下降"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-013-ev3-000814000.jpg",
+          "note": "13:34.0 守城胜利并结算面包和木材等奖励"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 14,
+      "start": 840.0,
+      "end": 900.0,
+      "main_frame": {
+        "timestamp": 870.0,
+        "path": "screenshots/lordrush/frames/slice-014-main-000870000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 850.0,
+          "path": "screenshots/lordrush/frames/slice-014-ev1-000850000.jpg"
+        },
+        {
+          "timestamp": 868.0,
+          "path": "screenshots/lordrush/frames/slice-014-ev2-000868000.jpg"
+        },
+        {
+          "timestamp": 890.0,
+          "path": "screenshots/lordrush/frames/slice-014-ev3-000890000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 招募英雄，安顿居民 (Recruit and Settle)",
+        "start": 600.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 招募英雄，安顿居民 (Recruit and Settle)\n把战果换成医院、英雄大厅和更强的守军，完成第四章。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 让第三间住房达标并开启第五章",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 城镇建设与升级（升级床和家具，完成四章任务，启动镇中心升级）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "第五章开采铁矿、建造加速教程",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "赛普勒斯建议用加速道具提前收工。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "多次住房升级之后，章节切换给出新的生产目标"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "主要围绕房内家具反复操作。进度条、章节奖励与新章卡清楚可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-014-ev1-000850000.jpg",
+          "note": "14:10.0 推进第三间住房及其设施"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-014-ev2-000868000.jpg",
+          "note": "14:28.0 第四章住房与征战目标可领取"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-014-ev3-000890000.jpg",
+          "note": "14:50.0 第五章转为开采铁矿"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 15,
+      "start": 900.0,
+      "end": 960.0,
+      "main_frame": {
+        "timestamp": 930.0,
+        "path": "screenshots/lordrush/frames/slice-015-main-000930000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 900.0,
+          "path": "screenshots/lordrush/frames/slice-015-ev1-000900000.jpg"
+        },
+        {
+          "timestamp": 907.0,
+          "path": "screenshots/lordrush/frames/slice-015-ev2-000907000.jpg"
+        },
+        {
+          "timestamp": 940.0,
+          "path": "screenshots/lordrush/frames/slice-015-ev3-000940000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 开采铁矿，打通十关 (Mine and Conquer)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 开采铁矿，打通十关 (Mine and Conquer)\n推进铁矿与住房等级，用培养后的队伍打通征战第十关。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 建铁矿、升级铁砧",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 设施与岗位（加速完成镇中心五级，建矿后反复升级内部工位）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "铁矿、七日签到和成长任务",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "镇中心升至 5 级，本次升级增加 5,400 战力。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "出现了新资源，实际操作沿用先升设施再升建筑的规则"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "短暂浏览签到和成长入口，随后集中投入铁矿。建筑解锁、完工与战力增加连续反馈。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-015-ev1-000900000.jpg",
+          "note": "15:00.0 镇中心升级完成并解锁七日签到"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-015-ev2-000907000.jpg",
+          "note": "15:07.0 达到镇中心五级后可建铁矿"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-015-ev3-000940000.jpg",
+          "note": "15:40.0 铁矿升级完成并显示战力增加"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 16,
+      "start": 960.0,
+      "end": 1020.0,
+      "main_frame": {
+        "timestamp": 990.0,
+        "path": "screenshots/lordrush/frames/slice-016-main-000990000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 970.0,
+          "path": "screenshots/lordrush/frames/slice-016-ev1-000970000.jpg"
+        },
+        {
+          "timestamp": 980.0,
+          "path": "screenshots/lordrush/frames/slice-016-ev2-000980000.jpg"
+        },
+        {
+          "timestamp": 1010.0,
+          "path": "screenshots/lordrush/frames/slice-016-ev3-001010000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 开采铁矿，打通十关 (Mine and Conquer)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 开采铁矿，打通十关 (Mine and Conquer)\n推进铁矿与住房等级，用培养后的队伍打通征战第十关。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 配置矿工，完成铁矿等级要求",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 设施与岗位（查看居民健康需求、分配岗位、将矿升到五级）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "居民基本需求、健康和工作状态面板",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "系统首次把病患风险与居民日常需求放在同一面板说明"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "主要观察岗位与需求，再返回城内操作。分配确认和铁矿升级成功先后出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-016-ev1-000970000.jpg",
+          "note": "16:10.0 居民状态教程说明基本需求和疾病风险"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-016-ev2-000980000.jpg",
+          "note": "16:20.0 岗位调配完成后回到城镇"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-016-ev3-001010000.jpg",
+          "note": "16:50.0 铁矿本次升级完成"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 17,
+      "start": 1020.0,
+      "end": 1080.0,
+      "main_frame": {
+        "timestamp": 1050.0,
+        "path": "screenshots/lordrush/frames/slice-017-main-001050000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1029.0,
+          "path": "screenshots/lordrush/frames/slice-017-ev1-001029000.jpg"
+        },
+        {
+          "timestamp": 1050.0,
+          "path": "screenshots/lordrush/frames/slice-017-ev2-001050000.jpg"
+        },
+        {
+          "timestamp": 1070.0,
+          "path": "screenshots/lordrush/frames/slice-017-ev3-001070000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 开采铁矿，打通十关 (Mine and Conquer)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 开采铁矿，打通十关 (Mine and Conquer)\n推进铁矿与住房等级，用培养后的队伍打通征战第十关。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 补住宅与成长目标，为出征调队",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 城镇建设与升级（看第四间住房、成长任务及已解锁英雄）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "城内显示 5 级镇中心。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "任务页将玩家从城建引回征战与英雄养成"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在房屋、任务、英雄列表间寻找下一步。增长目标列出厨房等级、英雄等级与征战进度。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-017-ev1-001029000.jpg",
+          "note": "17:09.0 城镇视图可见五级镇中心"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-017-ev2-001050000.jpg",
+          "note": "17:30.0 成长页列出厨房、英雄和征战目标"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-017-ev3-001070000.jpg",
+          "note": "17:50.0 通过英雄与任务界面准备重回征战"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 18,
+      "start": 1080.0,
+      "end": 1140.0,
+      "main_frame": {
+        "timestamp": 1110.0,
+        "path": "screenshots/lordrush/frames/slice-018-main-001110000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1080.0,
+          "path": "screenshots/lordrush/frames/slice-018-ev1-001080000.jpg"
+        },
+        {
+          "timestamp": 1110.0,
+          "path": "screenshots/lordrush/frames/slice-018-ev2-001110000.jpg"
+        },
+        {
+          "timestamp": 1126.0,
+          "path": "screenshots/lordrush/frames/slice-018-ev3-001126000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 开采铁矿，打通十关 (Mine and Conquer)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 开采铁矿，打通十关 (Mine and Conquer)\n推进铁矿与住房等级，用培养后的队伍打通征战第十关。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 带两位英雄打过第四和第五关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 英雄编队征战（布阵并释放技能，进入第六关的自动施法教程）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "自动释放英雄技能，战斗加速有第十关门槛",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "第五关我方编队 49,040，对手 38,479。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "新队员和自动施法改变了战斗中的手动操作量"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "重新布阵后主要看两名英雄的技能状态。敌人倒下、关卡递增、自动施法按钮点亮。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-018-ev1-001080000.jpg",
+          "note": "18:00.0 编队继续推进征战路段"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-018-ev2-001110000.jpg",
+          "note": "18:30.0 双英雄在石道路段作战"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-018-ev3-001126000.jpg",
+          "note": "18:46.0 教程提示可自动施放英雄技能"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 19,
+      "start": 1140.0,
+      "end": 1200.0,
+      "main_frame": {
+        "timestamp": 1170.0,
+        "path": "screenshots/lordrush/frames/slice-019-main-001170000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1155.0,
+          "path": "screenshots/lordrush/frames/slice-019-ev1-001155000.jpg"
+        },
+        {
+          "timestamp": 1160.0,
+          "path": "screenshots/lordrush/frames/slice-019-ev2-001160000.jpg"
+        },
+        {
+          "timestamp": 1175.0,
+          "path": "screenshots/lordrush/frames/slice-019-ev3-001175000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 开采铁矿，打通十关 (Mine and Conquer)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 开采铁矿，打通十关 (Mine and Conquer)\n推进铁矿与住房等级，用培养后的队伍打通征战第十关。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 沿编号路线打到第八关附近",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 英雄编队征战（让双英雄连续作战，在路线上查看宝箱）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "征战路线宝箱与挂机收益",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "同一战场连续出现，回到路线领取收益形成短暂停顿"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "阵容基本固定，关注技能冷却与胜负。关卡编号和奖励箱持续更新。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-019-ev1-001155000.jpg",
+          "note": "19:15.0 接续征战并使用同一支双英雄队伍"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-019-ev2-001160000.jpg",
+          "note": "19:20.0 第七关战斗显示双英雄技能冷却"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-019-ev3-001175000.jpg",
+          "note": "19:35.0 点开关卡路线和收益界面"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 20,
+      "start": 1200.0,
+      "end": 1260.0,
+      "main_frame": {
+        "timestamp": 1230.0,
+        "path": "screenshots/lordrush/frames/slice-020-main-001230000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1205.0,
+          "path": "screenshots/lordrush/frames/slice-020-ev1-001205000.jpg"
+        },
+        {
+          "timestamp": 1230.0,
+          "path": "screenshots/lordrush/frames/slice-020-ev2-001230000.jpg"
+        },
+        {
+          "timestamp": 1240.0,
+          "path": "screenshots/lordrush/frames/slice-020-ev3-001240000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 开采铁矿，打通十关 (Mine and Conquer)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 开采铁矿，打通十关 (Mine and Conquer)\n推进铁矿与住房等级，用培养后的队伍打通征战第十关。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成第九关，挑战敌强我弱的第十关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T2 英雄编队征战（沿用双英雄阵容，观察技能和倒地状态）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "第十关我方 49,040，对手 63,134。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "第九关一名英雄头像变灰，第十关对方战力明显上升"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "视线集中在存活英雄、敌方血量和战力差。第十关战力对比明确，双方持续交换技能。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-020-ev1-001205000.jpg",
+          "note": "20:05.0 第九关编队面板标出双方战力"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-020-ev2-001230000.jpg",
+          "note": "20:30.0 战斗中英雄状态随损伤改变"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-020-ev3-001240000.jpg",
+          "note": "20:40.0 接续推进第十关"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 21,
+      "start": 1260.0,
+      "end": 1320.0,
+      "main_frame": {
+        "timestamp": 1290.0,
+        "path": "screenshots/lordrush/frames/slice-021-main-001290000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1270.0,
+          "path": "screenshots/lordrush/frames/slice-021-ev1-001270000.jpg"
+        },
+        {
+          "timestamp": 1302.0,
+          "path": "screenshots/lordrush/frames/slice-021-ev2-001302000.jpg"
+        },
+        {
+          "timestamp": 1309.0,
+          "path": "screenshots/lordrush/frames/slice-021-ev3-001309000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 颁布政令，向城外派兵 (Govern and Explore)",
+        "start": 1260.0,
+        "end": 1380.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 颁布政令，向城外派兵 (Govern and Explore)\n使用法院政令，升镇中心、建瞭望塔，从城内运营转向有坐标的世界派遣。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 领取第十关奖励，建法院并签发政令",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 法院政令（回城领第五章奖励、颁布紧急动员，用资源包补差额）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "第六章法院、政令消耗与士气代价",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "第十关收益解锁治理目标，签章后立即可见工人抱怨"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从胜利结算转到政令效果和资源缺口。政令盖章并显示生效，石料包逐份补入。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-021-ev1-001270000.jpg",
+          "note": "21:10.0 第十关胜利结算"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-021-ev2-001302000.jpg",
+          "note": "21:42.0 紧急动员已签发并显示有效倒计时"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-021-ev3-001309000.jpg",
+          "note": "21:49.0 用资源包补足镇中心所需石料"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 22,
+      "start": 1320.0,
+      "end": 1380.0,
+      "main_frame": {
+        "timestamp": 1350.0,
+        "path": "screenshots/lordrush/frames/slice-022-main-001350000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1345.0,
+          "path": "screenshots/lordrush/frames/slice-022-ev1-001345000.jpg"
+        },
+        {
+          "timestamp": 1354.0,
+          "path": "screenshots/lordrush/frames/slice-022-ev2-001354000.jpg"
+        },
+        {
+          "timestamp": 1360.0,
+          "path": "screenshots/lordrush/frames/slice-022-ev3-001360000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 颁布政令，向城外派兵 (Govern and Explore)",
+        "start": 1260.0,
+        "end": 1380.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 颁布政令，向城外派兵 (Govern and Explore)\n使用法院政令，升镇中心、建瞭望塔，从城内运营转向有坐标的世界派遣。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 将镇中心升到六级，建瞭望塔并首次派遣",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T3 世界派遣（选定坐标目标、派出队伍，等待行军抵达）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "有王国坐标的世界地图、野外救援和行军队列",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "22:34 首次看到 #103、X:369、Y:1123、狼与难民营。派遣后出现行军虚线。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "镇中心达到 6 级，世界界面显示总战力 75,223。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "赛普勒斯在野外活动界面继续引导行动。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "从点击城内建筑转为选择坐标和派遣队伍，目标范围首次扩大"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "视线依次转向瞭望塔、世界坐标、难民营和行军线。可见队伍出发与抵达，随后能选择野兽。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-022-ev1-001345000.jpg",
+          "note": "22:25.0 瞭望塔上的望远镜特写"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-022-ev2-001354000.jpg",
+          "note": "22:34.0 世界地图首次清晰显示王国坐标与野外单位"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-022-ev3-001360000.jpg",
+          "note": "22:40.0 派出的队伍沿绿色虚线前往难民营"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 23,
+      "start": 1380.0,
+      "end": 1440.0,
+      "main_frame": {
+        "timestamp": 1410.0,
+        "path": "screenshots/lordrush/frames/slice-023-main-001410000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1403.0,
+          "path": "screenshots/lordrush/frames/slice-023-ev1-001403000.jpg"
+        },
+        {
+          "timestamp": 1408.0,
+          "path": "screenshots/lordrush/frames/slice-023-ev2-001408000.jpg"
+        },
+        {
+          "timestamp": 1420.0,
+          "path": "screenshots/lordrush/frames/slice-023-ev3-001420000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p8",
+        "name": "P8. 补兵并申请联盟 (Train and Apply)",
+        "start": 1380.0,
+        "end": 1453.6
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P8. 补兵并申请联盟 (Train and Apply)\n根据部署提示返回城镇训练新兵、申请加入联盟并扩充住房。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 处理野外兵力缺口并训练步兵",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 城镇建设与升级（查看野外战果，再次部署时收到提示，回城建营和训练）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "步兵营、首批新兵与联盟入口",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "回城时系统提示一名患病居民死亡，随后兵营完工。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "扩军的正反馈中插入一条居民病亡通知，人口由十四降到十三"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在野外遭遇兵力门槛后，切回城内执行训练。兵力提示给出建营入口，首批十七名新兵完训。"
+      },
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-023-ev1-001403000.jpg",
+          "note": "23:23.0 第二次部署遭遇兵力不足提示"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-023-ev2-001408000.jpg",
+          "note": "23:28.0 界面出现一名患病居民死亡的通知"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-023-ev3-001420000.jpg",
+          "note": "23:40.0 首批新兵训练完成"
+        }
+      ],
+      "open_questions": [
+        "系统只说明一名患病居民死亡。录像没有标明其身份，也没有显示病亡与哪次岗位调整有关。"
+      ]
+    },
+    {
+      "index": 24,
+      "start": 1440.0,
+      "end": 1453.6,
+      "main_frame": {
+        "timestamp": 1446.8,
+        "path": "screenshots/lordrush/frames/slice-024-main-001446800.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1440.0,
+          "path": "screenshots/lordrush/frames/slice-024-ev1-001440000.jpg"
+        },
+        {
+          "timestamp": 1447.0,
+          "path": "screenshots/lordrush/frames/slice-024-ev2-001447000.jpg"
+        },
+        {
+          "timestamp": 1452.5,
+          "path": "screenshots/lordrush/frames/slice-024-ev3-001452500.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p8",
+        "name": "P8. 补兵并申请联盟 (Train and Apply)",
+        "start": 1380.0,
+        "end": 1453.6
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P8. 补兵并申请联盟 (Train and Apply)\n根据部署提示返回城镇训练新兵、申请加入联盟并扩充住房。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 查看联盟申请状态并扩充住房",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 城镇建设与升级（查看已申请联盟，返回城内建第五间房）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "联盟申请可撤回",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "两项联盟申请仍待处理，建房后出现新居民到达通知"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在申请列表与住房间切换。可见撤回按钮、住房完工和新居民提示。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/lordrush/frames/slice-024-ev1-001440000.jpg",
+          "note": "24:00.0 两项联盟申请均可撤回"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-024-ev2-001447000.jpg",
+          "note": "24:07.0 第五间住房完工并显示战力增加"
+        },
+        {
+          "frame": "screenshots/lordrush/frames/slice-024-ev3-001452500.jpg",
+          "note": "24:12.5 片尾出现新居民抵达通知"
+        }
+      ],
+      "open_questions": []
+    }
+  ],
+  "global_curves": {
+    "scale": {
+      "min": 0,
+      "max": 5
+    },
+    "points": [
+      {
+        "start": 0.0,
+        "end": 60.0,
+        "emotion": {
+          "narrative_score": 3.8,
+          "supporting_score": 3.6,
+          "intensity": 3.8,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "progression_reward",
+            "relief"
+          ],
+          "event": "逃亡中的村民第一次有了可以防守的落脚点",
+          "reason": "威廉骑马救下被追的萨拉和路易，带他们到废弃前哨，在废墟找到武器。"
+        },
+        "experience": {
+          "score": 2.9,
+          "basis": {
+            "gameplay_concentration": "先跟随人物看清追逃，再对单一目标操作",
+            "feedback_density": "建筑亮起、旗帜升起，随后居民拿起武器",
+            "goal_challenge": "从逃跑转为建立防线",
+            "interruption": "开头加载与人物对白占去前半分钟"
+          },
+          "summary": "从逃跑转为建立防线。开头加载与人物对白占去前半分钟。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "修复入口、居民战士与弓手二选一"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "full_break",
+            "reason": "点修理锤，给第一位居民选择战斗职业。先跟随人物看清追逃，再对单一目标操作。"
+          },
+          "effective_score": 3.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 60.0,
+        "end": 120.0,
+        "emotion": {
+          "narrative_score": 3.7,
+          "supporting_score": 4.0,
+          "intensity": 3.8,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "relief"
+          ],
+          "event": "首战胜利后，倒地和饥饿让玩家转向照顾具体的人",
+          "reason": "守城后路易倒下，威廉询问他多久没吃饭，萨拉主动下厨。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "拖动骑士追击不同方向的来敌",
+            "feedback_density": "敌人消失、胜利旗帜与厨房炊事相继出现",
+            "goal_challenge": "兼顾防线和守军存活",
+            "interruption": "胜利后切入对白与建造"
+          },
+          "summary": "兼顾防线和守军存活。胜利后切入对白与建造。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "摇杆移动、战斗半径和厨房岗位"
+          },
+          "repetition_context": {
+            "loop_family_id": "tower",
+            "variation": "full_break",
+            "reason": "围绕前哨清敌，建厨房并安排做饭。拖动骑士追击不同方向的来敌。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 120.0,
+        "end": 180.0,
+        "emotion": {
+          "narrative_score": 4.0,
+          "supporting_score": 3.8,
+          "intensity": 4.0,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency",
+            "combat"
+          ],
+          "event": "求援者带来的消息让建塔和战斗分工有了紧迫性",
+          "reason": "难民称叛军正在屠镇，请求庇护，威廉提出就地建立防线。"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "先看威胁从何而来，再迅速完成防线部署",
+            "feedback_density": "塔楼建成，分配人数可见，天色转暗",
+            "goal_challenge": "在敌人到达前把居民从生产转向守卫",
+            "interruption": "数次对白和教程接管视角"
+          },
+          "summary": "在敌人到达前把居民从生产转向守卫。数次对白和教程接管视角。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "两种塔的攻防差异、警钟和多人战斗分工"
+          },
+          "repetition_context": {
+            "loop_family_id": "tower",
+            "variation": "partial_break",
+            "reason": "选择弩塔、造警钟，在岗位面板分配战士和弓手。先看威胁从何而来，再迅速完成防线部署。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 180.0,
+        "end": 240.0,
+        "emotion": {
+          "narrative_score": 3.4,
+          "supporting_score": 4.3,
+          "intensity": 3.7,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency",
+            "relief"
+          ],
+          "event": "夜袭中建筑倒塌，胜利后城内出现可收的战利品",
+          "reason": "守军在营地中截击敌人，战后居民发现叛军留下的补给，威廉要求带回。"
+        },
+        "experience": {
+          "score": 4.3,
+          "basis": {
+            "gameplay_concentration": "主要操作是走位、转向和清掉接近塔楼的小队",
+            "feedback_density": "敌数递减、攻击光效、掉落物与章节卡连续出现",
+            "goal_challenge": "处理多方向来敌和设施受损",
+            "interruption": "战后切到物资对白"
+          },
+          "summary": "处理多方向来敌和设施受损。战后切到物资对白。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "战后物资与章节重建任务"
+          },
+          "repetition_context": {
+            "loop_family_id": "tower",
+            "variation": "reinforcement",
+            "reason": "沿红色来袭路径移动，依托塔火完成防守。主要操作是走位、转向和清掉接近塔楼的小队。"
+          },
+          "effective_score": 4.8,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 240.0,
+        "end": 300.0,
+        "emotion": {
+          "narrative_score": 2.6,
+          "supporting_score": 3.9,
+          "intensity": 3.0,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency",
+            "progression_reward"
+          ],
+          "event": "倒计时把平静的生产步骤放在下一次威胁之前",
+          "reason": "重建刚有进展，叛军即将入侵的横幅再次出现。"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "跟随章目标在生产建筑与镇中心之间移动",
+            "feedback_density": "木材、战力增加，入侵图标留在界面",
+            "goal_challenge": "利用战后窗口扩建",
+            "interruption": "连续领奖与章节提示打断选址"
+          },
+          "summary": "利用战后窗口扩建。连续领奖与章节提示打断选址。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "叛军入侵预告与持续倒计时"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "partial_break",
+            "reason": "修锯木厂、配生产岗位和家具，升镇中心二级。跟随章目标在生产建筑与镇中心之间移动。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 300.0,
+        "end": 360.0,
+        "emotion": {
+          "narrative_score": 2.9,
+          "supporting_score": 3.2,
+          "intensity": 3.0,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "伊莎贝尔的托付把住房容量变成眼前的人口需求",
+          "reason": "骑士伊莎贝尔护送难民到来，将他们托付给镇子后离开。"
+        },
+        "experience": {
+          "score": 3.3,
+          "basis": {
+            "gameplay_concentration": "在住处、锯木厂和镇中心间补前置",
+            "feedback_density": "两名居民到达，镇中心升级时弹出战力奖励",
+            "goal_challenge": "满足扩容与下一章前置",
+            "interruption": "升级和领奖面板较密"
+          },
+          "summary": "满足扩容与下一章前置。升级和领奖面板较密。",
+          "progression_pull": {
+            "score": 3.9,
+            "reason": "建造队列与第三章领地拓展"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "partial_break",
+            "reason": "补住房和工作台，领取章节奖励并升镇中心。在住处、锯木厂和镇中心间补前置。"
+          },
+          "effective_score": 3.8,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 360.0,
+        "end": 420.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.3,
+          "intensity": 0.7,
+          "valence": "neutral",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "对同一建筑反复点按，达到岗位开放条件后才换操作",
+          "reason": "升级光效与岗位数量清楚可见"
+        },
+        "experience": {
+          "score": 2.7,
+          "basis": {
+            "gameplay_concentration": "注意力集中在工具等级与建筑升级条",
+            "feedback_density": "升级光效与岗位数量清楚可见",
+            "goal_challenge": "补齐升阶所需的内部设施",
+            "interruption": "宝石确认和多次面板切换减慢操作"
+          },
+          "summary": "补齐升阶所需的内部设施。宝石确认和多次面板切换减慢操作。",
+          "progression_pull": {
+            "score": 3.2,
+            "reason": "长按连续升级及即时完成的消耗提示"
+          },
+          "repetition_context": {
+            "loop_family_id": "work",
+            "variation": "partial_break",
+            "reason": "先升级家具和工具，再提升建筑并打开岗位。注意力集中在工具等级与建筑升级条。"
+          },
+          "effective_score": 3.1,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 420.0,
+        "end": 480.0,
+        "emotion": {
+          "narrative_score": 3.9,
+          "supporting_score": 3.9,
+          "intensity": 3.9,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "urgency",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "小镇晋升刚完成，车队遇袭就把注意力拉回城外",
+          "reason": "萨拉一行在林间遇险，赛普勒斯击退拦路者，邀请他们坐车回镇，追兵紧随其后。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "前半处理建造，后半追踪森林里车队和敌人的位置",
+            "feedback_density": "小镇称号、伏击和反击依次出现",
+            "goal_challenge": "把遇险人员带回营地",
+            "interruption": "马车演出期间可操作步骤少"
+          },
+          "summary": "把遇险人员带回营地。马车演出期间可操作步骤少。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "小镇升级演出与赛普勒斯出场"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "partial_break",
+            "reason": "处理队列、完成镇中心升级，随后跟随林地马车。前半处理建造，后半追踪森林里车队和敌人的位置。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 480.0,
+        "end": 540.0,
+        "emotion": {
+          "narrative_score": 4.1,
+          "supporting_score": 4.5,
+          "intensity": 4.2,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "骑士倒地时战斗仍在继续，复活后的胜利换来具名队友",
+          "reason": "追兵跟到城边，赛普勒斯和守军迎敌，战后他成为可用英雄。"
+        },
+        "experience": {
+          "score": 4.3,
+          "basis": {
+            "gameplay_concentration": "前段主动走位，倒地后等待同伴和塔继续攻击",
+            "feedback_density": "敌数、复活秒数、英雄卡和新玩法入口先后兑现",
+            "goal_challenge": "守住被追兵逼近的城市",
+            "interruption": "倒地期间暂时失去控制"
+          },
+          "summary": "守住被追兵逼近的城市。倒地期间暂时失去控制。",
+          "progression_pull": {
+            "score": 4.7,
+            "reason": "战斗复活倒计时、SR 赛普勒斯和征战入口"
+          },
+          "repetition_context": {
+            "loop_family_id": "tower",
+            "variation": "partial_break",
+            "reason": "骑士绕塔作战，倒地等待复活，再清掉余敌。前段主动走位，倒地后等待同伴和塔继续攻击。"
+          },
+          "effective_score": 4.9,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 540.0,
+        "end": 600.0,
+        "emotion": {
+          "narrative_score": 2.6,
+          "supporting_score": 4.0,
+          "intensity": 3.0,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "守城所得的新英雄立刻有了独立的战斗用途",
+          "reason": "赛普勒斯提出反击叛军，队伍沿石道主动出征。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "由自由走位转向布阵和释放技能",
+            "feedback_density": "技能、胜利页和下一关直接相连",
+            "goal_challenge": "学会编队并在战斗中施放技能",
+            "interruption": "每关之间经过结算"
+          },
+          "summary": "学会编队并在战斗中施放技能。每关之间经过结算。",
+          "progression_pull": {
+            "score": 4.4,
+            "reason": "英雄站位、主动技能和连续挑战"
+          },
+          "repetition_context": {
+            "loop_family_id": "conquest",
+            "variation": "full_break",
+            "reason": "快速部署赛普勒斯，点头像施放技能，打完前两关。由自由走位转向布阵和释放技能。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 600.0,
+        "end": 660.0,
+        "emotion": {
+          "narrative_score": 2.5,
+          "supporting_score": 3.6,
+          "intensity": 2.8,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "从自己应付所有事务过渡到招募新帮手",
+          "reason": "威廉感叹难以独自兼顾事务，赛普勒斯建议他到英雄大厅寻求帮手。"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "战后在多个城内目标间切换",
+            "feedback_density": "诊所落成、新居民到达并抽到 SR 英雄",
+            "goal_challenge": "利用新设施扩充人手",
+            "interruption": "评价弹窗与招募演出穿插"
+          },
+          "summary": "利用新设施扩充人手。评价弹窗与招募演出穿插。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "诊所、英雄大厅和高级招募"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "full_break",
+            "reason": "返回城镇领章奖，建新设施并进行首次招募。战后在多个城内目标间切换。"
+          },
+          "effective_score": 4.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 660.0,
+        "end": 720.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "经营端有医护岗位，战斗端有新英雄和经验回报",
+          "reason": "个人战力变化、岗位填充、宝箱开启"
+        },
+        "experience": {
+          "score": 3.3,
+          "basis": {
+            "gameplay_concentration": "在英雄、诊所和招募三个面板切换",
+            "feedback_density": "个人战力变化、岗位填充、宝箱开启",
+            "goal_challenge": "把新设施和培养资源用起来",
+            "interruption": "每次操作都需要回退或切页"
+          },
+          "summary": "把新设施和培养资源用起来。每次操作都需要回退或切页。",
+          "progression_pull": {
+            "score": 3.7,
+            "reason": "经验提升属性和诊所岗位"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "给赛普勒斯投入经验、配置诊所人员并招募。在英雄、诊所和招募三个面板切换。"
+          },
+          "effective_score": 3.7,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 720.0,
+        "end": 780.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.5,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "progression_reward",
+            "combat",
+            "urgency"
+          ],
+          "event": "英雄等级与战力提升后，立即回到需要走位的守城",
+          "reason": "战力变化和五十五名敌人的计数形成新目标"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "主要在升级面板操作，末段转入实时走位",
+            "feedback_density": "战力变化和五十五名敌人的计数形成新目标",
+            "goal_challenge": "将养成收益带进下一场防守",
+            "interruption": "中段经验道具面板占时"
+          },
+          "summary": "将养成收益带进下一场防守。中段经验道具面板占时。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "同一英雄升到十一级后重新上场"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "reinforcement",
+            "reason": "推进锯木厂和住房，使用英雄经验并返回营地。主要在升级面板操作，末段转入实时走位。"
+          },
+          "effective_score": 4.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 780.0,
+        "end": 840.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.2,
+          "intensity": 1.3,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "塔防重新要求持续操作，胜利后回到熟悉的建设节奏",
+          "reason": "倒数由五十五降到零，胜利页结算资源"
+        },
+        "experience": {
+          "score": 4.2,
+          "basis": {
+            "gameplay_concentration": "骑士要持续调整位置以接住多路敌人",
+            "feedback_density": "倒数由五十五降到零，胜利页结算资源",
+            "goal_challenge": "让来敌进入骑士与塔的覆盖范围",
+            "interruption": "结算后由住房建设接管"
+          },
+          "summary": "让来敌进入骑士与塔的覆盖范围。结算后由住房建设接管。",
+          "progression_pull": {
+            "score": 3.9,
+            "reason": "让来敌进入骑士与塔的覆盖范围"
+          },
+          "repetition_context": {
+            "loop_family_id": "tower",
+            "variation": "partial_break",
+            "reason": "移动骑士，绕着防御塔清敌，再返回镇内升级住房。骑士要持续调整位置以接住多路敌人。"
+          },
+          "effective_score": 4.7,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 840.0,
+        "end": 900.0,
+        "emotion": {
+          "narrative_score": 1.4,
+          "supporting_score": 3.0,
+          "intensity": 1.9,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "多次住房升级之后，章节切换给出新的生产目标",
+          "reason": "赛普勒斯建议用加速道具提前收工。"
+        },
+        "experience": {
+          "score": 2.9,
+          "basis": {
+            "gameplay_concentration": "主要围绕房内家具反复操作",
+            "feedback_density": "进度条、章节奖励与新章卡清楚可见",
+            "goal_challenge": "补足房屋等级解锁下一个章节",
+            "interruption": "房间面板和连续领奖步骤较多"
+          },
+          "summary": "补足房屋等级解锁下一个章节。房间面板和连续领奖步骤较多。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "第五章开采铁矿、建造加速教程"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "reinforcement",
+            "reason": "升级床和家具，完成四章任务，启动镇中心升级。主要围绕房内家具反复操作。"
+          },
+          "effective_score": 3.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 900.0,
+        "end": 960.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.0,
+          "intensity": 0.9,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "出现了新资源，实际操作沿用先升设施再升建筑的规则",
+          "reason": "建筑解锁、完工与战力增加连续反馈"
+        },
+        "experience": {
+          "score": 3.2,
+          "basis": {
+            "gameplay_concentration": "短暂浏览签到和成长入口，随后集中投入铁矿",
+            "feedback_density": "建筑解锁、完工与战力增加连续反馈",
+            "goal_challenge": "将新铁矿推向五级并备足工人",
+            "interruption": "多个新入口穿插在生产步骤中"
+          },
+          "summary": "将新铁矿推向五级并备足工人。多个新入口穿插在生产步骤中。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "铁矿、七日签到和成长任务"
+          },
+          "repetition_context": {
+            "loop_family_id": "work",
+            "variation": "partial_break",
+            "reason": "加速完成镇中心五级，建矿后反复升级内部工位。短暂浏览签到和成长入口，随后集中投入铁矿。"
+          },
+          "effective_score": 3.7,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 960.0,
+        "end": 1020.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.8,
+          "intensity": 0.8,
+          "valence": "mixed",
+          "drivers": [
+            "environment_pressure",
+            "progression_reward"
+          ],
+          "event": "系统首次把病患风险与居民日常需求放在同一面板说明",
+          "reason": "分配确认和铁矿升级成功先后出现"
+        },
+        "experience": {
+          "score": 3.2,
+          "basis": {
+            "gameplay_concentration": "主要观察岗位与需求，再返回城内操作",
+            "feedback_density": "分配确认和铁矿升级成功先后出现",
+            "goal_challenge": "在多个生产点之间安排有限人口",
+            "interruption": "教程覆盖面板并要求逐项点按"
+          },
+          "summary": "在多个生产点之间安排有限人口。教程覆盖面板并要求逐项点按。",
+          "progression_pull": {
+            "score": 3.6,
+            "reason": "居民基本需求、健康和工作状态面板"
+          },
+          "repetition_context": {
+            "loop_family_id": "work",
+            "variation": "partial_break",
+            "reason": "查看居民健康需求、分配岗位、将矿升到五级。主要观察岗位与需求，再返回城内操作。"
+          },
+          "effective_score": 3.6,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1020.0,
+        "end": 1080.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.4,
+          "intensity": 0.7,
+          "valence": "neutral",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "任务页将玩家从城建引回征战与英雄养成",
+          "reason": "增长目标列出厨房等级、英雄等级与征战进度"
+        },
+        "experience": {
+          "score": 2.7,
+          "basis": {
+            "gameplay_concentration": "在房屋、任务、英雄列表间寻找下一步",
+            "feedback_density": "增长目标列出厨房等级、英雄等级与征战进度",
+            "goal_challenge": "选择能推进章节的目标",
+            "interruption": "需要多次进出菜单"
+          },
+          "summary": "选择能推进章节的目标。需要多次进出菜单。",
+          "progression_pull": {
+            "score": 3.5,
+            "reason": "选择能推进章节的目标"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "reinforcement",
+            "reason": "看第四间住房、成长任务及已解锁英雄。在房屋、任务、英雄列表间寻找下一步。"
+          },
+          "effective_score": 3.1,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1080.0,
+        "end": 1140.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.7,
+          "intensity": 1.1,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "新队员和自动施法改变了战斗中的手动操作量",
+          "reason": "敌人倒下、关卡递增、自动施法按钮点亮"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "重新布阵后主要看两名英雄的技能状态",
+            "feedback_density": "敌人倒下、关卡递增、自动施法按钮点亮",
+            "goal_challenge": "用双英雄阵容对付更高战力的对手",
+            "interruption": "关卡间仍有结算与布阵"
+          },
+          "summary": "用双英雄阵容对付更高战力的对手。关卡间仍有结算与布阵。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "自动释放英雄技能，战斗加速有第十关门槛"
+          },
+          "repetition_context": {
+            "loop_family_id": "conquest",
+            "variation": "partial_break",
+            "reason": "布阵并释放技能，进入第六关的自动施法教程。重新布阵后主要看两名英雄的技能状态。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1140.0,
+        "end": 1200.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.8,
+          "intensity": 0.8,
+          "valence": "neutral",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "同一战场连续出现，回到路线领取收益形成短暂停顿",
+          "reason": "关卡编号和奖励箱持续更新"
+        },
+        "experience": {
+          "score": 3.1,
+          "basis": {
+            "gameplay_concentration": "阵容基本固定，关注技能冷却与胜负",
+            "feedback_density": "关卡编号和奖励箱持续更新",
+            "goal_challenge": "稳定推进到章节要求的第十关",
+            "interruption": "自动战斗与相似结算反复出现"
+          },
+          "summary": "稳定推进到章节要求的第十关。自动战斗与相似结算反复出现。",
+          "progression_pull": {
+            "score": 3.5,
+            "reason": "征战路线宝箱与挂机收益"
+          },
+          "repetition_context": {
+            "loop_family_id": "conquest",
+            "variation": "reinforcement",
+            "reason": "让双英雄连续作战，在路线上查看宝箱。阵容基本固定，关注技能冷却与胜负。"
+          },
+          "effective_score": 3.5,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1200.0,
+        "end": 1260.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.7,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "第九关一名英雄头像变灰，第十关对方战力明显上升",
+          "reason": "第十关战力对比明确，双方持续交换技能"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "视线集中在存活英雄、敌方血量和战力差",
+            "feedback_density": "第十关战力对比明确，双方持续交换技能",
+            "goal_challenge": "以 49,040 的编队对阵 63,134 的敌人",
+            "interruption": "第九关与第十关之间经历结算与重新开战"
+          },
+          "summary": "以 49,040 的编队对阵 63,134 的敌人。第九关与第十关之间经历结算与重新开战。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "以 49,040 的编队对阵 63,134 的敌人"
+          },
+          "repetition_context": {
+            "loop_family_id": "conquest",
+            "variation": "reinforcement",
+            "reason": "沿用双英雄阵容，观察技能和倒地状态。视线集中在存活英雄、敌方血量和战力差。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 3
+          }
+        }
+      },
+      {
+        "start": 1260.0,
+        "end": 1320.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.6,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "environment_pressure",
+            "progression_reward"
+          ],
+          "event": "第十关收益解锁治理目标，签章后立即可见工人抱怨",
+          "reason": "政令盖章并显示生效，石料包逐份补入"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "从胜利结算转到政令效果和资源缺口",
+            "feedback_density": "政令盖章并显示生效，石料包逐份补入",
+            "goal_challenge": "是否接受加班的士气代价，如何补齐升级资源",
+            "interruption": "资源包使用需要反复点按"
+          },
+          "summary": "是否接受加班的士气代价，如何补齐升级资源。资源包使用需要反复点按。",
+          "progression_pull": {
+            "score": 4.4,
+            "reason": "第六章法院、政令消耗与士气代价"
+          },
+          "repetition_context": {
+            "loop_family_id": "law",
+            "variation": "full_break",
+            "reason": "回城领第五章奖励、颁布紧急动员，用资源包补差额。从胜利结算转到政令效果和资源缺口。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1320.0,
+        "end": 1380.0,
+        "emotion": {
+          "narrative_score": 1.6,
+          "supporting_score": 4.4,
+          "intensity": 2.4,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "从点击城内建筑转为选择坐标和派遣队伍，目标范围首次扩大",
+          "reason": "赛普勒斯在野外活动界面继续引导行动。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "视线依次转向瞭望塔、世界坐标、难民营和行军线",
+            "feedback_density": "可见队伍出发与抵达，随后能选择野兽",
+            "goal_challenge": "首次组织有距离和行程的野外行动",
+            "interruption": "经过望远镜演出与地图转场"
+          },
+          "summary": "首次组织有距离和行程的野外行动。经过望远镜演出与地图转场。",
+          "progression_pull": {
+            "score": 4.8,
+            "reason": "有王国坐标的世界地图、野外救援和行军队列"
+          },
+          "repetition_context": {
+            "loop_family_id": "",
+            "variation": "full_break",
+            "reason": "从望远镜转入世界地图，救难民并挑选野外目标。视线依次转向瞭望塔、世界坐标、难民营和行军线。"
+          },
+          "effective_score": 4.7,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 0
+          }
+        }
+      },
+      {
+        "start": 1380.0,
+        "end": 1440.0,
+        "emotion": {
+          "narrative_score": 3.3,
+          "supporting_score": 3.8,
+          "intensity": 3.4,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "environment_pressure",
+            "progression_reward"
+          ],
+          "event": "扩军的正反馈中插入一条居民病亡通知，人口由十四降到十三",
+          "reason": "回城时系统提示一名患病居民死亡，随后兵营完工。"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "在野外遭遇兵力门槛后，切回城内执行训练",
+            "feedback_density": "兵力提示给出建营入口，首批十七名新兵完训",
+            "goal_challenge": "让下一次派遣有足够兵力",
+            "interruption": "病亡通知短暂浮现，训练后转入联盟页"
+          },
+          "summary": "让下一次派遣有足够兵力。病亡通知短暂浮现，训练后转入联盟页。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "步兵营、首批新兵与联盟入口"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "partial_break",
+            "reason": "查看野外战果，再次部署时收到提示，回城建营和训练。在野外遭遇兵力门槛后，切回城内执行训练。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1440.0,
+        "end": 1453.6,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 2.6,
+          "intensity": 0.8,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "两项联盟申请仍待处理，建房后出现新居民到达通知",
+          "reason": "可见撤回按钮、住房完工和新居民提示"
+        },
+        "experience": {
+          "score": 2.9,
+          "basis": {
+            "gameplay_concentration": "在申请列表与住房间切换",
+            "feedback_density": "可见撤回按钮、住房完工和新居民提示",
+            "goal_challenge": "增加空床以接收人口",
+            "interruption": "片段在新居民提示后结束"
+          },
+          "summary": "增加空床以接收人口。片段在新居民提示后结束。",
+          "progression_pull": {
+            "score": 3.3,
+            "reason": "联盟申请可撤回"
+          },
+          "repetition_context": {
+            "loop_family_id": "build",
+            "variation": "reinforcement",
+            "reason": "查看已申请联盟，返回城内建第五间房。在申请列表与住房间切换。"
+          },
+          "effective_score": 3.3,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      }
+    ],
+    "experience_model": {
+      "version": "progression-repetition-v1",
+      "parameters": {
+        "progression_weight": 0.6,
+        "penalty_step": 0.2,
+        "penalty_cap": 1.2,
+        "partial_recovery": 2
+      }
+    }
+  },
+  "global_loops": {
+    "scope": {
+      "start": 0,
+      "end": 1354.0,
+      "end_label": "首次进入 SLG 世界地图",
+      "outside_exit_label": "野外救援与征兵"
+    },
+    "macro_loops": [
+      {
+        "id": "settlement",
+        "title": "城镇经营",
+        "summary": "修复据点，安排居民工作，靠产出与章节奖励扩建。",
+        "accent": "settlement"
+      },
+      {
+        "id": "expedition",
+        "title": "守城与征战",
+        "summary": "先在营地操控骑士抗敌，再将英雄派上独立关卡。",
+        "accent": "expedition"
+      },
+      {
+        "id": "hero_growth",
+        "title": "英雄养成",
+        "summary": "得到具名英雄、投入经验，再把养成结果带回战场。",
+        "accent": "hero_growth"
+      }
+    ],
+    "loop_families": [
+      {
+        "id": "build",
+        "title": "城镇建设与升级",
+        "summary": "满足前置条件，建造或升级建筑，解锁下一项城镇功能。",
+        "accent": "building_growth"
+      },
+      {
+        "id": "work",
+        "title": "设施与岗位",
+        "summary": "升级家具与生产台，分配居民，让工作场所投入使用。",
+        "accent": "building_production"
+      },
+      {
+        "id": "tower",
+        "title": "营地防守",
+        "summary": "编配居民、移动骑士，依托防御塔击退一波来敌。",
+        "accent": "heating_boost"
+      },
+      {
+        "id": "conquest",
+        "title": "英雄编队征战",
+        "summary": "选英雄出击，释放技能、领取战利品、挑战下一关。",
+        "accent": "expedition_progression"
+      },
+      {
+        "id": "hero",
+        "title": "招募与提升英雄",
+        "summary": "通过招募或战斗获得英雄，用经验道具升级。",
+        "accent": "hero_growth"
+      },
+      {
+        "id": "law",
+        "title": "法院政令",
+        "summary": "使用领主点数颁布政令，获得工作效果并承受士气代价。",
+        "accent": "law_system"
+      }
+    ],
+    "nodes": [
+      {
+        "type": "transition",
+        "id": "la1",
+        "title": "救援后寻找安身地",
+        "summary": "威廉救下遭追击的村民，把他们带到一处废弃前哨。",
+        "slice_indices": [
+          0
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-000-ev1-000021000.jpg",
+          "screenshots/lordrush/frames/slice-000-ev2-000034000.jpg",
+          "screenshots/lordrush/frames/slice-000-ev3-000053000.jpg"
+        ]
+      },
+      {
+        "type": "micro_loop",
+        "id": "la2",
+        "title": "把废弃前哨修成据点",
+        "summary": "据点升起旗帜，废墟中找到武器",
+        "slice_indices": [
+          0
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-000-ev1-000021000.jpg",
+          "screenshots/lordrush/frames/slice-000-ev2-000034000.jpg",
+          "screenshots/lordrush/frames/slice-000-ev3-000053000.jpg"
+        ],
+        "motivation": "获救的两人需要一个能落脚的地方",
+        "behaviors": [
+          "点建筑上方的修理锤，等待前哨修复"
+        ],
+        "reward": "据点升起旗帜，废墟中找到武器",
+        "next_motivation": "追兵赶到，需要有人防守",
+        "loop_family_id": "build",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la3",
+        "title": "为第一波来敌编配守军",
+        "summary": "首波敌人清零，弹出胜利旗帜",
+        "slice_indices": [
+          0,
+          1
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-000-ev1-000021000.jpg",
+          "screenshots/lordrush/frames/slice-000-ev2-000034000.jpg",
+          "screenshots/lordrush/frames/slice-000-ev3-000053000.jpg",
+          "screenshots/lordrush/frames/slice-001-ev1-000062000.jpg",
+          "screenshots/lordrush/frames/slice-001-ev2-000100000.jpg",
+          "screenshots/lordrush/frames/slice-001-ev3-000116000.jpg"
+        ],
+        "motivation": "前哨有武器但缺少守卫",
+        "behaviors": [
+          "选择居民战斗角色，拖动骑士在塔旁作战"
+        ],
+        "reward": "首波敌人清零，弹出胜利旗帜",
+        "next_motivation": "检查倒地的路易",
+        "loop_family_id": "tower",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la4",
+        "title": "建厨房为路易供餐",
+        "summary": "萨拉完成餐食，一行人进食",
+        "slice_indices": [
+          1,
+          2
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-001-ev1-000062000.jpg",
+          "screenshots/lordrush/frames/slice-001-ev2-000100000.jpg",
+          "screenshots/lordrush/frames/slice-001-ev3-000116000.jpg",
+          "screenshots/lordrush/frames/slice-002-ev1-000140000.jpg",
+          "screenshots/lordrush/frames/slice-002-ev2-000148000.jpg",
+          "screenshots/lordrush/frames/slice-002-ev3-000164000.jpg"
+        ],
+        "motivation": "路易倒地，威廉询问他上次何时吃过饭",
+        "behaviors": [
+          "建设厨房并让萨拉做饭"
+        ],
+        "reward": "萨拉完成餐食，一行人进食",
+        "next_motivation": "在前哨接纳更多逃难的人",
+        "loop_family_id": "work",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la5",
+        "title": "动员居民守住前哨",
+        "summary": "夜袭结束，在营地发现敌人留下的物资",
+        "slice_indices": [
+          2,
+          3
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-002-ev1-000140000.jpg",
+          "screenshots/lordrush/frames/slice-002-ev2-000148000.jpg",
+          "screenshots/lordrush/frames/slice-002-ev3-000164000.jpg",
+          "screenshots/lordrush/frames/slice-003-ev1-000187000.jpg",
+          "screenshots/lordrush/frames/slice-003-ev2-000206000.jpg",
+          "screenshots/lordrush/frames/slice-003-ev3-000235000.jpg"
+        ],
+        "motivation": "难民报告叛军屠镇",
+        "behaviors": [
+          "建弩塔、敲警钟、分配战士弓手，沿敌人红线移动"
+        ],
+        "reward": "夜袭结束，在营地发现敌人留下的物资",
+        "next_motivation": "用缴获的补给重建城镇",
+        "loop_family_id": "tower",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la6",
+        "title": "修复锯木厂并提升镇中心",
+        "summary": "镇中心升至二级，入侵倒计时出现",
+        "slice_indices": [
+          4
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-004-ev1-000246000.jpg",
+          "screenshots/lordrush/frames/slice-004-ev2-000269000.jpg",
+          "screenshots/lordrush/frames/slice-004-ev3-000270000.jpg"
+        ],
+        "motivation": "重建目标要求恢复木料生产",
+        "behaviors": [
+          "建起锯木厂并完成镇中心所需前置"
+        ],
+        "reward": "镇中心升至二级，入侵倒计时出现",
+        "next_motivation": "增加住房以容纳新居民",
+        "loop_family_id": "build",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la7",
+        "title": "接收难民并扩建住房",
+        "summary": "居民到达，镇中心三级开放领地扩展任务",
+        "slice_indices": [
+          4,
+          5
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-004-ev1-000246000.jpg",
+          "screenshots/lordrush/frames/slice-004-ev2-000269000.jpg",
+          "screenshots/lordrush/frames/slice-004-ev3-000270000.jpg",
+          "screenshots/lordrush/frames/slice-005-ev1-000308000.jpg",
+          "screenshots/lordrush/frames/slice-005-ev2-000321000.jpg",
+          "screenshots/lordrush/frames/slice-005-ev3-000347000.jpg"
+        ],
+        "motivation": "伊莎贝尔带来需要安置的新居民",
+        "behaviors": [
+          "扩充住宅和家具，补齐镇中心升级条件"
+        ],
+        "reward": "居民到达，镇中心三级开放领地扩展任务",
+        "next_motivation": "建设采石场作为下一处生产点",
+        "loop_family_id": "build",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la8",
+        "title": "给采石场升级并配人",
+        "summary": "三级采石场出现两个岗位",
+        "slice_indices": [
+          6
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-006-ev1-000376000.jpg",
+          "screenshots/lordrush/frames/slice-006-ev2-000390000.jpg",
+          "screenshots/lordrush/frames/slice-006-ev3-000406000.jpg"
+        ],
+        "motivation": "章节要求增加石料产能",
+        "behaviors": [
+          "升级矿内设施，抬升建筑等级并配置居民"
+        ],
+        "reward": "三级采石场出现两个岗位",
+        "next_motivation": "继续为城镇升级备料",
+        "loop_family_id": "work",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la9",
+        "title": "从前哨升为小镇",
+        "summary": "Small Town 晋升演出出现",
+        "slice_indices": [
+          7
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-007-ev1-000440000.jpg",
+          "screenshots/lordrush/frames/slice-007-ev2-000456000.jpg",
+          "screenshots/lordrush/frames/slice-007-ev3-000474000.jpg"
+        ],
+        "motivation": "章节要求镇中心升到四级",
+        "behaviors": [
+          "处理建造队列，升镇中心并完成建设"
+        ],
+        "reward": "Small Town 晋升演出出现",
+        "next_motivation": "城外马车带回新的防守事件",
+        "loop_family_id": "build",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la10",
+        "title": "和马车援军击退追兵",
+        "summary": "来敌清零，防守结束",
+        "slice_indices": [
+          8
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-008-ev1-000508000.jpg",
+          "screenshots/lordrush/frames/slice-008-ev2-000519000.jpg",
+          "screenshots/lordrush/frames/slice-008-ev3-000537000.jpg"
+        ],
+        "motivation": "追兵紧随马车抵达镇边",
+        "behaviors": [
+          "与赛普勒斯和防御塔并肩作战，倒地复活后继续清敌"
+        ],
+        "reward": "来敌清零，防守结束",
+        "next_motivation": "把作战伙伴纳入英雄队伍",
+        "loop_family_id": "tower",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la11",
+        "title": "赛普勒斯加入守军",
+        "summary": "获得英雄卡，征战入口解锁",
+        "slice_indices": [
+          8
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-008-ev1-000508000.jpg",
+          "screenshots/lordrush/frames/slice-008-ev2-000519000.jpg",
+          "screenshots/lordrush/frames/slice-008-ev3-000537000.jpg"
+        ],
+        "motivation": "守住马车后有可招揽的伙伴",
+        "behaviors": [
+          "完成战后对白并收下 SR 赛普勒斯"
+        ],
+        "reward": "获得英雄卡，征战入口解锁",
+        "next_motivation": "把新英雄部署到第一关",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la12",
+        "title": "首次部署赛普勒斯征战",
+        "summary": "第三关结算后可返回小镇领章奖",
+        "slice_indices": [
+          9,
+          10
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-009-ev1-000547000.jpg",
+          "screenshots/lordrush/frames/slice-009-ev2-000560000.jpg",
+          "screenshots/lordrush/frames/slice-009-ev3-000567000.jpg",
+          "screenshots/lordrush/frames/slice-010-ev1-000614000.jpg",
+          "screenshots/lordrush/frames/slice-010-ev2-000625000.jpg",
+          "screenshots/lordrush/frames/slice-010-ev3-000654000.jpg"
+        ],
+        "motivation": "赛普勒斯提出反击",
+        "behaviors": [
+          "快速部署，手动施放技能，连续挑战前三关"
+        ],
+        "reward": "第三关结算后可返回小镇领章奖",
+        "next_motivation": "获得新建筑和招募手段",
+        "loop_family_id": "conquest",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la13",
+        "title": "建英雄大厅并招募新英雄",
+        "summary": "出现新的 SR 英雄，阵容有了第二人选",
+        "slice_indices": [
+          10,
+          11
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-010-ev1-000614000.jpg",
+          "screenshots/lordrush/frames/slice-010-ev2-000625000.jpg",
+          "screenshots/lordrush/frames/slice-010-ev3-000654000.jpg",
+          "screenshots/lordrush/frames/slice-011-ev1-000675000.jpg",
+          "screenshots/lordrush/frames/slice-011-ev2-000690000.jpg",
+          "screenshots/lordrush/frames/slice-011-ev3-000702000.jpg"
+        ],
+        "motivation": "威廉需要帮手处理镇内外事务",
+        "behaviors": [
+          "按赛普勒斯提示建英雄大厅并招募"
+        ],
+        "reward": "出现新的 SR 英雄，阵容有了第二人选",
+        "next_motivation": "以经验道具继续培养可上阵英雄",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la14",
+        "title": "为诊所配置居民",
+        "summary": "后续岗位总览显示诊所一人上岗",
+        "slice_indices": [
+          10,
+          11
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-010-ev1-000614000.jpg",
+          "screenshots/lordrush/frames/slice-010-ev2-000625000.jpg",
+          "screenshots/lordrush/frames/slice-010-ev3-000654000.jpg",
+          "screenshots/lordrush/frames/slice-011-ev1-000675000.jpg",
+          "screenshots/lordrush/frames/slice-011-ev2-000690000.jpg",
+          "screenshots/lordrush/frames/slice-011-ev3-000702000.jpg"
+        ],
+        "motivation": "诊所已经落成，当前没有医护人员",
+        "behaviors": [
+          "打开诊所岗位并分配一名居民"
+        ],
+        "reward": "后续岗位总览显示诊所一人上岗",
+        "next_motivation": "其他岗位也需要分配有限居民",
+        "loop_family_id": "work",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la15",
+        "title": "把经验投入赛普勒斯",
+        "summary": "英雄从二级提升到十一级，个人战力达 22,720",
+        "slice_indices": [
+          11,
+          12
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-011-ev1-000675000.jpg",
+          "screenshots/lordrush/frames/slice-011-ev2-000690000.jpg",
+          "screenshots/lordrush/frames/slice-011-ev3-000702000.jpg",
+          "screenshots/lordrush/frames/slice-012-ev1-000735000.jpg",
+          "screenshots/lordrush/frames/slice-012-ev2-000750000.jpg",
+          "screenshots/lordrush/frames/slice-012-ev3-000774000.jpg"
+        ],
+        "motivation": "即将面临守城与更高征战关卡",
+        "behaviors": [
+          "多次投入经验，查看英雄属性"
+        ],
+        "reward": "英雄从二级提升到十一级，个人战力达 22,720",
+        "next_motivation": "让养成后的英雄进入后续战斗",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la16",
+        "title": "击退五十五名来敌",
+        "summary": "胜利界面发放面包、木材等物资",
+        "slice_indices": [
+          12,
+          13
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-012-ev1-000735000.jpg",
+          "screenshots/lordrush/frames/slice-012-ev2-000750000.jpg",
+          "screenshots/lordrush/frames/slice-012-ev3-000774000.jpg",
+          "screenshots/lordrush/frames/slice-013-ev1-000786000.jpg",
+          "screenshots/lordrush/frames/slice-013-ev2-000797000.jpg",
+          "screenshots/lordrush/frames/slice-013-ev3-000814000.jpg"
+        ],
+        "motivation": "新一轮敌人从多个方向接近",
+        "behaviors": [
+          "移动骑士配合塔火清除红线上的敌人"
+        ],
+        "reward": "胜利界面发放面包、木材等物资",
+        "next_motivation": "返回住宅推进第四章",
+        "loop_family_id": "tower",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la17",
+        "title": "补齐住房前置并升五级镇中心",
+        "summary": "第四章结束，第五章铁矿开放",
+        "slice_indices": [
+          13,
+          14,
+          15
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-013-ev1-000786000.jpg",
+          "screenshots/lordrush/frames/slice-013-ev2-000797000.jpg",
+          "screenshots/lordrush/frames/slice-013-ev3-000814000.jpg",
+          "screenshots/lordrush/frames/slice-014-ev1-000850000.jpg",
+          "screenshots/lordrush/frames/slice-014-ev2-000868000.jpg",
+          "screenshots/lordrush/frames/slice-014-ev3-000890000.jpg",
+          "screenshots/lordrush/frames/slice-015-ev1-000900000.jpg",
+          "screenshots/lordrush/frames/slice-015-ev2-000907000.jpg",
+          "screenshots/lordrush/frames/slice-015-ev3-000940000.jpg"
+        ],
+        "motivation": "章节要求第三间房达到三级",
+        "behaviors": [
+          "补家具、升房屋，使用建造加速完成镇中心"
+        ],
+        "reward": "第四章结束，第五章铁矿开放",
+        "next_motivation": "开矿并填满岗位",
+        "loop_family_id": "build",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la18",
+        "title": "把铁矿升至五级",
+        "summary": "矿井升级成功，铁矿条件达成",
+        "slice_indices": [
+          15,
+          16
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-015-ev1-000900000.jpg",
+          "screenshots/lordrush/frames/slice-015-ev2-000907000.jpg",
+          "screenshots/lordrush/frames/slice-015-ev3-000940000.jpg",
+          "screenshots/lordrush/frames/slice-016-ev1-000970000.jpg",
+          "screenshots/lordrush/frames/slice-016-ev2-000980000.jpg",
+          "screenshots/lordrush/frames/slice-016-ev3-001010000.jpg"
+        ],
+        "motivation": "第五章要求提升铁矿产能",
+        "behaviors": [
+          "升级铁砧和建筑，在岗位面板调配居民"
+        ],
+        "reward": "矿井升级成功，铁矿条件达成",
+        "next_motivation": "通过征战满足剩余章节目标",
+        "loop_family_id": "work",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la19",
+        "title": "双英雄打到第六关",
+        "summary": "打过第四与第五关，第六关出现自动技能教程",
+        "slice_indices": [
+          18
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-018-ev1-001080000.jpg",
+          "screenshots/lordrush/frames/slice-018-ev2-001110000.jpg",
+          "screenshots/lordrush/frames/slice-018-ev3-001126000.jpg"
+        ],
+        "motivation": "成长与章节目标需要继续征战",
+        "behaviors": [
+          "部署两名英雄，使用主动技能，切换自动施法"
+        ],
+        "reward": "打过第四与第五关，第六关出现自动技能教程",
+        "next_motivation": "朝第十关继续推进",
+        "loop_family_id": "conquest",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la20",
+        "title": "击败第十关对手",
+        "summary": "胜利后可领取第五章奖励",
+        "slice_indices": [
+          19,
+          20,
+          21
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-019-ev1-001155000.jpg",
+          "screenshots/lordrush/frames/slice-019-ev2-001160000.jpg",
+          "screenshots/lordrush/frames/slice-019-ev3-001175000.jpg",
+          "screenshots/lordrush/frames/slice-020-ev1-001205000.jpg",
+          "screenshots/lordrush/frames/slice-020-ev2-001230000.jpg",
+          "screenshots/lordrush/frames/slice-020-ev3-001240000.jpg",
+          "screenshots/lordrush/frames/slice-021-ev1-001270000.jpg",
+          "screenshots/lordrush/frames/slice-021-ev2-001302000.jpg",
+          "screenshots/lordrush/frames/slice-021-ev3-001309000.jpg"
+        ],
+        "motivation": "第五章最后要求打通征战第十关",
+        "behaviors": [
+          "沿用双英雄，连续挑战编号关卡并击败更高战力的对手"
+        ],
+        "reward": "胜利后可领取第五章奖励",
+        "next_motivation": "第六章要求建法院并试用政令",
+        "loop_family_id": "conquest",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "la21",
+        "title": "建法院并颁布紧急动员",
+        "summary": "政令盖章生效，界面显示持续时间",
+        "slice_indices": [
+          21
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-021-ev1-001270000.jpg",
+          "screenshots/lordrush/frames/slice-021-ev2-001302000.jpg",
+          "screenshots/lordrush/frames/slice-021-ev3-001309000.jpg"
+        ],
+        "motivation": "下一章要求启用领主政令",
+        "behaviors": [
+          "建成法院，查看紧急动员的加班和士气代价并消耗五万点"
+        ],
+        "reward": "政令盖章生效，界面显示持续时间",
+        "next_motivation": "再补齐升镇中心所缺的石料和铁",
+        "loop_family_id": "law",
+        "confidence": 0.94
+      },
+      {
+        "type": "end",
+        "id": "la22",
+        "title": "首次进入 SLG 世界地图",
+        "summary": "镇中心六级后建成瞭望塔，世界地图开始提供野外坐标、难民营与行军。",
+        "slice_indices": [
+          22
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-022-ev1-001345000.jpg",
+          "screenshots/lordrush/frames/slice-022-ev2-001354000.jpg",
+          "screenshots/lordrush/frames/slice-022-ev3-001360000.jpg"
+        ]
+      },
+      {
+        "type": "outside_exit",
+        "id": "la23",
+        "title": "野外救援与征兵",
+        "summary": "世界救援和打狼引出兵力不足提示，返回城镇建步兵营。",
+        "slice_indices": [
+          23
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/lordrush/frames/slice-023-ev1-001403000.jpg",
+          "screenshots/lordrush/frames/slice-023-ev2-001408000.jpg",
+          "screenshots/lordrush/frames/slice-023-ev3-001420000.jpg"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "la1",
+        "to": "la2",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la2",
+        "to": "la3",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la3",
+        "to": "la4",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la4",
+        "to": "la5",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la5",
+        "to": "la6",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la6",
+        "to": "la7",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la7",
+        "to": "la8",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la8",
+        "to": "la9",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la9",
+        "to": "la10",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la10",
+        "to": "la11",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la11",
+        "to": "la12",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la12",
+        "to": "la13",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la13",
+        "to": "la14",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la14",
+        "to": "la15",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la15",
+        "to": "la16",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la16",
+        "to": "la17",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la17",
+        "to": "la18",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la18",
+        "to": "la19",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la19",
+        "to": "la20",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la20",
+        "to": "la21",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la21",
+        "to": "la22",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "la22",
+        "to": "la23",
+        "kind": "conditional",
+        "label": "进入世界玩法"
+      },
+      {
+        "from": "la2",
+        "to": "la4",
+        "kind": "macro_return",
+        "label": "回到城镇经营"
+      },
+      {
+        "from": "la3",
+        "to": "la5",
+        "kind": "macro_return",
+        "label": "回到守城与征战"
+      },
+      {
+        "from": "la4",
+        "to": "la6",
+        "kind": "macro_return",
+        "label": "回到城镇经营"
+      },
+      {
+        "from": "la5",
+        "to": "la10",
+        "kind": "macro_return",
+        "label": "回到守城与征战"
+      },
+      {
+        "from": "la10",
+        "to": "la12",
+        "kind": "macro_return",
+        "label": "回到守城与征战"
+      },
+      {
+        "from": "la11",
+        "to": "la13",
+        "kind": "macro_return",
+        "label": "回到英雄养成"
+      },
+      {
+        "from": "la9",
+        "to": "la14",
+        "kind": "macro_return",
+        "label": "回到城镇经营"
+      },
+      {
+        "from": "la13",
+        "to": "la15",
+        "kind": "macro_return",
+        "label": "回到英雄养成"
+      },
+      {
+        "from": "la12",
+        "to": "la16",
+        "kind": "macro_return",
+        "label": "回到守城与征战"
+      },
+      {
+        "from": "la14",
+        "to": "la17",
+        "kind": "macro_return",
+        "label": "回到城镇经营"
+      },
+      {
+        "from": "la16",
+        "to": "la19",
+        "kind": "macro_return",
+        "label": "回到守城与征战"
+      },
+      {
+        "from": "la18",
+        "to": "la21",
+        "kind": "macro_return",
+        "label": "回到城镇经营"
+      },
+      {
+        "from": "la5",
+        "to": "la6",
+        "kind": "cross_macro",
+        "label": "击退来敌后开放重建章节"
+      },
+      {
+        "from": "la11",
+        "to": "la12",
+        "kind": "cross_macro",
+        "label": "获得的英雄可以进入征战编队"
+      },
+      {
+        "from": "la15",
+        "to": "la19",
+        "kind": "cross_macro",
+        "label": "升级后的英雄随后编入征战队伍"
+      },
+      {
+        "from": "la20",
+        "to": "la21",
+        "kind": "cross_macro",
+        "label": "领取第五章奖励后进入法院章节"
+      }
+    ]
+  }
+}

@@ -39,6 +39,10 @@
     {
       "id": "debe",
       "label": "DOBE 玩测版"
+    },
+    {
+      "id": "lordrush",
+      "label": "Lord Rush"
     }
   ]
 }
