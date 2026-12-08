@@ -1,0 +1,5494 @@
+{
+  "video": {
+    "path": "toplord.mp4",
+    "duration_seconds": 2923.997641
+  },
+  "capture_exclusions": [
+    {
+      "start": 1826.75,
+      "end": 1834.0,
+      "reason": "external_capture_interruption",
+      "source": "版本更新重启时出现手机桌面与系统游戏模式横幅"
+    }
+  ],
+  "timeline_milestones": [
+    {
+      "type": "cg_end",
+      "id": "cg_end0",
+      "label": "首次选角",
+      "timestamp": 13.0,
+      "slice_index": 0,
+      "note": "00:12.5 镜头仍在敌军队列上，00:13 出现男女领主和 Start，00:18 显示滑动教学。"
+    },
+    {
+      "type": "map_entry",
+      "id": "map_entry1",
+      "label": "首次进入雪原情报任务图",
+      "timestamp": 1418.5,
+      "slice_index": 23,
+      "note": "军械师标注了物资位置，图内显示情报任务、体力和刷新计时。"
+    },
+    {
+      "type": "slg_entry",
+      "id": "slg_entry2",
+      "label": "首次进入 SLG 世界地图",
+      "timestamp": 1424.5,
+      "slice_index": 23,
+      "note": "23:44 仍能透过转场看见城内设施。23:44.5 出现 World、#169、城外目标以及行进线，23:49 后回到情报层。"
+    }
+  ],
+  "slices": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 60.0,
+      "main_frame": {
+        "timestamp": 30.0,
+        "path": "screenshots/toplord/frames/slice-000-main-000030000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 13.0,
+          "path": "screenshots/toplord/frames/slice-000-ev1-000013000.jpg"
+        },
+        {
+          "timestamp": 18.0,
+          "path": "screenshots/toplord/frames/slice-000-ev2-000018000.jpg"
+        },
+        {
+          "timestamp": 40.5,
+          "path": "screenshots/toplord/frames/slice-000-ev3-000040500.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 突破雪道，夺回城堡 (Retake the Castle)",
+        "start": 0.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 突破雪道，夺回城堡 (Retake the Castle)\n从领主选角进入横移射击，穿过增兵门、救出守卫，击退占城将军。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Intro: 选领主，在雪地突破首道防线",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 选路增兵与清敌（左右滑动，持续射击数字门，带增援越过敌阵）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "选角、横移、射击增兵门与武器箱",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "雪地夺城战是独立纵向战场，关后镜头返回本城的进攻路线。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "帝国军列阵封路，领主从一人起步，第一场胜利后队伍沿城外道路前进。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "独行角色在半分钟内扩成密集齐射的队伍"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "拖动方向直接决定射线命中哪一路。数字门转为加兵，人数、箭雨和击杀数可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-000-ev1-000013000.jpg",
+          "note": "00:13.0 雪道镜头停下，出现两位领主和开始按钮"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-000-ev2-000018000.jpg",
+          "note": "00:18.0 滑动手势提示横向控制角色"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-000-ev3-000040500.jpg",
+          "note": "00:40.5 首场夺城战结算"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 1,
+      "start": 60.0,
+      "end": 120.0,
+      "main_frame": {
+        "timestamp": 90.0,
+        "path": "screenshots/toplord/frames/slice-001-main-000090000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 76.5,
+          "path": "screenshots/toplord/frames/slice-001-ev1-000076500.jpg"
+        },
+        {
+          "timestamp": 83.0,
+          "path": "screenshots/toplord/frames/slice-001-ev2-000083000.jpg"
+        },
+        {
+          "timestamp": 115.0,
+          "path": "screenshots/toplord/frames/slice-001-ev3-000115000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 突破雪道，夺回城堡 (Retake the Castle)",
+        "start": 0.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 突破雪道，夺回城堡 (Retake the Castle)\n从领主选角进入横移射击，穿过增兵门、救出守卫，击退占城将军。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 打完第二战，射开牢笼救出守卫",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 选路增兵与清敌（先射击增兵门，再集中火力打掉牢笼耐久）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "带耐久的牢笼可释放被俘守卫",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "领主发现旧部被关押，命令打破牢笼；回到城外时，获救守卫表示愿意追随。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "射击目标第一次对应到一个需要营救的人"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在增兵、敌军和牢笼间移动射线。打开牢笼后出现援军，胜利后有回应。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-001-ev1-000076500.jpg",
+          "note": "01:16.5 夺城第二战胜利"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-001-ev2-000083000.jpg",
+          "note": "01:23.0 领主发现被关押的守卫并要求打破牢笼"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-001-ev3-000115000.jpg",
+          "note": "01:55.0 获救守卫表示愿意跟随"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 2,
+      "start": 120.0,
+      "end": 180.0,
+      "main_frame": {
+        "timestamp": 150.0,
+        "path": "screenshots/toplord/frames/slice-002-main-000150000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 145.5,
+          "path": "screenshots/toplord/frames/slice-002-ev1-000145500.jpg"
+        },
+        {
+          "timestamp": 150.5,
+          "path": "screenshots/toplord/frames/slice-002-ev2-000150500.jpg"
+        },
+        {
+          "timestamp": 171.0,
+          "path": "screenshots/toplord/frames/slice-002-ev3-000171000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 突破雪道，夺回城堡 (Retake the Castle)",
+        "start": 0.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 突破雪道，夺回城堡 (Retake the Castle)\n从领主选角进入横移射击，穿过增兵门、救出守卫，击退占城将军。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 推进第四、第五战，继续解救被困战士",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 选路增兵与清敌（击破武器箱，再用人数优势集中射击牢笼）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "守卫表示愿意效忠，第五战中被困者自称骑士，请求领主再加把劲。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "牢笼仍用同一套打法，但呼喊把奖励指向具名角色"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "一边改射线一边判断哪侧目标会先被击破。武器变化和大批增援仍醒目。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-002-ev1-000145500.jpg",
+          "note": "02:25.5 领主卫队称城堡重燃希望"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-002-ev2-000150500.jpg",
+          "note": "02:30.5 第五战牢笼中的角色呼救"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-002-ev3-000171000.jpg",
+          "note": "02:51.0 队伍集火牢笼并扩大兵力"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 3,
+      "start": 180.0,
+      "end": 240.0,
+      "main_frame": {
+        "timestamp": 210.0,
+        "path": "screenshots/toplord/frames/slice-003-main-000210000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 181.0,
+          "path": "screenshots/toplord/frames/slice-003-ev1-000181000.jpg"
+        },
+        {
+          "timestamp": 210.0,
+          "path": "screenshots/toplord/frames/slice-003-ev2-000210000.jpg"
+        },
+        {
+          "timestamp": 216.0,
+          "path": "screenshots/toplord/frames/slice-003-ev3-000216000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p1",
+        "name": "P1. 突破雪道，夺回城堡 (Retake the Castle)",
+        "start": 0.0,
+        "end": 240.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P1. 突破雪道，夺回城堡 (Retake the Castle)\n从领主选角进入横移射击，穿过增兵门、救出守卫，击退占城将军。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 带莱昂继续夺城，迎击帝国将军",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 选路增兵与清敌（将获救骑士带入第六战，再在第七战累积部队）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "SR 莱昂成为队友；关底出现多段血条将军",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "获救者以莱昂的身份加入；卫队告知领主，击败帝国将军即可夺回城堡。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "此前反复打过的雪道终于出现明确的夺城对手"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "继续横移，同时为关底将军保留兵力。莱昂英雄卡、关卡奖励与将军血条相继出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-003-ev1-000181000.jpg",
+          "note": "03:01.0 获得 SR 莱昂"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-003-ev2-000210000.jpg",
+          "note": "03:30.0 第六场夺城战胜利，显示用时与击杀数"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-003-ev3-000216000.jpg",
+          "note": "03:36.0 第七场夺城战开启"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 4,
+      "start": 240.0,
+      "end": 300.0,
+      "main_frame": {
+        "timestamp": 270.0,
+        "path": "screenshots/toplord/frames/slice-004-main-000270000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 250.5,
+          "path": "screenshots/toplord/frames/slice-004-ev1-000250500.jpg"
+        },
+        {
+          "timestamp": 256.5,
+          "path": "screenshots/toplord/frames/slice-004-ev2-000256500.jpg"
+        },
+        {
+          "timestamp": 277.0,
+          "path": "screenshots/toplord/frames/slice-004-ev3-000277000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 收复村落与粮仓 (Reclaim the Village)",
+        "start": 240.0,
+        "end": 420.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 收复村落与粮仓 (Reclaim the Village)\n逐块清除占领军，用胜利恢复产地和酒馆。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 夺回城堡，部署第一支领地作战队",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 逐格收复领地（夺城结算后收复城堡，在编队页部署领主和莱昂）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "可经营城堡、收复地块、五个编队槽以及正式关卡编号",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "夺回城堡后城内地图展开，可按相邻格子推进，正式关卡从 Stage 1 重新编号。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "帝国将军放话后逃走，守卫向领主宣誓效忠。领主随后命令夺回土地和百姓。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "雪地七场战斗的奖励落到一座可经营、可继续扩展的城堡上"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "关注点从单场走位转到城内落点和出战队形。城堡易主、积雪散开、地块与编队入口同时出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-004-ev1-000250500.jpg",
+          "note": "04:10.5 将军放话后逃离城堡"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-004-ev2-000256500.jpg",
+          "note": "04:16.5 守卫向领主宣誓效忠"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-004-ev3-000277000.jpg",
+          "note": "04:37.0 夺城后正式第一关提供编队槽位"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 5,
+      "start": 300.0,
+      "end": 360.0,
+      "main_frame": {
+        "timestamp": 330.0,
+        "path": "screenshots/toplord/frames/slice-005-main-000330000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 305.0,
+          "path": "screenshots/toplord/frames/slice-005-ev1-000305000.jpg"
+        },
+        {
+          "timestamp": 316.0,
+          "path": "screenshots/toplord/frames/slice-005-ev2-000316000.jpg"
+        },
+        {
+          "timestamp": 357.0,
+          "path": "screenshots/toplord/frames/slice-005-ev3-000357000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 收复村落与粮仓 (Reclaim the Village)",
+        "start": 240.0,
+        "end": 420.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 收复村落与粮仓 (Reclaim the Village)\n逐块清除占领军，用胜利恢复产地和酒馆。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Tutorial: 完成正式第一、第二关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 选路增兵与清敌（两人出战，打武器箱和增兵门，再集中攻击精英）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "逐英雄输出统计与战前自动编队",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "正式关卡用伤害统计补充了原本只有用时和击杀的结算"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在接近的敌人和仍可射击的增援间取舍。关底敌人倒下，个人输出分列显示。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-005-ev1-000305000.jpg",
+          "note": "05:05.0 正式第一关按英雄列出输出"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-005-ev2-000316000.jpg",
+          "note": "05:16.0 第二关战前可更换阵容"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-005-ev3-000357000.jpg",
+          "note": "05:57.0 精英敌人倒下，第二关胜利"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 6,
+      "start": 360.0,
+      "end": 420.0,
+      "main_frame": {
+        "timestamp": 390.0,
+        "path": "screenshots/toplord/frames/slice-006-main-000390000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 366.0,
+          "path": "screenshots/toplord/frames/slice-006-ev1-000366000.jpg"
+        },
+        {
+          "timestamp": 398.0,
+          "path": "screenshots/toplord/frames/slice-006-ev2-000398000.jpg"
+        },
+        {
+          "timestamp": 417.0,
+          "path": "screenshots/toplord/frames/slice-006-ev3-000417000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p2",
+        "name": "P2. 收复村落与粮仓 (Reclaim the Village)",
+        "start": 240.0,
+        "end": 420.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P2. 收复村落与粮仓 (Reclaim the Village)\n逐块清除占领军，用胜利恢复产地和酒馆。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 清空第三关的盾兵",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 选路增兵与清敌（穿过武器箱，边移动边攻击追到队伍面前的盾兵）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "后半段增兵机会耗尽，战斗从扩军变成近身清残敌"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "同一批敌人持续压近，注意力转向剩余单位。敌数下降，少量守军坚持到胜利。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-006-ev1-000366000.jpg",
+          "note": "06:06.0 第三关前确认阵容"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-006-ev2-000398000.jpg",
+          "note": "06:38.0 敌方盾兵逼近英雄阵线"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-006-ev3-000417000.jpg",
+          "note": "06:57.0 第三关胜利"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 7,
+      "start": 420.0,
+      "end": 480.0,
+      "main_frame": {
+        "timestamp": 450.0,
+        "path": "screenshots/toplord/frames/slice-007-main-000450000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 422.0,
+          "path": "screenshots/toplord/frames/slice-007-ev1-000422000.jpg"
+        },
+        {
+          "timestamp": 442.0,
+          "path": "screenshots/toplord/frames/slice-007-ev2-000442000.jpg"
+        },
+        {
+          "timestamp": 453.0,
+          "path": "screenshots/toplord/frames/slice-007-ev3-000453000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 招募队友，恢复农庄 (Restore the Farmstead)",
+        "start": 420.0,
+        "end": 720.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 招募队友，恢复农庄 (Restore the Farmstead)\n借酒馆、身份晋升与城堡升级补强队伍，解放农庄。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 收复粮仓、恢复酒馆，招募第三名英雄",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 招募与培养英雄（签收粮仓，修复酒馆并招募，再用功绩提升领主身份）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "粮仓收入、酒馆招募、SSR 阿米娜与领主功绩晋升",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "收复 Snowridge Granary 后迷雾散开，粮仓和酒馆地块可用。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "卫队发现被弃置的酒馆，建议修复以吸引英雄。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "前一关的战果首次同时换来产地、队友和领主新身份"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "短时间依次处理收复、招募和身份提升。粮仓盖章、紫卡揭晓、新身份与技能亮起。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-007-ev1-000422000.jpg",
+          "note": "07:02.0 雪岭粮仓可被收复"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-007-ev2-000442000.jpg",
+          "note": "07:22.0 酒馆招募获得 SSR 阿米娜"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-007-ev3-000453000.jpg",
+          "note": "07:33.0 领主身份升级并解锁属性"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 8,
+      "start": 480.0,
+      "end": 540.0,
+      "main_frame": {
+        "timestamp": 510.0,
+        "path": "screenshots/toplord/frames/slice-008-main-000510000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 490.0,
+          "path": "screenshots/toplord/frames/slice-008-ev1-000490000.jpg"
+        },
+        {
+          "timestamp": 519.0,
+          "path": "screenshots/toplord/frames/slice-008-ev2-000519000.jpg"
+        },
+        {
+          "timestamp": 537.0,
+          "path": "screenshots/toplord/frames/slice-008-ev3-000537000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 招募队友，恢复农庄 (Restore the Farmstead)",
+        "start": 420.0,
+        "end": 720.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 招募队友，恢复农庄 (Restore the Farmstead)\n借酒馆、身份晋升与城堡升级补强队伍，解放农庄。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 以三人队打第五关，筹备升级城堡",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 选路增兵与清敌（对准增兵通道和爆炸目标，击破扎堆的精英）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "城堡建筑等级面板",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "爆炸物在密集阵地里引爆，原本挤压前线的敌人迅速消失"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "连续调整射线穿过队列打向后排。范围爆炸和通关反馈紧密相连。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-008-ev1-000490000.jpg",
+          "note": "08:10.0 第五关左侧连续增兵门与右侧目标并列"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-008-ev2-000519000.jpg",
+          "note": "08:39.0 精英及前排被范围攻击覆盖"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-008-ev3-000537000.jpg",
+          "note": "08:57.0 城堡升级条件与耗时"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 9,
+      "start": 540.0,
+      "end": 600.0,
+      "main_frame": {
+        "timestamp": 570.0,
+        "path": "screenshots/toplord/frames/slice-009-main-000570000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 542.0,
+          "path": "screenshots/toplord/frames/slice-009-ev1-000542000.jpg"
+        },
+        {
+          "timestamp": 552.0,
+          "path": "screenshots/toplord/frames/slice-009-ev2-000552000.jpg"
+        },
+        {
+          "timestamp": 599.0,
+          "path": "screenshots/toplord/frames/slice-009-ev3-000599000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 招募队友，恢复农庄 (Restore the Farmstead)",
+        "start": 420.0,
+        "end": 720.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 招募队友，恢复农庄 (Restore the Farmstead)\n借酒馆、身份晋升与城堡升级补强队伍，解放农庄。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 升二级城堡并提升领主，进入第六关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 城堡与建筑升级（领取城堡升级，长按培养领主，再带队出战）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "领主等级受城堡等级限制",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "城堡达到 2 级，领主在 10 级遇到城堡前置。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "领主迅速升至十级，下一次升级被城堡条件锁住"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先解决上限，再回到双路战场。等级跳升、上限提示、下一战的技能均可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-009-ev1-000542000.jpg",
+          "note": "09:02.0 城堡升到二级"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-009-ev2-000552000.jpg",
+          "note": "09:12.0 领主已达十级，继续升级受城堡等级限制"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-009-ev3-000599000.jpg",
+          "note": "09:59.0 第六关结算逐人列出伤害"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 10,
+      "start": 600.0,
+      "end": 660.0,
+      "main_frame": {
+        "timestamp": 630.0,
+        "path": "screenshots/toplord/frames/slice-010-main-000630000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 630.0,
+          "path": "screenshots/toplord/frames/slice-010-ev1-000630000.jpg"
+        },
+        {
+          "timestamp": 640.0,
+          "path": "screenshots/toplord/frames/slice-010-ev2-000640000.jpg"
+        },
+        {
+          "timestamp": 650.0,
+          "path": "screenshots/toplord/frames/slice-010-ev3-000650000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 招募队友，恢复农庄 (Restore the Farmstead)",
+        "start": 420.0,
+        "end": 720.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 招募队友，恢复农庄 (Restore the Farmstead)\n借酒馆、身份晋升与城堡升级补强队伍，解放农庄。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成第七关并继续向农庄推进",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 选路增兵与清敌（打技能箱、拉开距离并消耗多段血条首领）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "城内战力 22,310。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "场上数字转为首领血量，守住阵列成为最后目标"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "反复在敌群、补充兵力和首领间调整。血条层数下降后回到领地图。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-010-ev1-000630000.jpg",
+          "note": "10:30.0 第七关中对射击目标进行取舍"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-010-ev2-000640000.jpg",
+          "note": "10:40.0 带多段血条的关底敌人逼近"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-010-ev3-000650000.jpg",
+          "note": "10:50.0 战后回到城内地块"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 11,
+      "start": 660.0,
+      "end": 720.0,
+      "main_frame": {
+        "timestamp": 690.0,
+        "path": "screenshots/toplord/frames/slice-011-main-000690000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 673.0,
+          "path": "screenshots/toplord/frames/slice-011-ev1-000673000.jpg"
+        },
+        {
+          "timestamp": 690.0,
+          "path": "screenshots/toplord/frames/slice-011-ev2-000690000.jpg"
+        },
+        {
+          "timestamp": 710.0,
+          "path": "screenshots/toplord/frames/slice-011-ev3-000710000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p3",
+        "name": "P3. 招募队友，恢复农庄 (Restore the Farmstead)",
+        "start": 420.0,
+        "end": 720.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P3. 招募队友，恢复农庄 (Restore the Farmstead)\n借酒馆、身份晋升与城堡升级补强队伍，解放农庄。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 驱逐农庄占领军并推进旅程",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 逐格收复领地（打通第八关，签署农庄收复文书，领取村庄危机奖励）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "农庄收益、领主旅程的章节路线",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "收复 Harvest Farmstead，城内新增可经营的农田。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "占领军败退，守卫确认村民安全。旅程下一项目标是阻止将军准备战争机器。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "实际出现农田和产出，村民获救的叙事目标有了可见结果"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先完成输出，再核对城内收复结果。盖章、地图融雪、金币和下一段旅程连续反馈。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-011-ev1-000673000.jpg",
+          "note": "11:13.0 第八关用增兵门扩大火力"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-011-ev2-000690000.jpg",
+          "note": "11:30.0 关后镜头转回受占领的地块"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-011-ev3-000710000.jpg",
+          "note": "11:50.0 收复后的奖励一览"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 12,
+      "start": 720.0,
+      "end": 780.0,
+      "main_frame": {
+        "timestamp": 750.0,
+        "path": "screenshots/toplord/frames/slice-012-main-000750000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 720.0,
+          "path": "screenshots/toplord/frames/slice-012-ev1-000720000.jpg"
+        },
+        {
+          "timestamp": 750.0,
+          "path": "screenshots/toplord/frames/slice-012-ev2-000750000.jpg"
+        },
+        {
+          "timestamp": 771.0,
+          "path": "screenshots/toplord/frames/slice-012-ev3-000771000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 打破第九关的阻挡 (Break Through Stage Nine)",
+        "start": 720.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 打破第九关的阻挡 (Break Through Stage Nine)\n在失败后调整英雄等级与编队，重试并打开后续关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 尝试第九关，遭遇首次明确失败",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 选路增兵与清敌（接受战力不足提示，继续作战，敌军在关底压垮队伍）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "战前风险提醒、失败后的升级与招募入口",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "管家指出敌人正在变强，建议重试前提升队伍实力。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "low",
+        "reason": "12:51 首次出现失败页，连续通关被打断"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前段持续横移，敌兵在狭路堆到英雄身前。失败页直接提供升级英雄和招募入口。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-012-ev1-000720000.jpg",
+          "note": "12:00.0 领主旅程指向夺取战争机器"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-012-ev2-000750000.jpg",
+          "note": "12:30.0 第九关需要在增兵门与敌群之间分配火力"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-012-ev3-000771000.jpg",
+          "note": "12:51.0 第九关出现失败页和管家补强提示"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 13,
+      "start": 780.0,
+      "end": 840.0,
+      "main_frame": {
+        "timestamp": 810.0,
+        "path": "screenshots/toplord/frames/slice-013-main-000810000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 780.0,
+          "path": "screenshots/toplord/frames/slice-013-ev1-000780000.jpg"
+        },
+        {
+          "timestamp": 786.0,
+          "path": "screenshots/toplord/frames/slice-013-ev2-000786000.jpg"
+        },
+        {
+          "timestamp": 830.0,
+          "path": "screenshots/toplord/frames/slice-013-ev3-000830000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 打破第九关的阻挡 (Break Through Stage Nine)",
+        "start": 720.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 打破第九关的阻挡 (Break Through Stage Nine)\n在失败后调整英雄等级与编队，重试并打开后续关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 强化阿米娜和列奥尼达，重试第九关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 招募与培养英雄（从失败页进入升级，解锁技能后重新编队出战）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "失败页直达培养、新英雄技能",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "阿米娜从 1 级升到 10 级，个人战力 2,896。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "失败提示给出的补强办法可以立刻执行，并在同一关重试"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "围绕刚刚失败的同一个目标培养数名英雄。升级光效、解锁技能、四人重新上阵。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-013-ev1-000780000.jpg",
+          "note": "13:00.0 第九关失败，管家建议加强队伍"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-013-ev2-000786000.jpg",
+          "note": "13:06.0 培养阿米娜后解锁技能"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-013-ev3-000830000.jpg",
+          "note": "13:50.0 重试第九关并从增兵门扩充队伍"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 14,
+      "start": 840.0,
+      "end": 900.0,
+      "main_frame": {
+        "timestamp": 870.0,
+        "path": "screenshots/toplord/frames/slice-014-main-000870000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 850.0,
+          "path": "screenshots/toplord/frames/slice-014-ev1-000850000.jpg"
+        },
+        {
+          "timestamp": 860.0,
+          "path": "screenshots/toplord/frames/slice-014-ev2-000860000.jpg"
+        },
+        {
+          "timestamp": 885.0,
+          "path": "screenshots/toplord/frames/slice-014-ev3-000885000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p4",
+        "name": "P4. 打破第九关的阻挡 (Break Through Stage Nine)",
+        "start": 720.0,
+        "end": 900.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P4. 打破第九关的阻挡 (Break Through Stage Nine)\n在失败后调整英雄等级与编队，重试并打开后续关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 突破第九关并转入第十关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 选路增兵与清敌（带新阵容击破精英，领取胜利，再打下一关）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "第九关四人伤害明细",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "领主 10 级，个人战力 4,106。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "14:09 目标达成，14:10 胜利明细显示领主、阿米娜与列奥尼达的输出"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "面对相同敌阵，注意力集中到火力是否能维持到最后。前次失败与本次胜利可直接对照。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-014-ev1-000850000.jpg",
+          "note": "14:10.0 第九关重试取胜，结算列出四位英雄"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-014-ev2-000860000.jpg",
+          "note": "14:20.0 领主十级，页面提示城堡等级限制"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-014-ev3-000885000.jpg",
+          "note": "14:45.0 第十关将射击目标切换至增兵装置"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 15,
+      "start": 900.0,
+      "end": 960.0,
+      "main_frame": {
+        "timestamp": 930.0,
+        "path": "screenshots/toplord/frames/slice-015-main-000930000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 902.0,
+          "path": "screenshots/toplord/frames/slice-015-ev1-000902000.jpg"
+        },
+        {
+          "timestamp": 930.0,
+          "path": "screenshots/toplord/frames/slice-015-ev2-000930000.jpg"
+        },
+        {
+          "timestamp": 950.0,
+          "path": "screenshots/toplord/frames/slice-015-ev3-000950000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)\n提升城堡等级，利用战斗援军与新英雄推进林地和雪地关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成第十关，解除城堡三级前置",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 城堡与建筑升级（打完精英，回城核对锁定地块，升级城堡后继续第十一关）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "三级城堡允许进一步扩地与培养",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "城堡由 2 级升至 3 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "关卡胜利后，下一块土地明确要求城堡三级"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "前半观察战斗结果，后半沿锁定提示返回城堡。地块锁、施工计时与城堡升级演出形成因果。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-015-ev1-000902000.jpg",
+          "note": "15:02.0 第十关与精英及其部队交战"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-015-ev2-000930000.jpg",
+          "note": "15:30.0 城堡正在施工"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-015-ev3-000950000.jpg",
+          "note": "15:50.0 第十一关显示本轮消灭敌人的目标"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 16,
+      "start": 960.0,
+      "end": 1020.0,
+      "main_frame": {
+        "timestamp": 990.0,
+        "path": "screenshots/toplord/frames/slice-016-main-000990000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 970.0,
+          "path": "screenshots/toplord/frames/slice-016-ev1-000970000.jpg"
+        },
+        {
+          "timestamp": 990.0,
+          "path": "screenshots/toplord/frames/slice-016-ev2-000990000.jpg"
+        },
+        {
+          "timestamp": 1010.0,
+          "path": "screenshots/toplord/frames/slice-016-ev3-001010000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)\n提升城堡等级，利用战斗援军与新英雄推进林地和雪地关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 打完第十一关，查看贞德援助并补强英雄",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 招募与培养英雄（利用援军冲锋清敌，回城查看贞德，再培养阿米娜）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "贞德骑兵援助与战后礼包展示",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "阿米娜 15 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "贞德在战斗中带来骑兵，战后表示愿并肩作战。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "战斗援军的登场接到角色展示与礼包"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先看增援如何清场，再处理战后的培养选择。骑兵冲锋、对白、英雄属性增加均有独立反馈。"
+      },
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-016-ev1-000970000.jpg",
+          "note": "16:10.0 贞德参战期间迎击第十一关敌人"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-016-ev2-000990000.jpg",
+          "note": "16:30.0 战后贞德与领主交谈"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-016-ev3-001010000.jpg",
+          "note": "16:50.0 阿米娜升到十五级并遇到城堡等级限制"
+        }
+      ],
+      "open_questions": [
+        "贞德在关内援助并在战后出现礼包，当前片段没有显示她永久加入阵容。"
+      ]
+    },
+    {
+      "index": 17,
+      "start": 1020.0,
+      "end": 1080.0,
+      "main_frame": {
+        "timestamp": 1050.0,
+        "path": "screenshots/toplord/frames/slice-017-main-001050000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1020.0,
+          "path": "screenshots/toplord/frames/slice-017-ev1-001020000.jpg"
+        },
+        {
+          "timestamp": 1050.0,
+          "path": "screenshots/toplord/frames/slice-017-ev2-001050000.jpg"
+        },
+        {
+          "timestamp": 1070.0,
+          "path": "screenshots/toplord/frames/slice-017-ev3-001070000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)\n提升城堡等级，利用战斗援军与新英雄推进林地和雪地关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 推进第十二关并进入林地",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 选路增兵与清敌（射击连续增兵门，用齐射清敌，再切换到林地双路）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "金色连续增兵门、林地分路战道",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "第十三关首次切入林地双路战场。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "同一套横移操作在连续门前能快速扩军，换到林地后重新选路"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "关注哪侧通道能积攒更多兵力。密集增兵和整排弹道立即反馈选择。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-017-ev1-001020000.jpg",
+          "note": "17:00.0 第十二关可见分列两侧的增兵装置"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-017-ev2-001050000.jpg",
+          "note": "17:30.0 密集齐射命中关底目标"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-017-ev3-001070000.jpg",
+          "note": "17:50.0 第十三关转为林地双路战场"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 18,
+      "start": 1080.0,
+      "end": 1140.0,
+      "main_frame": {
+        "timestamp": 1110.0,
+        "path": "screenshots/toplord/frames/slice-018-main-001110000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1090.0,
+          "path": "screenshots/toplord/frames/slice-018-ev1-001090000.jpg"
+        },
+        {
+          "timestamp": 1100.0,
+          "path": "screenshots/toplord/frames/slice-018-ev2-001100000.jpg"
+        },
+        {
+          "timestamp": 1130.0,
+          "path": "screenshots/toplord/frames/slice-018-ev3-001130000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)\n提升城堡等级，利用战斗援军与新英雄推进林地和雪地关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 打通第十三关并获得罗宾汉",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T2 招募与培养英雄（清理林地敌军，收下新英雄、训练士兵并升级英雄）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "SSR 罗宾汉与士兵训练界面",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "回城时总战力 34,825。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "通关后的新英雄补上编队位置，城内开放士兵训练"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "战场、训练和英雄培养依次成为主要操作。新卡、训练数量与战力提升可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-018-ev1-001090000.jpg",
+          "note": "18:10.0 第十三关多方向敌人包围英雄"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-018-ev2-001100000.jpg",
+          "note": "18:20.0 获得 SSR 罗宾汉"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-018-ev3-001130000.jpg",
+          "note": "18:50.0 在英雄页升级罗宾汉"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 19,
+      "start": 1140.0,
+      "end": 1200.0,
+      "main_frame": {
+        "timestamp": 1170.0,
+        "path": "screenshots/toplord/frames/slice-019-main-001170000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1150.0,
+          "path": "screenshots/toplord/frames/slice-019-ev1-001150000.jpg"
+        },
+        {
+          "timestamp": 1170.0,
+          "path": "screenshots/toplord/frames/slice-019-ev2-001170000.jpg"
+        },
+        {
+          "timestamp": 1190.0,
+          "path": "screenshots/toplord/frames/slice-019-ev3-001190000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)\n提升城堡等级，利用战斗援军与新英雄推进林地和雪地关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 五人阵容推进第十四关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 选路增兵与清敌（避开负数门，打出技能与补员，再清掉雪道盾兵）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "多名英雄的射线和技能并发，但核心目标仍是清掉路上敌人"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "队伍在狭道中追踪武器和敌群。投射物、群体伤害、敌数连续变化。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-019-ev1-001150000.jpg",
+          "note": "19:10.0 第十四关进入雪地战道"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-019-ev2-001170000.jpg",
+          "note": "19:30.0 英雄拾取关内增援并持续射击"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-019-ev3-001190000.jpg",
+          "note": "19:50.0 敌人所剩数量下降"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 20,
+      "start": 1200.0,
+      "end": 1260.0,
+      "main_frame": {
+        "timestamp": 1230.0,
+        "path": "screenshots/toplord/frames/slice-020-main-001230000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1210.0,
+          "path": "screenshots/toplord/frames/slice-020-ev1-001210000.jpg"
+        },
+        {
+          "timestamp": 1240.0,
+          "path": "screenshots/toplord/frames/slice-020-ev2-001240000.jpg"
+        },
+        {
+          "timestamp": 1250.0,
+          "path": "screenshots/toplord/frames/slice-020-ev3-001250000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p5",
+        "name": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)",
+        "start": 900.0,
+        "end": 1260.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P5. 扩充队伍，追击帝国军 (Pursue the Empire)\n提升城堡等级，利用战斗援军与新英雄推进林地和雪地关卡。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 挑战第十五关首领",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 选路增兵与清敌（积兵，靠齐射与英雄技能削减多段首领血条）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "基础部队再次扩成整列，首领接近时血条层数成为主要反馈"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "需要在增兵和接敌之间保持火力。队列规模、首领血量逐步变化。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-020-ev1-001210000.jpg",
+          "note": "20:10.0 第十五关可射击增兵门"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-020-ev2-001240000.jpg",
+          "note": "20:40.0 关底敌人与己方阵列接触"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-020-ev3-001250000.jpg",
+          "note": "20:50.0 守住阵列后继续消耗精英血条"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 21,
+      "start": 1260.0,
+      "end": 1320.0,
+      "main_frame": {
+        "timestamp": 1290.0,
+        "path": "screenshots/toplord/frames/slice-021-main-001290000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1270.0,
+          "path": "screenshots/toplord/frames/slice-021-ev1-001270000.jpg"
+        },
+        {
+          "timestamp": 1290.0,
+          "path": "screenshots/toplord/frames/slice-021-ev2-001290000.jpg"
+        },
+        {
+          "timestamp": 1300.0,
+          "path": "screenshots/toplord/frames/slice-021-ev3-001300000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 修建设施，追踪物资 (Track the Supplies)",
+        "start": 1260.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 修建设施，追踪物资 (Track the Supplies)\n跟随建筑引导与军械师找回补给，由情报任务进入真实世界地图。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 跟随建筑指引加速施工，准备第十六关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 城堡与建筑升级（查看顶部建造目标并缩短施工计时，再确认五人编队）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "顶部建筑目标追踪与免费加速提示",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "第十六关编队战力 34.9K，对方 37.0K。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "管家说明可从屏幕顶部追踪建筑进度。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "短暂退出连续战斗，用明确的建造目标换取进度"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在城内按指引定位施工与加速按钮。计时条和升级完成提示很直观。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-021-ev1-001270000.jpg",
+          "note": "21:10.0 管家指出顶部可跟踪建筑目标"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-021-ev2-001290000.jpg",
+          "note": "21:30.0 建造加速面板提供免费时段与道具"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-021-ev3-001300000.jpg",
+          "note": "21:40.0 第十六关出战前的五人编队"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 22,
+      "start": 1320.0,
+      "end": 1380.0,
+      "main_frame": {
+        "timestamp": 1350.0,
+        "path": "screenshots/toplord/frames/slice-022-main-001350000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1320.0,
+          "path": "screenshots/toplord/frames/slice-022-ev1-001320000.jpg"
+        },
+        {
+          "timestamp": 1350.0,
+          "path": "screenshots/toplord/frames/slice-022-ev2-001350000.jpg"
+        },
+        {
+          "timestamp": 1370.0,
+          "path": "screenshots/toplord/frames/slice-022-ev3-001370000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 修建设施，追踪物资 (Track the Supplies)",
+        "start": 1260.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 修建设施，追踪物资 (Track the Supplies)\n跟随建筑引导与军械师找回补给，由情报任务进入真实世界地图。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 攻下第十六关，进入第十七关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 选路增兵与清敌（沿连续增兵通道攒兵，挡住挥锤精英再转战林地）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "城堡 4 级，城内显示战力 47,750。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "首领伤害染红前排，是否还能维持火力变得可见"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "前排被打散时仍须追踪首领与输出区域。精英预警、红色受击、血条层数和转场清楚。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-022-ev1-001320000.jpg",
+          "note": "22:00.0 第十六关出现精英预警"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-022-ev2-001350000.jpg",
+          "note": "22:30.0 首领进入阵线，双方持续交火"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-022-ev3-001370000.jpg",
+          "note": "22:50.0 下一场已切到第十七关林地"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 23,
+      "start": 1380.0,
+      "end": 1440.0,
+      "main_frame": {
+        "timestamp": 1410.0,
+        "path": "screenshots/toplord/frames/slice-023-main-001410000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1420.0,
+          "path": "screenshots/toplord/frames/slice-023-ev1-001420000.jpg"
+        },
+        {
+          "timestamp": 1424.5,
+          "path": "screenshots/toplord/frames/slice-023-ev2-001424500.jpg"
+        },
+        {
+          "timestamp": 1428.0,
+          "path": "screenshots/toplord/frames/slice-023-ev3-001428000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p6",
+        "name": "P6. 修建设施，追踪物资 (Track the Supplies)",
+        "start": 1260.0,
+        "end": 1440.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P6. 修建设施，追踪物资 (Track the Supplies)\n跟随建筑引导与军械师找回补给，由情报任务进入真实世界地图。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 完成第十七关并找回野外物资",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T3 野外情报（选取遗失物资，跳到世界目标，回收后领取奖励）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "雪原情报任务、世界资源点、回收路线及任务刷新",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "23:38.5 进入雪原情报图。23:44.5 切入 World，出现王国 #169、野外补给车、行进虚线与 Castle 返回键。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "军械师称追踪帝国军时发现了装备和补给，并在地图上标注了位置。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "城内推关首次引出一次真正的城外物资行动，几秒后回到情报层"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从战斗转向识别两层地图与补给目标。野外物资车、虚线和回到情报图的奖励形成闭环。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-023-ev1-001420000.jpg",
+          "note": "23:40.0 雪原情报界面列出任务标记、体力和刷新倒计时"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-023-ev2-001424500.jpg",
+          "note": "23:44.5 首次切入 World，可见王国编号与通向城外目标的虚线"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-023-ev3-001428000.jpg",
+          "note": "23:48.0 补给车与本城之间有绿色路线"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 24,
+      "start": 1440.0,
+      "end": 1500.0,
+      "main_frame": {
+        "timestamp": 1470.0,
+        "path": "screenshots/toplord/frames/slice-024-main-001470000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1450.0,
+          "path": "screenshots/toplord/frames/slice-024-ev1-001450000.jpg"
+        },
+        {
+          "timestamp": 1470.0,
+          "path": "screenshots/toplord/frames/slice-024-ev2-001470000.jpg"
+        },
+        {
+          "timestamp": 1490.0,
+          "path": "screenshots/toplord/frames/slice-024-ev3-001490000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 收复地块，取得战车 (Seize the War Engine)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 收复地块，取得战车 (Seize the War Engine)\n安排随从和装备、提升城堡、为战车出战做准备，随后加入联盟。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 继续压过第十八关的双线敌军",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 选路增兵与清敌（击破增援箱，以英雄技能应对冲到阵前的残兵）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "回城后恢复熟悉的林地推关；尾段兵力减少，技能承担清场"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "以左右移动调整对箱子与敌人的命中。最后一排敌人的计数与技能命中可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-024-ev1-001450000.jpg",
+          "note": "24:10.0 第十八关有并行的两条目标路线"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-024-ev2-001470000.jpg",
+          "note": "24:30.0 英雄在敌军和技能箱之间移动"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-024-ev3-001490000.jpg",
+          "note": "24:50.0 用范围攻击清理逼近的残敌"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 25,
+      "start": 1500.0,
+      "end": 1560.0,
+      "main_frame": {
+        "timestamp": 1530.0,
+        "path": "screenshots/toplord/frames/slice-025-main-001530000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1500.0,
+          "path": "screenshots/toplord/frames/slice-025-ev1-001500000.jpg"
+        },
+        {
+          "timestamp": 1520.0,
+          "path": "screenshots/toplord/frames/slice-025-ev2-001520000.jpg"
+        },
+        {
+          "timestamp": 1550.0,
+          "path": "screenshots/toplord/frames/slice-025-ev3-001550000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 收复地块，取得战车 (Seize the War Engine)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 收复地块，取得战车 (Seize the War Engine)\n安排随从和装备、提升城堡、为战车出战做准备，随后加入联盟。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 收下地块收益并派驻随从",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 逐格收复领地（回城分配随从，把探索所得转为资源与战力）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "随从图鉴、岗位派驻和对应加成",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "随从派驻后城内显示战力 72,750。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "罗洛确认随从已分配，提醒领主继续帮助其他人。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "城内出现独立于英雄编队的人员分配和成长收益"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "从出战队伍转向城堡与建筑岗位。派驻完成、战力上涨、资源飞入仓库。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-025-ev1-001500000.jpg",
+          "note": "25:00.0 第十八关完成目标"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-025-ev2-001520000.jpg",
+          "note": "25:20.0 随从分配成功，显示战力增加"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-025-ev3-001550000.jpg",
+          "note": "25:50.0 城内地块结算掉落木材和金币"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 26,
+      "start": 1560.0,
+      "end": 1620.0,
+      "main_frame": {
+        "timestamp": 1590.0,
+        "path": "screenshots/toplord/frames/slice-026-main-001590000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1560.0,
+          "path": "screenshots/toplord/frames/slice-026-ev1-001560000.jpg"
+        },
+        {
+          "timestamp": 1580.0,
+          "path": "screenshots/toplord/frames/slice-026-ev2-001580000.jpg"
+        },
+        {
+          "timestamp": 1600.0,
+          "path": "screenshots/toplord/frames/slice-026-ev3-001600000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 收复地块，取得战车 (Seize the War Engine)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 收复地块，取得战车 (Seize the War Engine)\n安排随从和装备、提升城堡、为战车出战做准备，随后加入联盟。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 穿戴装备、提升身份与星阶，再进第十九关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 领主身份晋升（穿领主套装、升星并培养队友，再次部署）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "领主套装外观、装备栏和升星层级",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "领主 20 级，穿戴与升星后面板战力 22,336。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "从等级成长扩展到穿戴和星阶，技能页出现新的属性预期"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "注意力在外观、属性与技能标签之间切换。领主外观改变，战力与下一级属性可对照。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-026-ev1-001560000.jpg",
+          "note": "26:00.0 领主二十级并可一键穿戴装备"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-026-ev2-001580000.jpg",
+          "note": "26:20.0 领主升星页显示技能与属性成长"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-026-ev3-001600000.jpg",
+          "note": "26:40.0 重新进入第十九关"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 27,
+      "start": 1620.0,
+      "end": 1680.0,
+      "main_frame": {
+        "timestamp": 1650.0,
+        "path": "screenshots/toplord/frames/slice-027-main-001650000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1620.0,
+          "path": "screenshots/toplord/frames/slice-027-ev1-001620000.jpg"
+        },
+        {
+          "timestamp": 1649.0,
+          "path": "screenshots/toplord/frames/slice-027-ev2-001649000.jpg"
+        },
+        {
+          "timestamp": 1660.0,
+          "path": "screenshots/toplord/frames/slice-027-ev3-001660000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 收复地块，取得战车 (Seize the War Engine)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 收复地块，取得战车 (Seize the War Engine)\n安排随从和装备、提升城堡、为战车出战做准备，随后加入联盟。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 打完第十九关并进行多次招募",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Loop] T1 选路增兵与清敌（利用城墙增兵门，查看个人输出后返城翻牌）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "取胜后换成多张卡牌翻开奖励，战斗与招募反馈连续出现"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "主要关注城墙阵地和结算伤害。五人输出表与翻牌形成两次明确结算。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-027-ev1-001620000.jpg",
+          "note": "27:00.0 第十九关队伍在城墙两侧切换攻击"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-027-ev2-001649000.jpg",
+          "note": "27:29.0 第十九关伤害结算包含五位英雄"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-027-ev3-001660000.jpg",
+          "note": "27:40.0 返回招募页翻开多张卡"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 28,
+      "start": 1680.0,
+      "end": 1740.0,
+      "main_frame": {
+        "timestamp": 1710.0,
+        "path": "screenshots/toplord/frames/slice-028-main-001710000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1680.0,
+          "path": "screenshots/toplord/frames/slice-028-ev1-001680000.jpg"
+        },
+        {
+          "timestamp": 1690.0,
+          "path": "screenshots/toplord/frames/slice-028-ev2-001690000.jpg"
+        },
+        {
+          "timestamp": 1710.0,
+          "path": "screenshots/toplord/frames/slice-028-ev3-001710000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 收复地块，取得战车 (Seize the War Engine)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 收复地块，取得战车 (Seize the War Engine)\n安排随从和装备、提升城堡、为战车出战做准备，随后加入联盟。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 给阿米娜升星，进入第二十关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 招募与培养英雄（查看可建设施，升星后从林地射线中选增援或技能）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "星阶带来属性变化，进入战斗后仍需手动选路"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先处理英雄页，再跟踪战道中段目标。战力增加和关内范围攻击均可见。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-028-ev1-001680000.jpg",
+          "note": "28:00.0 建设菜单可选联盟与军事设施"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-028-ev2-001690000.jpg",
+          "note": "28:10.0 阿米娜升星页更新技能与战力"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-028-ev3-001710000.jpg",
+          "note": "28:30.0 第二十关同时处理增兵门与精英"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 29,
+      "start": 1740.0,
+      "end": 1800.0,
+      "main_frame": {
+        "timestamp": 1770.0,
+        "path": "screenshots/toplord/frames/slice-029-main-001770000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1750.0,
+          "path": "screenshots/toplord/frames/slice-029-ev1-001750000.jpg"
+        },
+        {
+          "timestamp": 1760.0,
+          "path": "screenshots/toplord/frames/slice-029-ev2-001760000.jpg"
+        },
+        {
+          "timestamp": 1790.0,
+          "path": "screenshots/toplord/frames/slice-029-ev3-001790000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 收复地块，取得战车 (Seize the War Engine)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 收复地块，取得战车 (Seize the War Engine)\n安排随从和装备、提升城堡、为战车出战做准备，随后加入联盟。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 击败第二十关首领并准备升五级城堡",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 选路增兵与清敌（近身阶段移动英雄、继续输出，返城提高前置建筑等级）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "增兵通道结束后首领仍在场内追击，随后回到城建前置"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "尾战聚焦首领距离与残余英雄。摇杆、血条、达成目标和资源奖励短时间内连续出现。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-029-ev1-001750000.jpg",
+          "note": "29:10.0 第二十关首领近身，画面出现移动摇杆"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-029-ev2-001760000.jpg",
+          "note": "29:20.0 第二十关完成目标"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-029-ev3-001790000.jpg",
+          "note": "29:50.0 城内继续推进医疗帐篷等级"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 30,
+      "start": 1800.0,
+      "end": 2100.0,
+      "main_frame": {
+        "timestamp": 1950.0,
+        "path": "screenshots/toplord/frames/slice-030-main-001950000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 1900.0,
+          "path": "screenshots/toplord/frames/slice-030-ev1-001900000.jpg"
+        },
+        {
+          "timestamp": 1930.0,
+          "path": "screenshots/toplord/frames/slice-030-ev2-001930000.jpg"
+        },
+        {
+          "timestamp": 2051.0,
+          "path": "screenshots/toplord/frames/slice-030-ev3-002051000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p7",
+        "name": "P7. 收复地块，取得战车 (Seize the War Engine)",
+        "start": 1440.0,
+        "end": 2100.0
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P7. 收复地块，取得战车 (Seize the War Engine)\n安排随从和装备、提升城堡、为战车出战做准备，随后加入联盟。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 升城堡五级，取得弩车并加入联盟",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[New] T1 选路增兵与清敌（完成升级与版本更新后推进二十一、二十二关，得到轻型弩车、加盟并传送）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "五级城堡、可成长的战争机器、联盟传送与首次加盟奖励",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "探索岩地与军械库。34:11 加盟传送后再次看到世界地图，附近有多座带护盾的城堡与边界。",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "城堡升至 5 级。弩车初始面板战力 101,600。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "军械师介绍夺得的弩车；领主发现对手盯上旧王国英雄的装备，决定阻止。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "climax",
+        "reason": "追了多章的战争机器变为可用武器，随后从单城扩展到联盟邻城"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "在推关、试用弩车、城内解锁和加盟之间连续转场。弩车面板、战场车体、加盟确认和邻城同时可核对。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-030-ev1-001900000.jpg",
+          "note": "31:40.0 第二十一关胜利并列出各英雄伤害"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-030-ev2-001930000.jpg",
+          "note": "32:10.0 军械师介绍轻型弩车"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-030-ev3-002051000.jpg",
+          "note": "34:11.0 加盟迁城后再次进入世界图，邻近可见护盾城堡与边界"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 31,
+      "start": 2100.0,
+      "end": 2400.0,
+      "main_frame": {
+        "timestamp": 2250.0,
+        "path": "screenshots/toplord/frames/slice-031-main-002250000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2200.0,
+          "path": "screenshots/toplord/frames/slice-031-ev1-002200000.jpg"
+        },
+        {
+          "timestamp": 2250.0,
+          "path": "screenshots/toplord/frames/slice-031-ev2-002250000.jpg"
+        },
+        {
+          "timestamp": 2390.0,
+          "path": "screenshots/toplord/frames/slice-031-ev3-002390000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p8",
+        "name": "P8. 强化武装并扩建城堡 (Reinforce the Castle)",
+        "start": 2100.0,
+        "end": 2923.997641
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P8. 强化武装并扩建城堡 (Reinforce the Castle)\n用弩车与新英雄打通后续关卡，回城升级设施并请求盟友协助。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 带弩车打第二十三关，开启军械库后续目标",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T1 逐格收复领地（再培养队员、领取旅程奖励，夺下一格领地并打编队对战）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "独立的定时编队对战、晋升通行证与随从图鉴",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "布兰德要求领主夺回失地、扩充军备、召集英雄，为后续争夺做准备。",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "夺下军械库后，目标从一辆弩车扩到整支队伍和领地"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "本片在新增界面和战斗验证之间切换。弩车参战、关后收益和军械库剧情都有落点。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-031-ev1-002200000.jpg",
+          "note": "36:40.0 第二十三关用英雄和弩车清除雪地敌人"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-031-ev2-002250000.jpg",
+          "note": "37:30.0 布兰德将夺回土地和武装英雄列为新目标"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-031-ev3-002390000.jpg",
+          "note": "39:50.0 城堡五级，升级仍有剩余时间"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 32,
+      "start": 2400.0,
+      "end": 2700.0,
+      "main_frame": {
+        "timestamp": 2550.0,
+        "path": "screenshots/toplord/frames/slice-032-main-002550000.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2450.0,
+          "path": "screenshots/toplord/frames/slice-032-ev1-002450000.jpg"
+        },
+        {
+          "timestamp": 2550.0,
+          "path": "screenshots/toplord/frames/slice-032-ev2-002550000.jpg"
+        },
+        {
+          "timestamp": 2640.0,
+          "path": "screenshots/toplord/frames/slice-032-ev3-002640000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p8",
+        "name": "P8. 强化武装并扩建城堡 (Reinforce the Castle)",
+        "start": 2100.0,
+        "end": 2923.997641
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P8. 强化武装并扩建城堡 (Reinforce the Castle)\n用弩车与新英雄打通后续关卡，回城升级设施并请求盟友协助。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 升六级城堡，培养拉格纳，打通第二十四和二十五关",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 招募与培养英雄（招募后升英雄等级和领主星阶，把拉格纳与弩车一同投入战斗）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "UR 拉格纳、战斗召唤效果和扩展后的英雄等级上限",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "城堡升至 6 级，拉格纳培养至 30 级。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "新英雄的贡献可以和原队友、弩车在同一份伤害表内比较"
+      },
+      "flow": {
+        "judgement": "flow_peak",
+        "reason": "长段战斗中可持续观察技能、增兵和首领伤害。拉格纳从二级提升至三十级，随后结算增加他的输出条。"
+      },
+      "confidence": 0.94,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-032-ev1-002450000.jpg",
+          "note": "40:50.0 获得 UR 拉格纳"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-032-ev2-002550000.jpg",
+          "note": "42:30.0 第二十四关结算单列弩车和各英雄的输出"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-032-ev3-002640000.jpg",
+          "note": "44:00.0 第二十五关胜利，结算展示出战阵容"
+        }
+      ],
+      "open_questions": []
+    },
+    {
+      "index": 33,
+      "start": 2700.0,
+      "end": 2923.997641,
+      "main_frame": {
+        "timestamp": 2811.9988205,
+        "path": "screenshots/toplord/frames/slice-033-main-002811999.jpg"
+      },
+      "evidence_frames": [
+        {
+          "timestamp": 2750.0,
+          "path": "screenshots/toplord/frames/slice-033-ev1-002750000.jpg"
+        },
+        {
+          "timestamp": 2810.0,
+          "path": "screenshots/toplord/frames/slice-033-ev2-002810000.jpg"
+        },
+        {
+          "timestamp": 2922.0,
+          "path": "screenshots/toplord/frames/slice-033-ev3-002922000.jpg"
+        }
+      ],
+      "stage_range": {
+        "stage_id": "p8",
+        "name": "P8. 强化武装并扩建城堡 (Reinforce the Castle)",
+        "start": 2100.0,
+        "end": 2923.997641
+      },
+      "dimensions": {
+        "阶段目标": {
+          "fact": "P8. 强化武装并扩建城堡 (Reinforce the Castle)\n用弩车与新英雄打通后续关卡，回城升级设施并请求盟友协助。",
+          "inference": ""
+        },
+        "任务链": {
+          "fact": "Main: 打完第二十六、二十七关，回城启动七级升级",
+          "inference": ""
+        },
+        "核心循环": {
+          "fact": "[Upgrade] T2 城堡与建筑升级（领取地块收益、补足锻造建筑等级并向盟友请求加速）",
+          "inference": ""
+        },
+        "渐进体验": {
+          "fact": "可在建设计时中请求盟友协助",
+          "inference": ""
+        },
+        "地图体验": {
+          "fact": "",
+          "inference": ""
+        },
+        "经济体验": {
+          "fact": "片尾总战力 479,447，城堡处于 6 升 7 的建造计时中。",
+          "inference": ""
+        },
+        "剧情轴": {
+          "fact": "",
+          "inference": ""
+        }
+      },
+      "narrative_climax": {
+        "judgement": "none",
+        "reason": "末段由二十七关胜利转为城堡施工，片尾仍在等待七级完工"
+      },
+      "flow": {
+        "judgement": "none",
+        "reason": "先维持战斗输出，随后处理建筑升级与资源。关后显示弩车输出，片尾出现联盟求助确认。"
+      },
+      "confidence": 0.87,
+      "evidence": [
+        {
+          "frame": "screenshots/toplord/frames/slice-033-ev1-002750000.jpg",
+          "note": "45:50.0 打过第二十六关后返回领地"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-033-ev2-002810000.jpg",
+          "note": "46:50.0 第二十七关胜利"
+        },
+        {
+          "frame": "screenshots/toplord/frames/slice-033-ev3-002922000.jpg",
+          "note": "48:42.0 城堡升级期间已向盟友发出帮助请求"
+        }
+      ],
+      "open_questions": [
+        "录屏止于城堡升级和联盟求助，七级完工时间超出本次观察范围。"
+      ]
+    }
+  ],
+  "global_curves": {
+    "scale": {
+      "min": 0,
+      "max": 5
+    },
+    "points": [
+      {
+        "start": 0.0,
+        "end": 60.0,
+        "emotion": {
+          "narrative_score": 2.6,
+          "supporting_score": 4.2,
+          "intensity": 3.1,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "独行角色在半分钟内扩成密集齐射的队伍",
+          "reason": "帝国军列阵封路，领主从一人起步，第一场胜利后队伍沿城外道路前进。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "拖动方向直接决定射线命中哪一路",
+            "feedback_density": "数字门转为加兵，人数、箭雨和击杀数可见",
+            "goal_challenge": "在负数门与敌人之间选出扩兵路线",
+            "interruption": "选角与结算短暂分隔两场战斗"
+          },
+          "summary": "在负数门与敌人之间选出扩兵路线。选角与结算短暂分隔两场战斗。",
+          "progression_pull": {
+            "score": 4.4,
+            "reason": "选角、横移、射击增兵门与武器箱"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "full_break",
+            "reason": "左右滑动，持续射击数字门，带增援越过敌阵。拖动方向直接决定射线命中哪一路。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 60.0,
+        "end": 120.0,
+        "emotion": {
+          "narrative_score": 3.3,
+          "supporting_score": 3.9,
+          "intensity": 3.5,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "combat",
+            "relief"
+          ],
+          "event": "射击目标第一次对应到一个需要营救的人",
+          "reason": "领主发现旧部被关押，命令打破牢笼；回到城外时，获救守卫表示愿意追随。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "在增兵、敌军和牢笼间移动射线",
+            "feedback_density": "打开牢笼后出现援军，胜利后有回应",
+            "goal_challenge": "有限路程内积攒足够火力",
+            "interruption": "数次关后回到行进路线"
+          },
+          "summary": "有限路程内积攒足够火力。数次关后回到行进路线。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "带耐久的牢笼可释放被俘守卫"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "先射击增兵门，再集中火力打掉牢笼耐久。在增兵、敌军和牢笼间移动射线。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 120.0,
+        "end": 180.0,
+        "emotion": {
+          "narrative_score": 2.9,
+          "supporting_score": 3.6,
+          "intensity": 3.1,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "牢笼仍用同一套打法，但呼喊把奖励指向具名角色",
+          "reason": "守卫表示愿意效忠，第五战中被困者自称骑士，请求领主再加把劲。"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "一边改射线一边判断哪侧目标会先被击破",
+            "feedback_density": "武器变化和大批增援仍醒目",
+            "goal_challenge": "在关底前打开更高耐久的目标",
+            "interruption": "连续两次相似结算"
+          },
+          "summary": "在关底前打开更高耐久的目标。连续两次相似结算。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "在关底前打开更高耐久的目标"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "击破武器箱，再用人数优势集中射击牢笼。一边改射线一边判断哪侧目标会先被击破。"
+          },
+          "effective_score": 4.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 180.0,
+        "end": 240.0,
+        "emotion": {
+          "narrative_score": 3.6,
+          "supporting_score": 4.3,
+          "intensity": 3.8,
+          "valence": "mixed",
+          "drivers": [
+            "narrative",
+            "urgency",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "此前反复打过的雪道终于出现明确的夺城对手",
+          "reason": "获救者以莱昂的身份加入；卫队告知领主，击败帝国将军即可夺回城堡。"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "继续横移，同时为关底将军保留兵力",
+            "feedback_density": "莱昂英雄卡、关卡奖励与将军血条相继出现",
+            "goal_challenge": "用前半程积累的队伍击破将军",
+            "interruption": "英雄展示与切关中断移动"
+          },
+          "summary": "用前半程积累的队伍击破将军。英雄展示与切关中断移动。",
+          "progression_pull": {
+            "score": 4.4,
+            "reason": "SR 莱昂成为队友；关底出现多段血条将军"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "将获救骑士带入第六战，再在第七战累积部队。继续横移，同时为关底将军保留兵力。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 240.0,
+        "end": 300.0,
+        "emotion": {
+          "narrative_score": 4.3,
+          "supporting_score": 4.4,
+          "intensity": 4.3,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "雪地七场战斗的奖励落到一座可经营、可继续扩展的城堡上",
+          "reason": "帝国将军放话后逃走，守卫向领主宣誓效忠。领主随后命令夺回土地和百姓。"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "关注点从单场走位转到城内落点和出战队形",
+            "feedback_density": "城堡易主、积雪散开、地块与编队入口同时出现",
+            "goal_challenge": "把新城堡变成下一轮出兵的起点",
+            "interruption": "中段由城堡演出接管"
+          },
+          "summary": "把新城堡变成下一轮出兵的起点。中段由城堡演出接管。",
+          "progression_pull": {
+            "score": 4.8,
+            "reason": "可经营城堡、收复地块、五个编队槽以及正式关卡编号"
+          },
+          "repetition_context": {
+            "loop_family_id": "land",
+            "variation": "full_break",
+            "reason": "夺城结算后收复城堡，在编队页部署领主和莱昂。关注点从单场走位转到城内落点和出战队形。"
+          },
+          "effective_score": 4.5,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 300.0,
+        "end": 360.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.9,
+          "intensity": 1.2,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "正式关卡用伤害统计补充了原本只有用时和击杀的结算",
+          "reason": "关底敌人倒下，个人输出分列显示"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "在接近的敌人和仍可射击的增援间取舍",
+            "feedback_density": "关底敌人倒下，个人输出分列显示",
+            "goal_challenge": "控制阵容规模，压过精英怪血条",
+            "interruption": "回城收地和编队将两场战斗隔开"
+          },
+          "summary": "控制阵容规模，压过精英怪血条。回城收地和编队将两场战斗隔开。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "逐英雄输出统计与战前自动编队"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "两人出战，打武器箱和增兵门，再集中攻击精英。在接近的敌人和仍可射击的增援间取舍。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 360.0,
+        "end": 420.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.7,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "后半段增兵机会耗尽，战斗从扩军变成近身清残敌",
+          "reason": "敌数下降，少量守军坚持到胜利"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "同一批敌人持续压近，注意力转向剩余单位",
+            "feedback_density": "敌数下降，少量守军坚持到胜利",
+            "goal_challenge": "兵力收缩后仍需打完剩余敌人",
+            "interruption": "后段清敌时间长，新增目标较少"
+          },
+          "summary": "兵力收缩后仍需打完剩余敌人。后段清敌时间长，新增目标较少。",
+          "progression_pull": {
+            "score": 3.5,
+            "reason": "兵力收缩后仍需打完剩余敌人"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "穿过武器箱，边移动边攻击追到队伍面前的盾兵。同一批敌人持续压近，注意力转向剩余单位。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 420.0,
+        "end": 480.0,
+        "emotion": {
+          "narrative_score": 2.8,
+          "supporting_score": 4.2,
+          "intensity": 3.2,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "前一关的战果首次同时换来产地、队友和领主新身份",
+          "reason": "卫队发现被弃置的酒馆，建议修复以吸引英雄。"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "短时间依次处理收复、招募和身份提升",
+            "feedback_density": "粮仓盖章、紫卡揭晓、新身份与技能亮起",
+            "goal_challenge": "把新增队友编入下一场战斗",
+            "interruption": "演出和三种界面接连切换"
+          },
+          "summary": "把新增队友编入下一场战斗。演出和三种界面接连切换。",
+          "progression_pull": {
+            "score": 4.6,
+            "reason": "粮仓收入、酒馆招募、SSR 阿米娜与领主功绩晋升"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "full_break",
+            "reason": "签收粮仓，修复酒馆并招募，再用功绩提升领主身份。短时间依次处理收复、招募和身份提升。"
+          },
+          "effective_score": 4.3,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 480.0,
+        "end": 540.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.2,
+          "intensity": 1.3,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "爆炸物在密集阵地里引爆，原本挤压前线的敌人迅速消失",
+          "reason": "范围爆炸和通关反馈紧密相连"
+        },
+        "experience": {
+          "score": 4.2,
+          "basis": {
+            "gameplay_concentration": "连续调整射线穿过队列打向后排",
+            "feedback_density": "范围爆炸和通关反馈紧密相连",
+            "goal_challenge": "在敌人抵达前引爆高收益目标",
+            "interruption": "胜利后转到城内建筑页"
+          },
+          "summary": "在敌人抵达前引爆高收益目标。胜利后转到城内建筑页。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "城堡建筑等级面板"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "对准增兵通道和爆炸目标，击破扎堆的精英。连续调整射线穿过队列打向后排。"
+          },
+          "effective_score": 4.7,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 540.0,
+        "end": 600.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.5,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "progression_reward",
+            "combat"
+          ],
+          "event": "领主迅速升至十级，下一次升级被城堡条件锁住",
+          "reason": "等级跳升、上限提示、下一战的技能均可见"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "先解决上限，再回到双路战场",
+            "feedback_density": "等级跳升、上限提示、下一战的技能均可见",
+            "goal_challenge": "让少量队员撑过逼近的敌军",
+            "interruption": "培养页与出战编队隔开"
+          },
+          "summary": "让少量队员撑过逼近的敌军。培养页与出战编队隔开。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "领主等级受城堡等级限制"
+          },
+          "repetition_context": {
+            "loop_family_id": "castle",
+            "variation": "full_break",
+            "reason": "领取城堡升级，长按培养领主，再带队出战。先解决上限，再回到双路战场。"
+          },
+          "effective_score": 4.1,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 600.0,
+        "end": 660.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.8,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "场上数字转为首领血量，守住阵列成为最后目标",
+          "reason": "血条层数下降后回到领地图"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "反复在敌群、补充兵力和首领间调整",
+            "feedback_density": "血条层数下降后回到领地图",
+            "goal_challenge": "确保关末仍有足够输出",
+            "interruption": "中段短暂回到地块页"
+          },
+          "summary": "确保关末仍有足够输出。中段短暂回到地块页。",
+          "progression_pull": {
+            "score": 3.6,
+            "reason": "确保关末仍有足够输出"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "打技能箱、拉开距离并消耗多段血条首领。反复在敌群、补充兵力和首领间调整。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 660.0,
+        "end": 720.0,
+        "emotion": {
+          "narrative_score": 3.6,
+          "supporting_score": 4.0,
+          "intensity": 3.7,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "实际出现农田和产出，村民获救的叙事目标有了可见结果",
+          "reason": "占领军败退，守卫确认村民安全。旅程下一项目标是阻止将军准备战争机器。"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "先完成输出，再核对城内收复结果",
+            "feedback_density": "盖章、地图融雪、金币和下一段旅程连续反馈",
+            "goal_challenge": "把散落地块目标归到下一章",
+            "interruption": "收复文书和多个奖励弹窗穿插"
+          },
+          "summary": "把散落地块目标归到下一章。收复文书和多个奖励弹窗穿插。",
+          "progression_pull": {
+            "score": 4.5,
+            "reason": "农庄收益、领主旅程的章节路线"
+          },
+          "repetition_context": {
+            "loop_family_id": "land",
+            "variation": "partial_break",
+            "reason": "打通第八关，签署农庄收复文书，领取村庄危机奖励。先完成输出，再核对城内收复结果。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 720.0,
+        "end": 780.0,
+        "emotion": {
+          "narrative_score": 2.5,
+          "supporting_score": 4.5,
+          "intensity": 3.1,
+          "valence": "negative",
+          "drivers": [
+            "narrative",
+            "combat",
+            "urgency"
+          ],
+          "event": "12:51 首次出现失败页，连续通关被打断",
+          "reason": "管家指出敌人正在变强，建议重试前提升队伍实力。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "前段持续横移，敌兵在狭路堆到英雄身前",
+            "feedback_density": "失败页直接提供升级英雄和招募入口",
+            "goal_challenge": "突破对手强度和关底敌阵",
+            "interruption": "失败后停在提示页"
+          },
+          "summary": "突破对手强度和关底敌阵。失败后停在提示页。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "战前风险提醒、失败后的升级与招募入口"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "接受战力不足提示，继续作战，敌军在关底压垮队伍。前段持续横移，敌兵在狭路堆到英雄身前。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 780.0,
+        "end": 840.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.8,
+          "intensity": 1.1,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward",
+            "relief",
+            "combat"
+          ],
+          "event": "失败提示给出的补强办法可以立刻执行，并在同一关重试",
+          "reason": "升级光效、解锁技能、四人重新上阵"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "围绕刚刚失败的同一个目标培养数名英雄",
+            "feedback_density": "升级光效、解锁技能、四人重新上阵",
+            "goal_challenge": "将有限成长资源转化为关内输出",
+            "interruption": "失败页、英雄列表和编队间需要往返"
+          },
+          "summary": "将有限成长资源转化为关内输出。失败页、英雄列表和编队间需要往返。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "失败页直达培养、新英雄技能"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "从失败页进入升级，解锁技能后重新编队出战。围绕刚刚失败的同一个目标培养数名英雄。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 840.0,
+        "end": 900.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.5,
+          "intensity": 1.3,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "14:09 目标达成，14:10 胜利明细显示领主、阿米娜与列奥尼达的输出",
+          "reason": "前次失败与本次胜利可直接对照"
+        },
+        "experience": {
+          "score": 4.3,
+          "basis": {
+            "gameplay_concentration": "面对相同敌阵，注意力集中到火力是否能维持到最后",
+            "feedback_density": "前次失败与本次胜利可直接对照",
+            "goal_challenge": "在同一个关卡上验证补强后的结果",
+            "interruption": "结算后需要返回领地再开战"
+          },
+          "summary": "在同一个关卡上验证补强后的结果。结算后需要返回领地再开战。",
+          "progression_pull": {
+            "score": 4.5,
+            "reason": "第九关四人伤害明细"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "带新阵容击破精英，领取胜利，再打下一关。面对相同敌阵，注意力集中到火力是否能维持到最后。"
+          },
+          "effective_score": 4.8,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 900.0,
+        "end": 960.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.6,
+          "intensity": 1.1,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "关卡胜利后，下一块土地明确要求城堡三级",
+          "reason": "地块锁、施工计时与城堡升级演出形成因果"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "前半观察战斗结果，后半沿锁定提示返回城堡",
+            "feedback_density": "地块锁、施工计时与城堡升级演出形成因果",
+            "goal_challenge": "满足领地与英雄升级的共同前置",
+            "interruption": "施工与礼盒演出打断推关"
+          },
+          "summary": "满足领地与英雄升级的共同前置。施工与礼盒演出打断推关。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "三级城堡允许进一步扩地与培养"
+          },
+          "repetition_context": {
+            "loop_family_id": "castle",
+            "variation": "partial_break",
+            "reason": "打完精英，回城核对锁定地块，升级城堡后继续第十一关。前半观察战斗结果，后半沿锁定提示返回城堡。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 960.0,
+        "end": 1020.0,
+        "emotion": {
+          "narrative_score": 3.2,
+          "supporting_score": 4.0,
+          "intensity": 3.4,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "combat",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "战斗援军的登场接到角色展示与礼包",
+          "reason": "贞德在战斗中带来骑兵，战后表示愿并肩作战。"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "先看增援如何清场，再处理战后的培养选择",
+            "feedback_density": "骑兵冲锋、对白、英雄属性增加均有独立反馈",
+            "goal_challenge": "将三级城堡提供的上限用于常驻队友",
+            "interruption": "礼包画面隔开战斗和培养"
+          },
+          "summary": "将三级城堡提供的上限用于常驻队友。礼包画面隔开战斗和培养。",
+          "progression_pull": {
+            "score": 4.1,
+            "reason": "贞德骑兵援助与战后礼包展示"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "利用援军冲锋清敌，回城查看贞德，再培养阿米娜。先看增援如何清场，再处理战后的培养选择。"
+          },
+          "effective_score": 4.3,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1020.0,
+        "end": 1080.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.1,
+          "intensity": 1.2,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "同一套横移操作在连续门前能快速扩军，换到林地后重新选路",
+          "reason": "密集增兵和整排弹道立即反馈选择"
+        },
+        "experience": {
+          "score": 4.2,
+          "basis": {
+            "gameplay_concentration": "关注哪侧通道能积攒更多兵力",
+            "feedback_density": "密集增兵和整排弹道立即反馈选择",
+            "goal_challenge": "把射线稳定对准门列",
+            "interruption": "两关间短暂回城"
+          },
+          "summary": "把射线稳定对准门列。两关间短暂回城。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "金色连续增兵门、林地分路战道"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "射击连续增兵门，用齐射清敌，再切换到林地双路。关注哪侧通道能积攒更多兵力。"
+          },
+          "effective_score": 4.7,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1080.0,
+        "end": 1140.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.9,
+          "intensity": 1.2,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "通关后的新英雄补上编队位置，城内开放士兵训练",
+          "reason": "新卡、训练数量与战力提升可见"
+        },
+        "experience": {
+          "score": 3.7,
+          "basis": {
+            "gameplay_concentration": "战场、训练和英雄培养依次成为主要操作",
+            "feedback_density": "新卡、训练数量与战力提升可见",
+            "goal_challenge": "将新增英雄与已有队伍衔接",
+            "interruption": "训练页和培养页分别占用操作时间"
+          },
+          "summary": "将新增英雄与已有队伍衔接。训练页和培养页分别占用操作时间。",
+          "progression_pull": {
+            "score": 4.3,
+            "reason": "SSR 罗宾汉与士兵训练界面"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "full_break",
+            "reason": "清理林地敌军，收下新英雄、训练士兵并升级英雄。战场、训练和英雄培养依次成为主要操作。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1140.0,
+        "end": 1200.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.5,
+          "intensity": 1.1,
+          "valence": "neutral",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "多名英雄的射线和技能并发，但核心目标仍是清掉路上敌人",
+          "reason": "投射物、群体伤害、敌数连续变化"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "队伍在狭道中追踪武器和敌群",
+            "feedback_density": "投射物、群体伤害、敌数连续变化",
+            "goal_challenge": "保留兵力面对尾段密集敌军",
+            "interruption": "重复的门与补给箱使操作趋同"
+          },
+          "summary": "保留兵力面对尾段密集敌军。重复的门与补给箱使操作趋同。",
+          "progression_pull": {
+            "score": 3.6,
+            "reason": "保留兵力面对尾段密集敌军"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "避开负数门，打出技能与补员，再清掉雪道盾兵。队伍在狭道中追踪武器和敌群。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1200.0,
+        "end": 1260.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.0,
+          "intensity": 1.2,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "基础部队再次扩成整列，首领接近时血条层数成为主要反馈",
+          "reason": "队列规模、首领血量逐步变化"
+        },
+        "experience": {
+          "score": 3.8,
+          "basis": {
+            "gameplay_concentration": "需要在增兵和接敌之间保持火力",
+            "feedback_density": "队列规模、首领血量逐步变化",
+            "goal_challenge": "关末维持射击直到首领倒下",
+            "interruption": "回城后再寻找下一个进攻点"
+          },
+          "summary": "关末维持射击直到首领倒下。回城后再寻找下一个进攻点。",
+          "progression_pull": {
+            "score": 3.7,
+            "reason": "关末维持射击直到首领倒下"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "积兵，靠齐射与英雄技能削减多段首领血条。需要在增兵和接敌之间保持火力。"
+          },
+          "effective_score": 4.2,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 2
+          }
+        }
+      },
+      {
+        "start": 1260.0,
+        "end": 1320.0,
+        "emotion": {
+          "narrative_score": 1.3,
+          "supporting_score": 2.8,
+          "intensity": 1.8,
+          "valence": "neutral",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "短暂退出连续战斗，用明确的建造目标换取进度",
+          "reason": "管家说明可从屏幕顶部追踪建筑进度。"
+        },
+        "experience": {
+          "score": 3.1,
+          "basis": {
+            "gameplay_concentration": "在城内按指引定位施工与加速按钮",
+            "feedback_density": "计时条和升级完成提示很直观",
+            "goal_challenge": "补齐施工条件后及时回到编队",
+            "interruption": "加速窗遮挡城内视图"
+          },
+          "summary": "补齐施工条件后及时回到编队。加速窗遮挡城内视图。",
+          "progression_pull": {
+            "score": 3.7,
+            "reason": "顶部建筑目标追踪与免费加速提示"
+          },
+          "repetition_context": {
+            "loop_family_id": "castle",
+            "variation": "partial_break",
+            "reason": "查看顶部建造目标并缩短施工计时，再确认五人编队。在城内按指引定位施工与加速按钮。"
+          },
+          "effective_score": 3.5,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1320.0,
+        "end": 1380.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.3,
+          "intensity": 1.3,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "首领伤害染红前排，是否还能维持火力变得可见",
+          "reason": "精英预警、红色受击、血条层数和转场清楚"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "前排被打散时仍须追踪首领与输出区域",
+            "feedback_density": "精英预警、红色受击、血条层数和转场清楚",
+            "goal_challenge": "保持队形撑到精英倒下",
+            "interruption": "胜利与下一关之间经过领地"
+          },
+          "summary": "保持队形撑到精英倒下。胜利与下一关之间经过领地。",
+          "progression_pull": {
+            "score": 3.9,
+            "reason": "保持队形撑到精英倒下"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "沿连续增兵通道攒兵，挡住挥锤精英再转战林地。前排被打散时仍须追踪首领与输出区域。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1380.0,
+        "end": 1440.0,
+        "emotion": {
+          "narrative_score": 2.7,
+          "supporting_score": 4.1,
+          "intensity": 3.1,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "relief",
+            "progression_reward"
+          ],
+          "event": "城内推关首次引出一次真正的城外物资行动，几秒后回到情报层",
+          "reason": "军械师称追踪帝国军时发现了装备和补给，并在地图上标注了位置。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "从战斗转向识别两层地图与补给目标",
+            "feedback_density": "野外物资车、虚线和回到情报图的奖励形成闭环",
+            "goal_challenge": "区分任务标记与实际回收位置",
+            "interruption": "地图之间有短暂切换"
+          },
+          "summary": "区分任务标记与实际回收位置。地图之间有短暂切换。",
+          "progression_pull": {
+            "score": 4.6,
+            "reason": "雪原情报任务、世界资源点、回收路线及任务刷新"
+          },
+          "repetition_context": {
+            "loop_family_id": "",
+            "variation": "full_break",
+            "reason": "在情报图选物资，进入世界领取，返回情报图收奖。从战斗转向识别两层地图与补给目标。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 0
+          }
+        }
+      },
+      {
+        "start": 1440.0,
+        "end": 1500.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.6,
+          "intensity": 1.1,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "回城后恢复熟悉的林地推关；尾段兵力减少，技能承担清场",
+          "reason": "最后一排敌人的计数与技能命中可见"
+        },
+        "experience": {
+          "score": 3.6,
+          "basis": {
+            "gameplay_concentration": "以左右移动调整对箱子与敌人的命中",
+            "feedback_density": "最后一排敌人的计数与技能命中可见",
+            "goal_challenge": "用剩余英雄打完最后一波",
+            "interruption": "进入关内前要重新出战"
+          },
+          "summary": "用剩余英雄打完最后一波。进入关内前要重新出战。",
+          "progression_pull": {
+            "score": 3.5,
+            "reason": "用剩余英雄打完最后一波"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "击破增援箱，以英雄技能应对冲到阵前的残兵。以左右移动调整对箱子与敌人的命中。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1500.0,
+        "end": 1560.0,
+        "emotion": {
+          "narrative_score": 1.7,
+          "supporting_score": 3.7,
+          "intensity": 2.3,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "城内出现独立于英雄编队的人员分配和成长收益",
+          "reason": "罗洛确认随从已分配，提醒领主继续帮助其他人。"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "从出战队伍转向城堡与建筑岗位",
+            "feedback_density": "派驻完成、战力上涨、资源飞入仓库",
+            "goal_challenge": "让新获得的人手进入合适岗位",
+            "interruption": "多次城内奖励与对白"
+          },
+          "summary": "让新获得的人手进入合适岗位。多次城内奖励与对白。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "随从图鉴、岗位派驻和对应加成"
+          },
+          "repetition_context": {
+            "loop_family_id": "land",
+            "variation": "partial_break",
+            "reason": "回城分配随从，把探索所得转为资源与战力。从出战队伍转向城堡与建筑岗位。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1560.0,
+        "end": 1620.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.5,
+          "intensity": 1.1,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "从等级成长扩展到穿戴和星阶，技能页出现新的属性预期",
+          "reason": "领主外观改变，战力与下一级属性可对照"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "注意力在外观、属性与技能标签之间切换",
+            "feedback_density": "领主外观改变，战力与下一级属性可对照",
+            "goal_challenge": "挑选能立刻提高阵容战力的养成项",
+            "interruption": "连续多个培养面板"
+          },
+          "summary": "挑选能立刻提高阵容战力的养成项。连续多个培养面板。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "领主套装外观、装备栏和升星层级"
+          },
+          "repetition_context": {
+            "loop_family_id": "rank",
+            "variation": "partial_break",
+            "reason": "穿领主套装、升星并培养队友，再次部署。注意力在外观、属性与技能标签之间切换。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1620.0,
+        "end": 1680.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.6,
+          "intensity": 1.1,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "取胜后换成多张卡牌翻开奖励，战斗与招募反馈连续出现",
+          "reason": "五人输出表与翻牌形成两次明确结算"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "主要关注城墙阵地和结算伤害",
+            "feedback_density": "五人输出表与翻牌形成两次明确结算",
+            "goal_challenge": "用现有阵容打通精英关",
+            "interruption": "招募动画和回城领取打断连战"
+          },
+          "summary": "用现有阵容打通精英关。招募动画和回城领取打断连战。",
+          "progression_pull": {
+            "score": 3.7,
+            "reason": "用现有阵容打通精英关"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "reinforcement",
+            "reason": "利用城墙增兵门，查看个人输出后返城翻牌。主要关注城墙阵地和结算伤害。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.4,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1680.0,
+        "end": 1740.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.5,
+          "intensity": 1.1,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "星阶带来属性变化，进入战斗后仍需手动选路",
+          "reason": "战力增加和关内范围攻击均可见"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "先处理英雄页，再跟踪战道中段目标",
+            "feedback_density": "战力增加和关内范围攻击均可见",
+            "goal_challenge": "应付更厚的敌阵同时积攒兵力",
+            "interruption": "建设与英雄页间有数次切换"
+          },
+          "summary": "应付更厚的敌阵同时积攒兵力。建设与英雄页间有数次切换。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "应付更厚的敌阵同时积攒兵力"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "查看可建设施，升星后从林地射线中选增援或技能。先处理英雄页，再跟踪战道中段目标。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1740.0,
+        "end": 1800.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.1,
+          "intensity": 1.2,
+          "valence": "mixed",
+          "drivers": [
+            "combat",
+            "urgency"
+          ],
+          "event": "增兵通道结束后首领仍在场内追击，随后回到城建前置",
+          "reason": "摇杆、血条、达成目标和资源奖励短时间内连续出现"
+        },
+        "experience": {
+          "score": 3.9,
+          "basis": {
+            "gameplay_concentration": "尾战聚焦首领距离与残余英雄",
+            "feedback_density": "摇杆、血条、达成目标和资源奖励短时间内连续出现",
+            "goal_challenge": "小队兵力减少后完成近身战斗",
+            "interruption": "回城后切到施工面板"
+          },
+          "summary": "小队兵力减少后完成近身战斗。回城后切到施工面板。",
+          "progression_pull": {
+            "score": 3.9,
+            "reason": "小队兵力减少后完成近身战斗"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "partial_break",
+            "reason": "近身阶段移动英雄、继续输出，返城提高前置建筑等级。尾战聚焦首领距离与残余英雄。"
+          },
+          "effective_score": 4.4,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 1800.0,
+        "end": 2100.0,
+        "emotion": {
+          "narrative_score": 4.0,
+          "supporting_score": 4.4,
+          "intensity": 4.1,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "combat",
+            "progression_reward"
+          ],
+          "event": "追了多章的战争机器变为可用武器，随后从单城扩展到联盟邻城",
+          "reason": "军械师介绍夺得的弩车；领主发现对手盯上旧王国英雄的装备，决定阻止。"
+        },
+        "experience": {
+          "score": 4.0,
+          "basis": {
+            "gameplay_concentration": "在推关、试用弩车、城内解锁和加盟之间连续转场",
+            "feedback_density": "弩车面板、战场车体、加盟确认和邻城同时可核对",
+            "goal_challenge": "把新武器带入第二十二关并找到联盟集结地",
+            "interruption": "游戏要求更新并重启，回到城内后才继续推进"
+          },
+          "summary": "把新武器带入第二十二关并找到联盟集结地。游戏要求更新并重启，回到城内后才继续推进。",
+          "progression_pull": {
+            "score": 4.6,
+            "reason": "五级城堡、可成长的战争机器、联盟传送与首次加盟奖励"
+          },
+          "repetition_context": {
+            "loop_family_id": "battle",
+            "variation": "full_break",
+            "reason": "完成升级与版本更新后推进二十一、二十二关，得到轻型弩车、加盟并传送。在推关、试用弩车、城内解锁和加盟之间连续转场。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.6,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2100.0,
+        "end": 2400.0,
+        "emotion": {
+          "narrative_score": 3.2,
+          "supporting_score": 3.8,
+          "intensity": 3.4,
+          "valence": "positive",
+          "drivers": [
+            "narrative",
+            "progression_reward"
+          ],
+          "event": "夺下军械库后，目标从一辆弩车扩到整支队伍和领地",
+          "reason": "布兰德要求领主夺回失地、扩充军备、召集英雄，为后续争夺做准备。"
+        },
+        "experience": {
+          "score": 3.5,
+          "basis": {
+            "gameplay_concentration": "本片在新增界面和战斗验证之间切换",
+            "feedback_density": "弩车参战、关后收益和军械库剧情都有落点",
+            "goal_challenge": "分清城建目标、推关与另一种对战",
+            "interruption": "活动、通行证和图鉴面板分散操作"
+          },
+          "summary": "分清城建目标、推关与另一种对战。活动、通行证和图鉴面板分散操作。",
+          "progression_pull": {
+            "score": 4.0,
+            "reason": "独立的定时编队对战、晋升通行证与随从图鉴"
+          },
+          "repetition_context": {
+            "loop_family_id": "land",
+            "variation": "partial_break",
+            "reason": "再培养队员、领取旅程奖励，夺下一格领地并打编队对战。本片在新增界面和战斗验证之间切换。"
+          },
+          "effective_score": 4.0,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2400.0,
+        "end": 2700.0,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 4.2,
+          "intensity": 1.3,
+          "valence": "positive",
+          "drivers": [
+            "combat",
+            "progression_reward"
+          ],
+          "event": "新英雄的贡献可以和原队友、弩车在同一份伤害表内比较",
+          "reason": "拉格纳从二级提升至三十级，随后结算增加他的输出条"
+        },
+        "experience": {
+          "score": 4.1,
+          "basis": {
+            "gameplay_concentration": "长段战斗中可持续观察技能、增兵和首领伤害",
+            "feedback_density": "拉格纳从二级提升至三十级，随后结算增加他的输出条",
+            "goal_challenge": "把培养出的强度转化为连续过关",
+            "interruption": "中间穿插升星和回城占地"
+          },
+          "summary": "把培养出的强度转化为连续过关。中间穿插升星和回城占地。",
+          "progression_pull": {
+            "score": 4.2,
+            "reason": "UR 拉格纳、战斗召唤效果和扩展后的英雄等级上限"
+          },
+          "repetition_context": {
+            "loop_family_id": "hero",
+            "variation": "partial_break",
+            "reason": "招募后升英雄等级和领主星阶，把拉格纳与弩车一同投入战斗。长段战斗中可持续观察技能、增兵和首领伤害。"
+          },
+          "effective_score": 4.6,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      },
+      {
+        "start": 2700.0,
+        "end": 2923.997641,
+        "emotion": {
+          "narrative_score": 0.0,
+          "supporting_score": 3.6,
+          "intensity": 1.1,
+          "valence": "positive",
+          "drivers": [
+            "progression_reward"
+          ],
+          "event": "末段由二十七关胜利转为城堡施工，片尾仍在等待七级完工",
+          "reason": "关后显示弩车输出，片尾出现联盟求助确认"
+        },
+        "experience": {
+          "score": 3.4,
+          "basis": {
+            "gameplay_concentration": "先维持战斗输出，随后处理建筑升级与资源",
+            "feedback_density": "关后显示弩车输出，片尾出现联盟求助确认",
+            "goal_challenge": "满足城堡六升七的建筑与资源前置",
+            "interruption": "施工计时持续到录屏结束"
+          },
+          "summary": "满足城堡六升七的建筑与资源前置。施工计时持续到录屏结束。",
+          "progression_pull": {
+            "score": 3.8,
+            "reason": "可在建设计时中请求盟友协助"
+          },
+          "repetition_context": {
+            "loop_family_id": "castle",
+            "variation": "partial_break",
+            "reason": "领取地块收益、补足锻造建筑等级并向盟友请求加速。先维持战斗输出，随后处理建筑升级与资源。"
+          },
+          "effective_score": 3.9,
+          "adjustments": {
+            "progression_bonus": 0.5,
+            "repetition_penalty": 0.0,
+            "effective_repeat_count": 1
+          }
+        }
+      }
+    ],
+    "experience_model": {
+      "version": "progression-repetition-v1",
+      "parameters": {
+        "progression_weight": 0.6,
+        "penalty_step": 0.2,
+        "penalty_cap": 1.2,
+        "partial_recovery": 2
+      }
+    }
+  },
+  "global_loops": {
+    "scope": {
+      "start": 0,
+      "end": 1424.5,
+      "end_label": "从情报任务进入 SLG 世界地图",
+      "outside_exit_label": "继续推关并加入联盟"
+    },
+    "macro_loops": [
+      {
+        "id": "settlement",
+        "title": "领地与城堡",
+        "summary": "收复地块获得产出，再投入城内建筑。",
+        "accent": "settlement"
+      },
+      {
+        "id": "expedition",
+        "title": "夺城与推关",
+        "summary": "通过选路、增兵、技能和走位，在纵向战场达成关卡目标。",
+        "accent": "expedition"
+      },
+      {
+        "id": "hero_growth",
+        "title": "领主与英雄养成",
+        "summary": "英雄、身份与技能成长，再回到阵容参与关卡。",
+        "accent": "hero_growth"
+      }
+    ],
+    "loop_families": [
+      {
+        "id": "battle",
+        "title": "选路增兵与清敌",
+        "summary": "横移改变射线，打开增兵门、技能箱或爆炸物，击倒关底敌人。",
+        "accent": "expedition_progression"
+      },
+      {
+        "id": "land",
+        "title": "逐格收复领地",
+        "summary": "在城内推进地块，驱逐占领军、签署收复文书并取得产地与资源。",
+        "accent": "building_production"
+      },
+      {
+        "id": "hero",
+        "title": "招募与培养英雄",
+        "summary": "取得队友、提升属性和技能，让成长直接改变出战阵容。",
+        "accent": "hero_growth"
+      },
+      {
+        "id": "castle",
+        "title": "城堡与建筑升级",
+        "summary": "补足建筑前置并完成施工，扩大可建范围和英雄等级上限。",
+        "accent": "building_growth"
+      },
+      {
+        "id": "rank",
+        "title": "领主身份晋升",
+        "summary": "消耗收复所得功绩提升身份并开启新的能力。",
+        "accent": "law_system"
+      }
+    ],
+    "nodes": [
+      {
+        "type": "transition",
+        "id": "tl1",
+        "title": "帝国占据城堡",
+        "summary": "镜头沿雪地敌阵退向玩家位置，随后出现领主选择。",
+        "slice_indices": [
+          0
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-000-ev1-000013000.jpg",
+          "screenshots/toplord/frames/slice-000-ev2-000018000.jpg",
+          "screenshots/toplord/frames/slice-000-ev3-000040500.jpg"
+        ]
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl2",
+        "title": "扩军打通第一条雪道",
+        "summary": "首战结算显示用时二十二秒、击杀六十五人",
+        "slice_indices": [
+          0
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-000-ev1-000013000.jpg",
+          "screenshots/toplord/frames/slice-000-ev2-000018000.jpg",
+          "screenshots/toplord/frames/slice-000-ev3-000040500.jpg"
+        ],
+        "motivation": "面前的雪道被敌军占领",
+        "behaviors": [
+          "横移对准蓝色增兵门和武器箱，保住队伍到关底"
+        ],
+        "reward": "首战结算显示用时二十二秒、击杀六十五人",
+        "next_motivation": "沿城外道路继续推进",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl3",
+        "title": "扩大队伍突破第二道防线",
+        "summary": "第二战胜利，部队推进到下一道关卡",
+        "slice_indices": [
+          0,
+          1
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-000-ev1-000013000.jpg",
+          "screenshots/toplord/frames/slice-000-ev2-000018000.jpg",
+          "screenshots/toplord/frames/slice-000-ev3-000040500.jpg",
+          "screenshots/toplord/frames/slice-001-ev1-000076500.jpg",
+          "screenshots/toplord/frames/slice-001-ev2-000083000.jpg",
+          "screenshots/toplord/frames/slice-001-ev3-000115000.jpg"
+        ],
+        "motivation": "下一处据点仍有守军",
+        "behaviors": [
+          "调整射线改变门值，避开负数侧后继续齐射"
+        ],
+        "reward": "第二战胜利，部队推进到下一道关卡",
+        "next_motivation": "找到还能战斗的守卫",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl4",
+        "title": "打破牢笼救出旧部",
+        "summary": "通关后守卫回应愿意追随",
+        "slice_indices": [
+          1
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-001-ev1-000076500.jpg",
+          "screenshots/toplord/frames/slice-001-ev2-000083000.jpg",
+          "screenshots/toplord/frames/slice-001-ev3-000115000.jpg"
+        ],
+        "motivation": "领主认出被关押的守卫",
+        "behaviors": [
+          "在第三战先积兵，再以集中火力打破牢笼"
+        ],
+        "reward": "通关后守卫回应愿意追随",
+        "next_motivation": "用新增兵力继续接近城堡",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl5",
+        "title": "清除第四道守军",
+        "summary": "第四战胜利，卫队表态效忠",
+        "slice_indices": [
+          2
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-002-ev1-000145500.jpg",
+          "screenshots/toplord/frames/slice-002-ev2-000150500.jpg",
+          "screenshots/toplord/frames/slice-002-ev3-000171000.jpg"
+        ],
+        "motivation": "夺城道路仍被占据",
+        "behaviors": [
+          "换取武器，积攒队伍并清空关底敌阵"
+        ],
+        "reward": "第四战胜利，卫队表态效忠",
+        "next_motivation": "解救下一处牢笼中的骑士",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl6",
+        "title": "救出莱昂",
+        "summary": "SR 莱昂以具名队友身份加入",
+        "slice_indices": [
+          2,
+          3
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-002-ev1-000145500.jpg",
+          "screenshots/toplord/frames/slice-002-ev2-000150500.jpg",
+          "screenshots/toplord/frames/slice-002-ev3-000171000.jpg",
+          "screenshots/toplord/frames/slice-003-ev1-000181000.jpg",
+          "screenshots/toplord/frames/slice-003-ev2-000210000.jpg",
+          "screenshots/toplord/frames/slice-003-ev3-000216000.jpg"
+        ],
+        "motivation": "被困骑士呼救",
+        "behaviors": [
+          "在第五战攻击牢笼，完成关卡后领取角色"
+        ],
+        "reward": "SR 莱昂以具名队友身份加入",
+        "next_motivation": "让新队友参与下一次进攻",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl7",
+        "title": "带莱昂向城堡将军推进",
+        "summary": "第六场胜利，卫队指向最后的帝国将军",
+        "slice_indices": [
+          3
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-003-ev1-000181000.jpg",
+          "screenshots/toplord/frames/slice-003-ev2-000210000.jpg",
+          "screenshots/toplord/frames/slice-003-ev3-000216000.jpg"
+        ],
+        "motivation": "帝国将军仍控制城堡",
+        "behaviors": [
+          "和获救的骑士出战第六关，扩军清敌"
+        ],
+        "reward": "第六场胜利，卫队指向最后的帝国将军",
+        "next_motivation": "完成第七场夺城战",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl8",
+        "title": "夺回第七场城堡战",
+        "summary": "将军撤退，守军重新向领主效忠",
+        "slice_indices": [
+          3,
+          4
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-003-ev1-000181000.jpg",
+          "screenshots/toplord/frames/slice-003-ev2-000210000.jpg",
+          "screenshots/toplord/frames/slice-003-ev3-000216000.jpg",
+          "screenshots/toplord/frames/slice-004-ev1-000250500.jpg",
+          "screenshots/toplord/frames/slice-004-ev2-000256500.jpg",
+          "screenshots/toplord/frames/slice-004-ev3-000277000.jpg"
+        ],
+        "motivation": "必须击败将军才能收回城堡",
+        "behaviors": [
+          "通过增兵门加大火力，打掉将军的多段血条"
+        ],
+        "reward": "将军撤退，守军重新向领主效忠",
+        "next_motivation": "收复城堡周边遭占的土地",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl9",
+        "title": "收回城堡周边土地",
+        "summary": "融雪后的城内出现可探索地块和资源",
+        "slice_indices": [
+          4
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-004-ev1-000250500.jpg",
+          "screenshots/toplord/frames/slice-004-ev2-000256500.jpg",
+          "screenshots/toplord/frames/slice-004-ev3-000277000.jpg"
+        ],
+        "motivation": "领主要求解放城外百姓",
+        "behaviors": [
+          "确认收复，点亮城堡与城内地格"
+        ],
+        "reward": "融雪后的城内出现可探索地块和资源",
+        "next_motivation": "部署英雄清除地块守军",
+        "loop_family_id": "land",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl10",
+        "title": "部署两名英雄清理第一处地块",
+        "summary": "通关页逐人显示伤害，返回后可以收取地块奖励",
+        "slice_indices": [
+          4,
+          5
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-004-ev1-000250500.jpg",
+          "screenshots/toplord/frames/slice-004-ev2-000256500.jpg",
+          "screenshots/toplord/frames/slice-004-ev3-000277000.jpg",
+          "screenshots/toplord/frames/slice-005-ev1-000305000.jpg",
+          "screenshots/toplord/frames/slice-005-ev2-000316000.jpg",
+          "screenshots/toplord/frames/slice-005-ev3-000357000.jpg"
+        ],
+        "motivation": "拓地任务需要消灭占领军",
+        "behaviors": [
+          "自动部署领主和莱昂，在正式第一关击破拦截"
+        ],
+        "reward": "通关页逐人显示伤害，返回后可以收取地块奖励",
+        "next_motivation": "清除下一处精英守军",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl11",
+        "title": "沿粮仓路线清除两处守军",
+        "summary": "两场均取胜，返回后能签署粮仓收复文书",
+        "slice_indices": [
+          5,
+          6
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-005-ev1-000305000.jpg",
+          "screenshots/toplord/frames/slice-005-ev2-000316000.jpg",
+          "screenshots/toplord/frames/slice-005-ev3-000357000.jpg",
+          "screenshots/toplord/frames/slice-006-ev1-000366000.jpg",
+          "screenshots/toplord/frames/slice-006-ev2-000398000.jpg",
+          "screenshots/toplord/frames/slice-006-ev3-000417000.jpg"
+        ],
+        "motivation": "粮仓仍在占领区内",
+        "behaviors": [
+          "打完第二关精英，再挡住第三关压近的盾兵"
+        ],
+        "reward": "两场均取胜，返回后能签署粮仓收复文书",
+        "next_motivation": "接收产地与周边设施",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl12",
+        "title": "收复雪岭粮仓",
+        "summary": "地块融雪，显示每小时一千二百的收益",
+        "slice_indices": [
+          7
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-007-ev1-000422000.jpg",
+          "screenshots/toplord/frames/slice-007-ev2-000442000.jpg",
+          "screenshots/toplord/frames/slice-007-ev3-000453000.jpg"
+        ],
+        "motivation": "守军已经清除，粮仓等待接管",
+        "behaviors": [
+          "在收复文书上确认并领取收益"
+        ],
+        "reward": "地块融雪，显示每小时一千二百的收益",
+        "next_motivation": "恢复附近废弃酒馆",
+        "loop_family_id": "land",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl13",
+        "title": "恢复酒馆并招募阿米娜",
+        "summary": "SSR 阿米娜加入，队伍多出第三名英雄",
+        "slice_indices": [
+          7
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-007-ev1-000422000.jpg",
+          "screenshots/toplord/frames/slice-007-ev2-000442000.jpg",
+          "screenshots/toplord/frames/slice-007-ev3-000453000.jpg"
+        ],
+        "motivation": "卫队建议通过酒馆吸引英雄",
+        "behaviors": [
+          "建成酒馆，使用免费招募"
+        ],
+        "reward": "SSR 阿米娜加入，队伍多出第三名英雄",
+        "next_motivation": "把新英雄部署到城墙战道",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl14",
+        "title": "晋升麦田守护者",
+        "summary": "身份由 Homeland Restorer 升为 Wheatfield Guardian I 并显示解锁技能",
+        "slice_indices": [
+          7
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-007-ev1-000422000.jpg",
+          "screenshots/toplord/frames/slice-007-ev2-000442000.jpg",
+          "screenshots/toplord/frames/slice-007-ev3-000453000.jpg"
+        ],
+        "motivation": "收复目标已给出一份功绩",
+        "behaviors": [
+          "从身份页消耗功绩晋升"
+        ],
+        "reward": "身份由 Homeland Restorer 升为 Wheatfield Guardian I 并显示解锁技能",
+        "next_motivation": "以新身份继续完成地块战",
+        "loop_family_id": "rank",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl15",
+        "title": "利用增兵门和爆炸物击破精英",
+        "summary": "两场城墙战结束，领地可以继续探索",
+        "slice_indices": [
+          7,
+          8
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-007-ev1-000422000.jpg",
+          "screenshots/toplord/frames/slice-007-ev2-000442000.jpg",
+          "screenshots/toplord/frames/slice-007-ev3-000453000.jpg",
+          "screenshots/toplord/frames/slice-008-ev1-000490000.jpg",
+          "screenshots/toplord/frames/slice-008-ev2-000519000.jpg",
+          "screenshots/toplord/frames/slice-008-ev3-000537000.jpg"
+        ],
+        "motivation": "下一片农地仍在帝国控制下",
+        "behaviors": [
+          "带三名英雄上阵，瞄准增兵门和敌阵中的爆炸目标"
+        ],
+        "reward": "两场城墙战结束，领地可以继续探索",
+        "next_motivation": "提高城堡等级以增强队伍",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl16",
+        "title": "把城堡升到二级",
+        "summary": "二级城堡完成，领主可继续升级到十级",
+        "slice_indices": [
+          8,
+          9
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-008-ev1-000490000.jpg",
+          "screenshots/toplord/frames/slice-008-ev2-000519000.jpg",
+          "screenshots/toplord/frames/slice-008-ev3-000537000.jpg",
+          "screenshots/toplord/frames/slice-009-ev1-000542000.jpg",
+          "screenshots/toplord/frames/slice-009-ev2-000552000.jpg",
+          "screenshots/toplord/frames/slice-009-ev3-000599000.jpg"
+        ],
+        "motivation": "卫队提出升级城堡以增强力量",
+        "behaviors": [
+          "核对建筑与资源前置，启动施工"
+        ],
+        "reward": "二级城堡完成，领主可继续升级到十级",
+        "next_motivation": "培养队伍应对第六至八关",
+        "loop_family_id": "castle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl17",
+        "title": "将领主提升到十级",
+        "summary": "等级与战力上升，界面提示继续培养需要更高城堡等级",
+        "slice_indices": [
+          9
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-009-ev1-000542000.jpg",
+          "screenshots/toplord/frames/slice-009-ev2-000552000.jpg",
+          "screenshots/toplord/frames/slice-009-ev3-000599000.jpg"
+        ],
+        "motivation": "城堡等级提高后，出战前出现培养提示",
+        "behaviors": [
+          "长按投入经验，直到达到当前上限"
+        ],
+        "reward": "等级与战力上升，界面提示继续培养需要更高城堡等级",
+        "next_motivation": "让提升后的领主带队战斗",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl18",
+        "title": "打通第六和第七关",
+        "summary": "胜利页显示个人贡献，回到农庄地块",
+        "slice_indices": [
+          9,
+          10
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-009-ev1-000542000.jpg",
+          "screenshots/toplord/frames/slice-009-ev2-000552000.jpg",
+          "screenshots/toplord/frames/slice-009-ev3-000599000.jpg",
+          "screenshots/toplord/frames/slice-010-ev1-000630000.jpg",
+          "screenshots/toplord/frames/slice-010-ev2-000640000.jpg",
+          "screenshots/toplord/frames/slice-010-ev3-000650000.jpg"
+        ],
+        "motivation": "农庄外仍有两拨守军",
+        "behaviors": [
+          "在双路间取增益，清残敌并攻击关底首领"
+        ],
+        "reward": "胜利页显示个人贡献，回到农庄地块",
+        "next_motivation": "清除农庄最后一处阻碍",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl19",
+        "title": "收复农庄并交付村庄危机",
+        "summary": "农田开始产出，卫队确认村民安全",
+        "slice_indices": [
+          10,
+          11
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-010-ev1-000630000.jpg",
+          "screenshots/toplord/frames/slice-010-ev2-000640000.jpg",
+          "screenshots/toplord/frames/slice-010-ev3-000650000.jpg",
+          "screenshots/toplord/frames/slice-011-ev1-000673000.jpg",
+          "screenshots/toplord/frames/slice-011-ev2-000690000.jpg",
+          "screenshots/toplord/frames/slice-011-ev3-000710000.jpg"
+        ],
+        "motivation": "村民仍受占领军威胁",
+        "behaviors": [
+          "打通第八关，签署农庄文书并领取旅程奖励"
+        ],
+        "reward": "农田开始产出，卫队确认村民安全",
+        "next_motivation": "转入夺取战争机器的旅程",
+        "loop_family_id": "land",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl20",
+        "title": "强化阿米娜与列奥尼达",
+        "summary": "阿米娜达到十级，列奥尼达也获得属性提升",
+        "slice_indices": [
+          12,
+          13
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-012-ev1-000720000.jpg",
+          "screenshots/toplord/frames/slice-012-ev2-000750000.jpg",
+          "screenshots/toplord/frames/slice-012-ev3-000771000.jpg",
+          "screenshots/toplord/frames/slice-013-ev1-000780000.jpg",
+          "screenshots/toplord/frames/slice-013-ev2-000786000.jpg",
+          "screenshots/toplord/frames/slice-013-ev3-000830000.jpg"
+        ],
+        "motivation": "第九关失败，管家要求提升队伍",
+        "behaviors": [
+          "从失败页进入养成，提升阿米娜、解锁技能，再给列奥尼达升级"
+        ],
+        "reward": "阿米娜达到十级，列奥尼达也获得属性提升",
+        "next_motivation": "用四人队重试第九关",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl21",
+        "title": "重新打通第九关",
+        "summary": "这次成功通关，结算列出四人伤害",
+        "slice_indices": [
+          13,
+          14
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-013-ev1-000780000.jpg",
+          "screenshots/toplord/frames/slice-013-ev2-000786000.jpg",
+          "screenshots/toplord/frames/slice-013-ev3-000830000.jpg",
+          "screenshots/toplord/frames/slice-014-ev1-000850000.jpg",
+          "screenshots/toplord/frames/slice-014-ev2-000860000.jpg",
+          "screenshots/toplord/frames/slice-014-ev3-000885000.jpg"
+        ],
+        "motivation": "同一关的帝国军此前压垮队伍",
+        "behaviors": [
+          "重新选路增兵，集中火力压低精英血条"
+        ],
+        "reward": "这次成功通关，结算列出四人伤害",
+        "next_motivation": "进入第十关继续打通地块",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl22",
+        "title": "突破第十关城墙阵地",
+        "summary": "部队返回城内，前方地块提示需要三级城堡",
+        "slice_indices": [
+          14,
+          15
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-014-ev1-000850000.jpg",
+          "screenshots/toplord/frames/slice-014-ev2-000860000.jpg",
+          "screenshots/toplord/frames/slice-014-ev3-000885000.jpg",
+          "screenshots/toplord/frames/slice-015-ev1-000902000.jpg",
+          "screenshots/toplord/frames/slice-015-ev2-000930000.jpg",
+          "screenshots/toplord/frames/slice-015-ev3-000950000.jpg"
+        ],
+        "motivation": "前方地块仍有精英",
+        "behaviors": [
+          "沿城墙增兵并在后段击溃精英"
+        ],
+        "reward": "部队返回城内，前方地块提示需要三级城堡",
+        "next_motivation": "回到城堡处理等级门槛",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl23",
+        "title": "升级城堡到三级",
+        "summary": "三级城堡开放，玩家能继续挑战新关",
+        "slice_indices": [
+          15
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-015-ev1-000902000.jpg",
+          "screenshots/toplord/frames/slice-015-ev2-000930000.jpg",
+          "screenshots/toplord/frames/slice-015-ev3-000950000.jpg"
+        ],
+        "motivation": "下一格土地要求城堡三级",
+        "behaviors": [
+          "回城投入资源，等待城堡施工完成"
+        ],
+        "reward": "三级城堡开放，玩家能继续挑战新关",
+        "next_motivation": "处理新解锁的英雄培养上限",
+        "loop_family_id": "castle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl24",
+        "title": "借骑兵援助完成第十一关",
+        "summary": "贞德在胜利后与领主会面",
+        "slice_indices": [
+          15,
+          16
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-015-ev1-000902000.jpg",
+          "screenshots/toplord/frames/slice-015-ev2-000930000.jpg",
+          "screenshots/toplord/frames/slice-015-ev3-000950000.jpg",
+          "screenshots/toplord/frames/slice-016-ev1-000970000.jpg",
+          "screenshots/toplord/frames/slice-016-ev2-000990000.jpg",
+          "screenshots/toplord/frames/slice-016-ev3-001010000.jpg"
+        ],
+        "motivation": "领地目标要求继续清敌",
+        "behaviors": [
+          "在双路膨胀兵力，借骑兵冲锋突破末段敌阵"
+        ],
+        "reward": "贞德在胜利后与领主会面",
+        "next_motivation": "继续培养可以长期出战的队友",
+        "loop_family_id": "battle",
+        "confidence": 0.87
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl25",
+        "title": "把阿米娜提升至十五级",
+        "summary": "十五级时再次显示城堡等级前置",
+        "slice_indices": [
+          16
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-016-ev1-000970000.jpg",
+          "screenshots/toplord/frames/slice-016-ev2-000990000.jpg",
+          "screenshots/toplord/frames/slice-016-ev3-001010000.jpg"
+        ],
+        "motivation": "城堡升级放开等级限制",
+        "behaviors": [
+          "投入英雄经验并查看新属性"
+        ],
+        "reward": "十五级时再次显示城堡等级前置",
+        "next_motivation": "出战并积累下一轮资源",
+        "loop_family_id": "hero",
+        "confidence": 0.87
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl26",
+        "title": "从城墙打入林地",
+        "summary": "第十三关后获得罗宾汉英雄卡",
+        "slice_indices": [
+          17,
+          18
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-017-ev1-001020000.jpg",
+          "screenshots/toplord/frames/slice-017-ev2-001050000.jpg",
+          "screenshots/toplord/frames/slice-017-ev3-001070000.jpg",
+          "screenshots/toplord/frames/slice-018-ev1-001090000.jpg",
+          "screenshots/toplord/frames/slice-018-ev2-001100000.jpg",
+          "screenshots/toplord/frames/slice-018-ev3-001130000.jpg"
+        ],
+        "motivation": "探索地块还需要清除两批敌人",
+        "behaviors": [
+          "走连续增兵门，在林地选择技能箱和敌人"
+        ],
+        "reward": "第十三关后获得罗宾汉英雄卡",
+        "next_motivation": "把新队友编入后续队伍",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl27",
+        "title": "培养罗宾汉",
+        "summary": "英雄面板显示战力增长，之后以五人阵容出战",
+        "slice_indices": [
+          18
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "hero_growth",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-018-ev1-001090000.jpg",
+          "screenshots/toplord/frames/slice-018-ev2-001100000.jpg",
+          "screenshots/toplord/frames/slice-018-ev3-001130000.jpg"
+        ],
+        "motivation": "刚获新英雄需要投入资源才能参战",
+        "behaviors": [
+          "回城在英雄页升级罗宾汉"
+        ],
+        "reward": "英雄面板显示战力增长，之后以五人阵容出战",
+        "next_motivation": "用新阵容挑战雪道更厚的守军",
+        "loop_family_id": "hero",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl28",
+        "title": "以五人队击破雪道首领",
+        "summary": "目标达成并返回城内推进建筑",
+        "slice_indices": [
+          19,
+          20
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-019-ev1-001150000.jpg",
+          "screenshots/toplord/frames/slice-019-ev2-001170000.jpg",
+          "screenshots/toplord/frames/slice-019-ev3-001190000.jpg",
+          "screenshots/toplord/frames/slice-020-ev1-001210000.jpg",
+          "screenshots/toplord/frames/slice-020-ev2-001240000.jpg",
+          "screenshots/toplord/frames/slice-020-ev3-001250000.jpg"
+        ],
+        "motivation": "第十四、十五关挡住探索进度",
+        "behaviors": [
+          "清盾兵、积兵，在雪道末段持续削减首领血条"
+        ],
+        "reward": "目标达成并返回城内推进建筑",
+        "next_motivation": "补足下一轮施工前置",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl29",
+        "title": "追踪建筑目标并加速完工",
+        "summary": "施工进度更新，后续城内显示四级城堡",
+        "slice_indices": [
+          21
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "settlement",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-021-ev1-001270000.jpg",
+          "screenshots/toplord/frames/slice-021-ev2-001290000.jpg",
+          "screenshots/toplord/frames/slice-021-ev3-001300000.jpg"
+        ],
+        "motivation": "关后出现新的建筑任务",
+        "behaviors": [
+          "按顶部任务定位设施，使用加速并回到编队"
+        ],
+        "reward": "施工进度更新，后续城内显示四级城堡",
+        "next_motivation": "部署五人队再推进",
+        "loop_family_id": "castle",
+        "confidence": 0.94
+      },
+      {
+        "type": "micro_loop",
+        "id": "tl30",
+        "title": "击破第十六关精英并推进林地",
+        "summary": "回城后军械师报告已找到帝国物资位置",
+        "slice_indices": [
+          21,
+          22,
+          23
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "expedition",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-021-ev1-001270000.jpg",
+          "screenshots/toplord/frames/slice-021-ev2-001290000.jpg",
+          "screenshots/toplord/frames/slice-021-ev3-001300000.jpg",
+          "screenshots/toplord/frames/slice-022-ev1-001320000.jpg",
+          "screenshots/toplord/frames/slice-022-ev2-001350000.jpg",
+          "screenshots/toplord/frames/slice-022-ev3-001370000.jpg",
+          "screenshots/toplord/frames/slice-023-ev1-001420000.jpg"
+        ],
+        "motivation": "军械师发现补给前，仍需拔除城外守军",
+        "behaviors": [
+          "由雪地增兵走廊打到林地，清掉十七关剩余敌人"
+        ],
+        "reward": "回城后军械师报告已找到帝国物资位置",
+        "next_motivation": "打开雪原情报图定位补给",
+        "loop_family_id": "battle",
+        "confidence": 0.94
+      },
+      {
+        "type": "end",
+        "id": "tl31",
+        "title": "从情报任务进入 SLG 世界地图",
+        "summary": "选定遗失物资后进入王国 #169，在城外回收补给；34 分钟加盟后再次进入。",
+        "slice_indices": [
+          23
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-023-ev1-001420000.jpg",
+          "screenshots/toplord/frames/slice-023-ev2-001424500.jpg",
+          "screenshots/toplord/frames/slice-023-ev3-001428000.jpg"
+        ]
+      },
+      {
+        "type": "outside_exit",
+        "id": "tl32",
+        "title": "继续推关并加入联盟",
+        "summary": "回收补给后重返城内与编号关卡，后续通过加盟传送与盟友接轨。",
+        "slice_indices": [
+          24
+        ],
+        "status": "confirmed",
+        "macro_loop_id": "",
+        "evidence_frames": [
+          "screenshots/toplord/frames/slice-024-ev1-001450000.jpg",
+          "screenshots/toplord/frames/slice-024-ev2-001470000.jpg",
+          "screenshots/toplord/frames/slice-024-ev3-001490000.jpg"
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "from": "tl1",
+        "to": "tl2",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl2",
+        "to": "tl3",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl3",
+        "to": "tl4",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl4",
+        "to": "tl5",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl5",
+        "to": "tl6",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl6",
+        "to": "tl7",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl7",
+        "to": "tl8",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl8",
+        "to": "tl9",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl9",
+        "to": "tl10",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl10",
+        "to": "tl11",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl11",
+        "to": "tl12",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl12",
+        "to": "tl13",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl13",
+        "to": "tl14",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl14",
+        "to": "tl15",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl15",
+        "to": "tl16",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl16",
+        "to": "tl17",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl17",
+        "to": "tl18",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl18",
+        "to": "tl19",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl19",
+        "to": "tl20",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl20",
+        "to": "tl21",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl21",
+        "to": "tl22",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl22",
+        "to": "tl23",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl23",
+        "to": "tl24",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl24",
+        "to": "tl25",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl25",
+        "to": "tl26",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl26",
+        "to": "tl27",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl27",
+        "to": "tl28",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl28",
+        "to": "tl29",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl29",
+        "to": "tl30",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl30",
+        "to": "tl31",
+        "kind": "primary",
+        "label": "下一步"
+      },
+      {
+        "from": "tl31",
+        "to": "tl32",
+        "kind": "conditional",
+        "label": "进入世界玩法"
+      },
+      {
+        "from": "tl5",
+        "to": "tl7",
+        "kind": "macro_return",
+        "label": "回到夺城与推关"
+      },
+      {
+        "from": "tl8",
+        "to": "tl10",
+        "kind": "macro_return",
+        "label": "回到夺城与推关"
+      },
+      {
+        "from": "tl9",
+        "to": "tl12",
+        "kind": "macro_return",
+        "label": "回到领地与城堡"
+      },
+      {
+        "from": "tl6",
+        "to": "tl13",
+        "kind": "macro_return",
+        "label": "回到领主与英雄养成"
+      },
+      {
+        "from": "tl11",
+        "to": "tl15",
+        "kind": "macro_return",
+        "label": "回到夺城与推关"
+      },
+      {
+        "from": "tl12",
+        "to": "tl16",
+        "kind": "macro_return",
+        "label": "回到领地与城堡"
+      },
+      {
+        "from": "tl14",
+        "to": "tl17",
+        "kind": "macro_return",
+        "label": "回到领主与英雄养成"
+      },
+      {
+        "from": "tl15",
+        "to": "tl18",
+        "kind": "macro_return",
+        "label": "回到夺城与推关"
+      },
+      {
+        "from": "tl16",
+        "to": "tl19",
+        "kind": "macro_return",
+        "label": "回到领地与城堡"
+      },
+      {
+        "from": "tl17",
+        "to": "tl20",
+        "kind": "macro_return",
+        "label": "回到领主与英雄养成"
+      },
+      {
+        "from": "tl18",
+        "to": "tl21",
+        "kind": "macro_return",
+        "label": "回到夺城与推关"
+      },
+      {
+        "from": "tl19",
+        "to": "tl23",
+        "kind": "macro_return",
+        "label": "回到领地与城堡"
+      },
+      {
+        "from": "tl22",
+        "to": "tl24",
+        "kind": "macro_return",
+        "label": "回到夺城与推关"
+      },
+      {
+        "from": "tl20",
+        "to": "tl25",
+        "kind": "macro_return",
+        "label": "回到领主与英雄养成"
+      },
+      {
+        "from": "tl24",
+        "to": "tl26",
+        "kind": "macro_return",
+        "label": "回到夺城与推关"
+      },
+      {
+        "from": "tl25",
+        "to": "tl27",
+        "kind": "macro_return",
+        "label": "回到领主与英雄养成"
+      },
+      {
+        "from": "tl26",
+        "to": "tl28",
+        "kind": "macro_return",
+        "label": "回到夺城与推关"
+      },
+      {
+        "from": "tl23",
+        "to": "tl29",
+        "kind": "macro_return",
+        "label": "回到领地与城堡"
+      },
+      {
+        "from": "tl28",
+        "to": "tl30",
+        "kind": "macro_return",
+        "label": "回到夺城与推关"
+      },
+      {
+        "from": "tl8",
+        "to": "tl12",
+        "kind": "cross_macro",
+        "label": "占领军撤走后开启连续地块收复"
+      },
+      {
+        "from": "tl6",
+        "to": "tl7",
+        "kind": "cross_macro",
+        "label": "获救英雄作为队友参与后续夺城战"
+      },
+      {
+        "from": "tl13",
+        "to": "tl15",
+        "kind": "cross_macro",
+        "label": "酒馆招募后第三名英雄进入战斗"
+      },
+      {
+        "from": "tl20",
+        "to": "tl21",
+        "kind": "cross_macro",
+        "label": "失败后解锁的技能和提高的英雄等级带入重试队伍"
+      },
+      {
+        "from": "tl23",
+        "to": "tl25",
+        "kind": "cross_macro",
+        "label": "城堡等级上升后允许继续升级英雄"
+      }
+    ]
+  }
+}

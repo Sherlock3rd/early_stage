@@ -43,6 +43,10 @@
     {
       "id": "lordrush",
       "label": "Lord Rush"
+    },
+    {
+      "id": "toplord",
+      "label": "Top Lords"
     }
   ]
 }
